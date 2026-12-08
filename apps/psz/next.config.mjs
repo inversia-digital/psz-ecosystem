@@ -21,7 +21,7 @@ const nextConfig = {
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' data: https://fonts.gstatic.com",
       "img-src 'self' data: blob: https: ",
-      "connect-src 'self' https://*.vercel-insights.com https://vitals.vercel-insights.com https://*.google-analytics.com https://eu.i.posthog.com https://*.posthog.com https://*.ingest.sentry.io",
+      "connect-src 'self' https://jarvis.psz.es https://*.vercel-insights.com https://vitals.vercel-insights.com https://*.google-analytics.com https://eu.i.posthog.com https://*.posthog.com https://*.ingest.sentry.io",
       "frame-src 'self' https://www.googletagmanager.com",
       "frame-ancestors 'none'",
       "object-src 'none'",
@@ -94,6 +94,12 @@ const nextConfig = {
         headers: [{ key: 'Content-Type', value: 'text/plain; charset=utf-8' }],
       },
     ]
+  },
+
+  // psz.es/cita: página para reservar cita con Toño (8-dic-2026). La sirve JARVIS
+  // (jarvis.psz.es/cita/), que mira huecos libres en su Google Calendar y crea la cita.
+  async rewrites() {
+    return [{ source: '/cita', destination: 'https://jarvis.psz.es/cita/' }]
   },
 
   // 301 redirects desde URLs antiguas del WordPress al nuevo Next.js.
