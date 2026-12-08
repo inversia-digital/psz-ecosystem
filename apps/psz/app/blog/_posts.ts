@@ -17,6 +17,16 @@ export interface PostMeta {
 }
 
 export const POSTS: PostMeta[] = [
+  // ── Diciembre 2026 ─────────────────────────────────────────────────
+  {
+    slug: 'cuanta-hipoteca-puedes-pedir-un-punto-de-tipo',
+    title: 'Cuánta hipoteca puedes pedir si el tipo sube un punto',
+    description:
+      'Con una cuota de 800 € a 30 años, un punto más de tipo te quita unos 22.000 € de préstamo. Ejemplo, tres decisiones y preguntas frecuentes.',
+    category: 'Euríbor y tipos de interés',
+    datePublished: '2026-12-08',
+    readingTime: '5 min',
+  },
   // ── Noviembre 2026 (isLive decide: sale sola el 3-nov) ─────────────
   {
     slug: 'revision-euribor-noviembre-2026',
