@@ -69,7 +69,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
   creator: TONO.fullName,
-  publisher: 'Inversia Global Digital, S.L.U.',
+  publisher: 'Inversia Global Digital, S.L.',
   keywords: [
     'broker hipotecario',
     'broker hipotecario España',

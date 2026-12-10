@@ -17,7 +17,7 @@ export default function Page() {
         <Container size="md">
           <div className="prose-psz">
             <p>
-              Toño Palacios y INVERSIA GLOBAL DIGITAL, S.L.U. asumen los siguientes compromisos
+              Toño Palacios y INVERSIA GLOBAL DIGITAL, S.L. asumen los siguientes compromisos
               deontológicos en el ejercicio de su actividad como intermediarios de crédito
               inmobiliario, derivados tanto de la normativa vigente (Ley 5/2019, Real Decreto
               309/2019) como de su pertenencia a ANICI (Asociación Nacional de Intermediarios en

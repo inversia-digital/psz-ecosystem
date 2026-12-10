@@ -99,7 +99,7 @@ export const TONO = {
      *   - NIF / CIF: "B75281394", o
      *   - Razón social: "INVERSIA GLOBAL DIGITAL".
      */
-    bdeRegisteredEntity: 'INVERSIA GLOBAL DIGITAL, S.L.U.',
+    bdeRegisteredEntity: 'INVERSIA GLOBAL DIGITAL, S.L.',
     bdeSearchHints: ['E242', 'B75281394', 'INVERSIA GLOBAL DIGITAL'] as const,
     aniciId: 'ANICI-001',
     aniciUrl: SITE_URLS.anici,
@@ -131,7 +131,7 @@ export const TONO = {
 } as const
 
 export const INVERSIA = {
-  legalName: 'INVERSIA GLOBAL DIGITAL, SLU',
+  legalName: 'INVERSIA GLOBAL DIGITAL, S.L.',
   displayName: 'Inversia Global Digital S.L.',
   alternateNames: ['Inversia Digital', 'PSZ'],
   taxId: 'B75281394',
@@ -184,7 +184,7 @@ export const INARPA = {
   description:
     'Instituto de Arquitectura Patrimonial. Formación práctica en inversión inmobiliaria, financiación estratégica, estructuración societaria y fiscalidad patrimonial, impartida por profesionales en activo del sector.',
   founderName: TONO.fullName,
-  operator: 'Inversia Global Digital, S.L.U.',
+  operator: 'Inversia Global Digital, S.L.',
   operatorTaxId: 'B75281394',
 } as const
 

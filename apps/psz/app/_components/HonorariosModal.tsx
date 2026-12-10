@@ -165,7 +165,7 @@ export default function HonorariosModal({
                   >
                     código {TONO.credentials.bdeId}
                   </a>
-                  , registrada a nombre de la sociedad operativa <strong>INVERSIA GLOBAL DIGITAL, S.L.U.</strong>{' '}
+                  , registrada a nombre de la sociedad operativa <strong>INVERSIA GLOBAL DIGITAL, S.L.</strong>{' '}
                   (CIF B75281394). Puedes buscarme en el registro por el código, por el CIF o
                   por la razón social. También puedes verificarme
                   como asociado{' '}

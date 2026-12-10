@@ -12,7 +12,7 @@ import { withInvisibleWatermark } from '../_lib/invisible'
  * DIFÍCIL con los motivos. Los umbrales son criterios reales de mesa de
  * riesgos (no fórmulas de manual) — El Sello Palacios.
  *
- * Ejecuta SOLO en servidor. Propiedad de Inversia Global Digital, S.L.U.
+ * Ejecuta SOLO en servidor. Propiedad de Inversia Global Digital, S.L.
  */
 
 export type Veredicto = 'viable' | 'ajustada' | 'dificil'

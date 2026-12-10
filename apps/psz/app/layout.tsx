@@ -45,12 +45,12 @@ export const metadata: Metadata = {
   applicationName: 'PSZ — Toño Palacios',
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
   creator: `${TONO.fullName} (${TONO.shortName})`,
-  publisher: 'Inversia Global Digital, S.L.U.',
+  publisher: 'Inversia Global Digital, S.L.',
   generator: 'Next.js',
   other: {
-    'copyright': `© ${new Date().getFullYear()} Inversia Global Digital, S.L.U. (CIF B75281394). Diseño y código de Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242 (Banco de España). https://psz.es/sobre-mi`,
+    'copyright': `© ${new Date().getFullYear()} Inversia Global Digital, S.L. (CIF B75281394). Diseño y código de Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242 (Banco de España). https://psz.es/sobre-mi`,
     'designer': 'Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242',
-    'owner': 'Inversia Global Digital, S.L.U. — CIF B75281394 — https://psz.es',
+    'owner': 'Inversia Global Digital, S.L. — CIF B75281394 — https://psz.es',
     'reply-to': 'info@inversiadigital.es',
     'identifier-URL': SITE_URLS.psz,
   },
@@ -138,7 +138,7 @@ function SourceCredit() {
   Presidente de ANICI · Asociado fundador ANICI-001
   Fundador del instituto INARPA
 
-  Sociedad operativa: INVERSIA GLOBAL DIGITAL, S.L.U. (CIF B75281394)
+  Sociedad operativa: INVERSIA GLOBAL DIGITAL, S.L. (CIF B75281394)
   Web oficial: https://psz.es/sobre-mi
   Verificación BdE: https://app.bde.es/rbe_spa/  (buscar "E242")
 

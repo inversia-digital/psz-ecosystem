@@ -28,7 +28,7 @@ export default function Page() {
 
             <h2>1. Alcance del servicio</h2>
             <p>
-              INVERSIA GLOBAL DIGITAL, S.L.U. presta servicios de <strong>asesoramiento
+              INVERSIA GLOBAL DIGITAL, S.L. presta servicios de <strong>asesoramiento
               estratégico en el diseño de estructuras societarias internacionales</strong>: análisis
               de la situación patrimonial del cliente, recomendación de la jurisdicción más
               adecuada, diseño del organigrama societario, coordinación de los profesionales

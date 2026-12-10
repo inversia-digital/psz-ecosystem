@@ -73,7 +73,7 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
       },
       {
         '@type': 'PropertyValue',
-        propertyID: 'INVERSIA GLOBAL DIGITAL, S.L.U. — CIF',
+        propertyID: 'INVERSIA GLOBAL DIGITAL, S.L. — CIF',
         value: INVERSIA.taxId,
       },
     ],

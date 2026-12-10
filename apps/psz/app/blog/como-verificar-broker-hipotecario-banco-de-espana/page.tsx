@@ -96,7 +96,7 @@ export default function ArticlePage() {
             {
               name: 'Busca por código, CIF o razón social',
               text:
-                'El broker puede estar registrado como persona física o como sociedad (Ley 5/2019 permite ambas). Si el código es Exxx para ámbito estatal, búscalo. Si te ha dado el CIF o el nombre de la empresa, también vale. Ejemplo real: Toño Palacios opera bajo INVERSIA GLOBAL DIGITAL, S.L.U. (CIF B75281394) con código E242, así que cualquiera de los tres datos te lleva a la inscripción.',
+                'El broker puede estar registrado como persona física o como sociedad (Ley 5/2019 permite ambas). Si el código es Exxx para ámbito estatal, búscalo. Si te ha dado el CIF o el nombre de la empresa, también vale. Ejemplo real: Toño Palacios opera bajo INVERSIA GLOBAL DIGITAL, S.L. (CIF B75281394) con código E242, así que cualquiera de los tres datos te lleva a la inscripción.',
             },
             {
               name: 'Comprueba los datos devueltos por el registro',

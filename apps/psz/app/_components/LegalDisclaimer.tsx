@@ -21,7 +21,7 @@ const COPY: Record<DisclaimerVariant, { title: string; body: string }> = {
   mortgage: {
     title: 'Advertencia — Intermediación de crédito inmobiliario',
     body:
-      'La intervención de Inversia Global Digital, S.L.U. como intermediario de crédito inmobiliario nº E242 no garantiza la aprobación de la operación ni la obtención de unas condiciones concretas. La concesión de la financiación está sujeta al análisis de solvencia, estudio de riesgo y aprobación final de la entidad financiera correspondiente, conforme a sus propios criterios internos.',
+      'La intervención de Inversia Global Digital, S.L. como intermediario de crédito inmobiliario nº E242 no garantiza la aprobación de la operación ni la obtención de unas condiciones concretas. La concesión de la financiación está sujeta al análisis de solvencia, estudio de riesgo y aprobación final de la entidad financiera correspondiente, conforme a sus propios criterios internos.',
   },
   investment: {
     title: 'Advertencia — Inversión inmobiliaria',

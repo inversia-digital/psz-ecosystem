@@ -17,7 +17,7 @@ export default function PoliticaPrivacidadPage() {
         <Container size="md">
           <div className="prose-psz">
             <p>
-              En INVERSIA GLOBAL DIGITAL, S.L.U. (en adelante, "el responsable") tratamos los datos
+              En INVERSIA GLOBAL DIGITAL, S.L. (en adelante, "el responsable") tratamos los datos
               personales de quienes navegan, contactan o contratan con nosotros conforme al
               Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 de Protección de Datos
               Personales y Garantía de los Derechos Digitales (LOPDGDD) y la Ley 5/2019 de
@@ -31,7 +31,7 @@ export default function PoliticaPrivacidadPage() {
 
             <h2>1. Responsable del tratamiento</h2>
             <ul>
-              <li><strong>Identidad:</strong> INVERSIA GLOBAL DIGITAL, S.L.U.</li>
+              <li><strong>Identidad:</strong> INVERSIA GLOBAL DIGITAL, S.L.</li>
               <li><strong>CIF:</strong> B-75281394</li>
               <li><strong>Domicilio:</strong> Polígono Alcoz Alto 21, 1-1, 50410 Cuarte de Huerva (Zaragoza)</li>
               <li><strong>Correo electrónico:</strong> info@inversiadigital.es</li>

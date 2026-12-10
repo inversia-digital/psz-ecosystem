@@ -57,7 +57,7 @@ export default function Page() {
               En cumplimiento de las obligaciones de transparencia previstas en la Orden
               EHA/2899/2011 de transparencia y protección del cliente de servicios bancarios y en
               el artículo 14 de la Ley 5/2019, de 15 de marzo, reguladora de los contratos de
-              crédito inmobiliario, INVERSIA GLOBAL DIGITAL, S.L.U. publica las tarifas máximas
+              crédito inmobiliario, INVERSIA GLOBAL DIGITAL, S.L. publica las tarifas máximas
               aplicables a sus servicios de intermediación de crédito inmobiliario y servicios
               accesorios.
             </p>

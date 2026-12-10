@@ -18,7 +18,7 @@ export default function TerminosPage() {
             <h2>1. Objeto</h2>
             <p>
               Las presentes condiciones generales regulan la prestación de servicios profesionales por
-              parte de INVERSIA GLOBAL DIGITAL, S.L.U. (en adelante, "el prestador"), con CIF
+              parte de INVERSIA GLOBAL DIGITAL, S.L. (en adelante, "el prestador"), con CIF
               B-75281394, inscrita como Intermediario de Crédito Inmobiliario en el Banco de España con
               el número E242, conforme a la Ley 5/2019, de 15 de marzo.
             </p>

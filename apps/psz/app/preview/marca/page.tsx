@@ -617,7 +617,7 @@ export default function ManualDeMarcaPage() {
                   ['Legal / contratos / registros', 'Antonio Palacios Cambero'],
                   ['Credencial principal', 'Broker hipotecario nº E242 (Banco de España)'],
                   ['Cargo institucional', 'Presidente de ANICI'],
-                  ['Sociedad operativa', 'Inversia Global Digital, S.L.U.'],
+                  ['Sociedad operativa', 'Inversia Global Digital, S.L.'],
                   ['Firma completa', 'Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI'],
                 ].map((r, i) => (
                   <tr key={i} style={{ borderTop: '1px solid #EFEDE6' }}>
@@ -720,7 +720,7 @@ export default function ManualDeMarcaPage() {
                     Broker hipotecario nº E242 · Presidente de ANICI
                   </p>
                   <p style={{ fontSize: 11, color: NAVY, margin: '10px 0 0' }}>
-                    psz.es · Inversia Global Digital, S.L.U.
+                    psz.es · Inversia Global Digital, S.L.
                   </p>
                 </div>
               </div>
@@ -762,7 +762,7 @@ export default function ManualDeMarcaPage() {
                     Broker hipotecario nº E242 (Banco de España) · Presidente de ANICI
                   </p>
                   <p style={{ fontSize: 12, color: INK_MUTED, margin: '3px 0 0' }}>
-                    psz.es · Inversia Global Digital, S.L.U.
+                    psz.es · Inversia Global Digital, S.L.
                   </p>
                 </div>
               </div>
@@ -794,7 +794,7 @@ export default function ManualDeMarcaPage() {
                   </div>
                 </div>
                 <p style={{ fontSize: 10, color: INK_MUTED, margin: 0, textAlign: 'right' }}>
-                  Inversia Global Digital, S.L.U.<br />psz.es
+                  Inversia Global Digital, S.L.<br />psz.es
                 </p>
               </div>
             </Card>
@@ -889,7 +889,7 @@ export default function ManualDeMarcaPage() {
             </p>
           </Card>
           <p style={{ fontSize: 12, color: INK_MUTED, marginTop: 28, textAlign: 'center' }}>
-            Manual de marca v2.0 · documento interno · no indexable · © Inversia Global Digital, S.L.U.
+            Manual de marca v2.0 · documento interno · no indexable · © Inversia Global Digital, S.L.
           </p>
         </Section>
       </div>

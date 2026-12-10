@@ -27,7 +27,7 @@ import { forensicSignature } from '../_lib/signature'
  * Toda la lógica vive aquí (server-only). El cliente recibe solo los
  * resultados ya calculados y los textos de los warnings.
  *
- * Propiedad de Inversia Global Digital, S.L.U. — Toño Palacios.
+ * Propiedad de Inversia Global Digital, S.L. — Toño Palacios.
  * Prohibida su reproducción sin autorización expresa.
  */
 
