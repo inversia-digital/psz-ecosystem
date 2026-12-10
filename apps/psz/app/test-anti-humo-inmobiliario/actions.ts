@@ -5,7 +5,7 @@
  * + veredicto en el núcleo puro (calc.ts), que también reutilizan la metadata
  * dinámica y la imagen social.
  *
- * Propiedad de Inversia Global Digital, S.L.U. — Toño Palacios.
+ * Propiedad de Inversia Global Digital, S.L. — Toño Palacios.
  */
 
 import { computeAntiHumo, parseEsNumber, type AntiHumoResult } from './calc'

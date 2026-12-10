@@ -7,7 +7,7 @@ const FORM_URL = 'https://inversiadigital.es/reclamaciones/?m=psz'
 export const metadata: Metadata = {
   title: 'Atención a la clientela y reclamaciones',
   description:
-    'Servicio de Atención a la Clientela de Inversia Global Digital S.L.U. (intermediario de crédito inmobiliario n.º E242 del Banco de España): cómo presentar una queja o reclamación, acuse con clave, plazo de un mes, reglamento y vía ante el Banco de España.',
+    'Servicio de Atención a la Clientela de Inversia Global Digital S.L. (intermediario de crédito inmobiliario n.º E242 del Banco de España): cómo presentar una queja o reclamación, acuse con clave, plazo de un mes, reglamento y vía ante el Banco de España.',
   alternates: { canonical: `${SITE_URLS.psz}/reclamaciones` },
   robots: { index: true, follow: true },
 }

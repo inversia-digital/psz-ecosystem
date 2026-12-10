@@ -14,7 +14,7 @@ import { forensicSignature } from '../_lib/signature'
  * (públicas) sino los rangos críticos y las interpretaciones aprendidas
  * en años de práctica como broker.
  *
- * Propiedad de Inversia Global Digital, S.L.U. — Toño Palacios.
+ * Propiedad de Inversia Global Digital, S.L. — Toño Palacios.
  * Prohibida su reproducción sin autorización expresa.
  */
 

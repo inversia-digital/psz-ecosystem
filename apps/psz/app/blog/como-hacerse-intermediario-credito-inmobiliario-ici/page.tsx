@@ -40,7 +40,7 @@ const FAQ_ITEMS = [
   {
     question: '¿Puedo darme de alta como persona física o necesito una sociedad?',
     answer:
-      'La Ley 5/2019 permite ambas vías: puedes inscribirte como persona física o como persona jurídica (sociedad). Cada opción tiene implicaciones fiscales y de responsabilidad distintas. En mi caso opté por la vía jurídica: la inscripción E242 corresponde a INVERSIA GLOBAL DIGITAL, S.L.U., no a mi nombre personal.',
+      'La Ley 5/2019 permite ambas vías: puedes inscribirte como persona física o como persona jurídica (sociedad). Cada opción tiene implicaciones fiscales y de responsabilidad distintas. En mi caso opté por la vía jurídica: la inscripción E242 corresponde a INVERSIA GLOBAL DIGITAL, S.L., no a mi nombre personal.',
   },
   {
     question: '¿Qué formación necesito para ser broker hipotecario?',
@@ -106,7 +106,7 @@ export default function ArticlePage() {
             {
               name: 'Decide la vía: persona física o sociedad',
               text:
-                'La Ley 5/2019 permite inscribirte como persona física o como persona jurídica. Valora la estructura fiscal y de responsabilidad. En mi caso me inscribí por la vía jurídica: INVERSIA GLOBAL DIGITAL, S.L.U., con código E242 y ámbito estatal.',
+                'La Ley 5/2019 permite inscribirte como persona física o como persona jurídica. Valora la estructura fiscal y de responsabilidad. En mi caso me inscribí por la vía jurídica: INVERSIA GLOBAL DIGITAL, S.L., con código E242 y ámbito estatal.',
             },
             {
               name: 'Presenta la solicitud de alta en el Banco de España',
@@ -271,7 +271,7 @@ export default function ArticlePage() {
             </p>
             <p>
               Yo elegí la vía jurídica: la inscripción <strong>E242</strong> es de INVERSIA GLOBAL
-              DIGITAL, S.L.U. (CIF B75281394), no de mi nombre. Por eso, cuando alguien quiere
+              DIGITAL, S.L. (CIF B75281394), no de mi nombre. Por eso, cuando alguien quiere
               verificarme, tiene que buscar por el código E242, por el CIF o por la razón social,
               no por "Toño Palacios". Si estás pensando en estructurar la actividad desde el
               principio, en{' '}

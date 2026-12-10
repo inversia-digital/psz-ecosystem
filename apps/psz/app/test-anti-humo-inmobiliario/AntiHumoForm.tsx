@@ -65,7 +65,7 @@ export default function AntiHumoForm({ initial }: { initial?: FormInitial } = {}
       data-tool="test-anti-humo-inmobiliario"
       data-author="Antonio Palacios Cambero"
       data-bde-id="E242"
-      data-owner="Inversia Global Digital, S.L.U."
+      data-owner="Inversia Global Digital, S.L."
     >
       <form action={action} className="bg-paper-card border border-navy-100 rounded-xl p-6 shadow-soft space-y-4">
         <Input name="precio" label="Precio de compra" suffix="€" placeholder="120000" help="Lo que cuesta el piso" defaultValue={initial?.precio} required />

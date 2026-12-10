@@ -19,7 +19,7 @@ export default function CondicionesInarpaPage() {
             <p>
               Las presentes condiciones se aplican específicamente a la contratación de los
               servicios formativos prestados a través de INARPA (Instituto de Arquitectura
-              Patrimonial), marca operada por <strong>INVERSIA GLOBAL DIGITAL, S.L.U.</strong>{' '}
+              Patrimonial), marca operada por <strong>INVERSIA GLOBAL DIGITAL, S.L.</strong>{' '}
               (CIF B-75281394, en adelante "el prestador"). Complementan las{' '}
               <a href="/terminos">Condiciones generales de contratación</a>, la{' '}
               <a href="/aviso-legal">Aviso legal</a> y la{' '}

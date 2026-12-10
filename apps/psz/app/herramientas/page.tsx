@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
   creator: `${TONO.fullName} (${TONO.shortName})`,
-  publisher: 'Inversia Global Digital, S.L.U.',
+  publisher: 'Inversia Global Digital, S.L.',
   keywords: [
     'calculadoras hipotecarias',
     'herramientas hipoteca',
@@ -159,7 +159,7 @@ export default function HerramientasHubPage() {
             ))}
             . Todas con cálculo server-side, sin registro y con avisos automáticos basados en
             criterios reales de mesa de riesgos. Propiedad intelectual de Inversia Global Digital,
-            S.L.U.
+            S.L.
           </AnswerCard>
         </Container>
       </Section>
@@ -291,7 +291,7 @@ export default function HerramientasHubPage() {
                 hipotecario nº E242 (Banco de España) y presidente de ANICI. Los rangos críticos
                 que disparan los avisos son criterios reales de mesa de riesgos extraídos de la
                 experiencia con +20 entidades — no fórmulas matemáticas de manual. Propiedad
-                intelectual de Inversia Global Digital, S.L.U. (CIF B75281394).
+                intelectual de Inversia Global Digital, S.L. (CIF B75281394).
               </>
             }
           />

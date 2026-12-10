@@ -6,7 +6,7 @@
  *
  * Branding obligatorio (zonas no recortables por el lector PDF):
  *   - Header: TOÑO PALACIOS · BROKER HIPOTECARIO Nº E242 · PRESIDENTE ANICI
- *   - Footer: psz.es · © Inversia Global Digital S.L.U. · doc orientativo
+ *   - Footer: psz.es · © Inversia Global Digital S.L. · doc orientativo
  *   - Numeración de página: x / y
  *
  * Colores: navy + gold, alineados con la web.
@@ -355,7 +355,7 @@ function Footer() {
     <View style={styles.footer} fixed>
       <Text>
         <Text style={styles.footerBrand}>psz.es</Text>
-        {' · © Inversia Global Digital, S.L.U. · CIF B75281394 · Documento orientativo'}
+        {' · © Inversia Global Digital, S.L. · CIF B75281394 · Documento orientativo'}
       </Text>
       <Text
         style={styles.pageNumber}
@@ -500,7 +500,7 @@ export function RoiPdfDocument({ result, fechaIso, canaryToken }: RoiPdfProps) {
       author="Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) — presidente ANICI"
       subject="Análisis propietario de rentabilidad de adquisición y rentabilidad real para inversión inmobiliaria. Calculadora de psz.es."
       keywords={keywords}
-      creator="psz.es / Inversia Global Digital, S.L.U. (CIF B75281394)"
+      creator="psz.es / Inversia Global Digital, S.L. (CIF B75281394)"
       producer={producer}
     >
       <Page size="A4" style={styles.page}>

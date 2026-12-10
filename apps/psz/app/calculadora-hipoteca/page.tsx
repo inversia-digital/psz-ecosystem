@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
   creator: `${TONO.fullName} (${TONO.shortName})`,
-  publisher: 'Inversia Global Digital, S.L.U.',
+  publisher: 'Inversia Global Digital, S.L.',
   keywords: [
     'calculadora hipoteca',
     'calculadora hipoteca 2026',

@@ -12,7 +12,7 @@ import { withInvisibleWatermark } from '../_lib/invisible'
  * cambio y calcula ahorro neto, ahorro mensual y punto de equilibrio.
  *
  * Ejecuta SOLO en servidor (lógica + rangos críticos protegidos).
- * Propiedad de Inversia Global Digital, S.L.U. — Toño Palacios (E242).
+ * Propiedad de Inversia Global Digital, S.L. — Toño Palacios (E242).
  */
 
 export interface SubroWarning {

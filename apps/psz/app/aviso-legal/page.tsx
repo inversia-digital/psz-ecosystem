@@ -21,7 +21,7 @@ export default function AvisoLegalPage() {
               Sociedad de la Información y Comercio Electrónico (LSSI-CE), se informa de los datos del titular del sitio web psz.es:
             </p>
             <ul>
-              <li><strong>Denominación social:</strong> INVERSIA GLOBAL DIGITAL, S.L.U.</li>
+              <li><strong>Denominación social:</strong> INVERSIA GLOBAL DIGITAL, S.L.</li>
               <li><strong>CIF:</strong> B-75281394</li>
               <li><strong>Domicilio social:</strong> Polígono Alcoz Alto 21, 1-1, 50410 Cuarte de Huerva (Zaragoza), España</li>
               <li><strong>Teléfono:</strong> +34 876 15 02 80</li>
@@ -35,10 +35,10 @@ export default function AvisoLegalPage() {
             </ul>
             <p className="text-sm text-ink-muted">
               <strong>Marca comercial PSZ.</strong> PSZ es la marca comercial utilizada por
-              INVERSIA GLOBAL DIGITAL, S.L.U. para la prestación de servicios relacionados con
+              INVERSIA GLOBAL DIGITAL, S.L. para la prestación de servicios relacionados con
               intermediación hipotecaria, Personal Shopper Inmobiliario, estructuras societarias
               y formación. Determinados servicios concretos pueden prestarse directamente por
-              INVERSIA GLOBAL DIGITAL, S.L.U. o, en su caso, por sociedades, profesionales o
+              INVERSIA GLOBAL DIGITAL, S.L. o, en su caso, por sociedades, profesionales o
               colaboradores vinculados al grupo, lo cual será informado al usuario antes de la
               contratación cuando resulte aplicable. La marca personal "Toño Palacios" es el
               nombre profesional de Antonio Palacios Cambero, fundador y administrador del grupo.
@@ -73,7 +73,7 @@ export default function AvisoLegalPage() {
             <p>
               Los textos, imágenes, gráficos, marca personal "Toño Palacios", marca comercial "PSZ",
               logotipos, código fuente y demás elementos del sitio web son titularidad exclusiva de
-              Inversia Global Digital, S.L.U. o de terceros que han autorizado su uso. Queda prohibida
+              Inversia Global Digital, S.L. o de terceros que han autorizado su uso. Queda prohibida
               su reproducción, distribución, comunicación pública o transformación, salvo autorización
               expresa por escrito. El uso de citas con fines informativos o académicos requiere
               atribución expresa y enlace al contenido original.

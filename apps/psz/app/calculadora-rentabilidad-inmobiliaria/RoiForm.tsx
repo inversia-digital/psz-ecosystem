@@ -54,7 +54,7 @@ export default function RoiForm() {
       data-author-alias="Toño Palacios"
       data-author-url="https://psz.es/sobre-mi"
       data-bde-id="E242"
-      data-owner="Inversia Global Digital, S.L.U."
+      data-owner="Inversia Global Digital, S.L."
       data-owner-tax-id="B75281394"
       data-license="© Inversia Global Digital — todos los derechos reservados"
     >

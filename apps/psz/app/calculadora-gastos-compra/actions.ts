@@ -14,7 +14,7 @@ import { ITP_TABLE } from '../calculadora-rentabilidad-inmobiliaria/itpData'
  * Ejecuta EXCLUSIVAMENTE en servidor: las fórmulas y los rangos críticos
  * (la lectura de broker) no llegan al navegador.
  *
- * Propiedad de Inversia Global Digital, S.L.U. — Toño Palacios (E242).
+ * Propiedad de Inversia Global Digital, S.L. — Toño Palacios (E242).
  * Los importes son ORIENTATIVOS; el impuesto real depende del valor de
  * referencia, tramos y bonificaciones autonómicas vigentes.
  */

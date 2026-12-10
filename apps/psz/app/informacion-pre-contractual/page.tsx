@@ -20,7 +20,7 @@ export default function Page() {
               La Ley 5/2019, de 15 de marzo, reguladora de los contratos de crédito inmobiliario,
               establece obligaciones específicas de información que el prestamista y el
               intermediario deben proporcionar al consumidor antes de la formalización del
-              contrato de préstamo. Esta página resume cómo cumple INVERSIA GLOBAL DIGITAL, S.L.U.
+              contrato de préstamo. Esta página resume cómo cumple INVERSIA GLOBAL DIGITAL, S.L.
               con dichas obligaciones cuando actúa como intermediario de crédito inmobiliario.
             </p>
 
