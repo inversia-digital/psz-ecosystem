@@ -21,8 +21,7 @@ const URL = `${SITE_URLS.psz}/calculadora-stress-test-euribor`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Stress test Euríbor 2026 · ¿Cuánto subirá tu hipoteca? · Toño Palacios broker E242',
+  title: 'Stress test Euríbor 2026 · ¿Cuánto subirá tu hipoteca?',
   description:
     'Calculadora propietaria de stress test del Euríbor diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Simula cuánto subiría tu cuota mensual en hipoteca variable si el Euríbor sube 0,5, 1, 1,5 o 2 puntos porcentuales. 5 escenarios paralelos con TIN proyectado, cuota nueva, subida vs cuota actual, coste anual extra y ratio de esfuerzo proyectado. Cálculo server-side, sin registro.',
   alternates: { canonical: URL },

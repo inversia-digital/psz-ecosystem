@@ -15,7 +15,7 @@ import SubrogacionForm from './SubrogacionForm'
 const URL = `${SITE_URLS.psz}/calculadora-subrogacion-hipoteca`
 
 export const metadata: Metadata = {
-  title: 'Calculadora de subrogación de hipoteca 2026 · ¿Me compensa cambiar? · Toño Palacios',
+  title: 'Calculadora de subrogación de hipoteca 2026 · ¿Me compensa cambiar?',
   description:
     '¿Te compensa subrogar o cambiar tu hipoteca a otro banco? Compara los intereses que te quedan con tu TIN actual frente a un TIN nuevo, descuenta los costes del cambio y calcula el ahorro neto, el ahorro mensual y el punto de equilibrio. Por Toño Palacios, broker hipotecario nº E242 (Banco de España). Cálculo server-side, sin registro.',
   alternates: { canonical: URL },

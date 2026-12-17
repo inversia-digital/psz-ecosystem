@@ -12,7 +12,7 @@ const URL = `${SITE_URLS.psz}/canal-telegram-inversion-inmobiliaria`
 const CANAL = 'https://t.me/+WXV4l2QyCLUzZmM6'
 
 export const metadata: Metadata = {
-  title: 'Canal de Telegram de inversión inmobiliaria · PSZ 360 (Toño Palacios, broker E242)',
+  title: 'Canal de Telegram de inversión inmobiliaria · PSZ 360',
   description:
     'Canal de Telegram donde publico oportunidades de inversión inmobiliaria en España con las 3 rentabilidades netas de cada operación (pesimista, realista y optimista), la financiación y la reforma. Gratis, sin humo y con los números por delante. Por Toño Palacios, broker hipotecario nº E242 del Banco de España.',
   alternates: { canonical: URL },

@@ -22,8 +22,7 @@ const URL = `${SITE_URLS.psz}/calculadora-capacidad-endeudamiento`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Calculadora capacidad de endeudamiento 2026 · ¿Cuánto te daría el banco? · Toño Palacios',
+  title: 'Calculadora capacidad de endeudamiento 2026 · ¿Cuánto te daría el banco?',
   description:
     'Calculadora propietaria de capacidad de endeudamiento hipotecaria diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula cuánta hipoteca te concedería realmente un banco español según tus ingresos netos, edad, otras deudas mensuales y aporte propio. 3 escenarios paralelos: conservador (ratio esfuerzo 30%), estándar (35%, tope habitual de la banca minorista) y agresivo (40%, solo con perfiles muy sólidos). Aplica criterios reales de mesa de riesgos (LTV, plazo recortado por edad, ratio deudas). Cálculo server-side, lógica propietaria.',
   alternates: { canonical: URL },

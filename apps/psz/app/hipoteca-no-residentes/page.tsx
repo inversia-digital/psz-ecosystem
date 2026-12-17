@@ -21,8 +21,7 @@ const URL = `${SITE_URLS.psz}/hipoteca-no-residentes`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Hipoteca no residentes en España 2026 · LTV, NIE, IRNR · Toño Palacios broker E242',
+  title: 'Hipoteca no residentes en España 2026 · LTV, NIE, IRNR',
   description:
     'Guía operativa de hipoteca para no residentes en España 2026: LTV reales por país de origen (40-70%, no 80%), trámite del NIE, documentación apostillada y traducción jurada, bancos receptivos al perfil internacional, fiscalidad IRNR + Impuesto Patrimonio, firma a distancia con poder notarial. Por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI.',
   alternates: { canonical: URL },

@@ -23,7 +23,7 @@ const pick = (sp: SP | undefined, k: string) => {
 const fmtPct = (n: number) => `${n.toFixed(2).replace('.', ',')} %`
 
 const BASE_META: Metadata = {
-  title: 'El test anti-humo inmobiliario · ¿te dan la bruta o la neta? | Toño Palacios',
+  title: 'El test anti-humo inmobiliario · ¿te dan la bruta o la neta?',
   description:
     'El 10% que ves en los anuncios casi nunca es el 10% que cobras. Mete precio, alquiler y "lo que te anuncian" y este test te dice si te están enseñando la rentabilidad bruta, si te la inflan o si es coherente con la neta real. Por Toño Palacios, broker hipotecario nº E242.',
   alternates: { canonical: URL },

@@ -16,7 +16,7 @@ import MortgageForm from './MortgageForm'
 const URL = `${SITE_URLS.psz}/calculadora-hipoteca`
 
 export const metadata: Metadata = {
-  title: 'Calculadora de hipoteca 2026 · Cuota, intereses, LTV y ratio de esfuerzo · Toño Palacios',
+  title: 'Calculadora de hipoteca 2026 · Cuota, intereses, LTV y ratio de esfuerzo',
   description:
     'Calculadora de hipoteca profesional diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula cuota mensual estimada por amortización francesa, intereses totales, LTV efectivo y ratio de esfuerzo financiero. Avisos automáticos sobre rangos críticos de scoring bancario (ratio > 35%, LTV > 80%, plazo > 30 años, TIN fuera de mediana) basados en criterios reales de mesa de riesgos de +20 entidades. Cálculo server-side, lógica propietaria, sin registro.',
   alternates: { canonical: URL },

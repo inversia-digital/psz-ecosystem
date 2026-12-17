@@ -12,7 +12,7 @@ import HonorariosModal from '../_components/HonorariosModal'
 const URL = `${SITE_URLS.psz}/tarifas-y-comisiones`
 
 export const metadata: Metadata = {
-  title: 'Tarifas y comisiones · Toño Palacios broker hipotecario E242',
+  title: 'Tarifas y comisiones',
   description:
     'Publicación oficial de tarifas y comisiones de Inversia Global Digital S.L. (Toño Palacios, broker E242 y presidente de ANICI) para los servicios de intermediación hipotecaria y Personal Shopper Inmobiliario. Conforme a Orden EHA/2899/2011 y Ley 5/2019.',
   alternates: { canonical: URL },
