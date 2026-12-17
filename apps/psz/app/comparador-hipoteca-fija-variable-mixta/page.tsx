@@ -21,8 +21,7 @@ const URL = `${SITE_URLS.psz}/comparador-hipoteca-fija-variable-mixta`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Comparador hipoteca fija vs variable vs mixta 2026 · Toño Palacios broker E242',
+  title: 'Comparador hipoteca fija vs variable vs mixta 2026',
   description:
     'Comparador propietario de hipoteca fija, variable y mixta diseñado y programado por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula las 3 modalidades en paralelo con el mismo importe y plazo, simula 3 escenarios de evolución del Euríbor (estable, +1pp, +2pp) y muestra cuál es la mejor en cada escenario según intereses totales proyectados. Año a año, no fórmula estática.',
   alternates: { canonical: URL },

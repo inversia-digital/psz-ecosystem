@@ -16,7 +16,7 @@ import GastosForm from './GastosForm'
 const URL = `${SITE_URLS.psz}/calculadora-gastos-compra`
 
 export const metadata: Metadata = {
-  title: 'Calculadora de gastos de compra de vivienda 2026 · ¿Cuánto necesito ahorrado? · Toño Palacios',
+  title: 'Calculadora de gastos de compra de vivienda 2026 · ¿Cuánto necesito ahorrado?',
   description:
     'Calcula los gastos de comprar una vivienda en España por Comunidad Autónoma: ITP (segunda mano) o IVA + AJD (obra nueva), notaría, registro, gestoría y tasación. Descubre el ahorro real que necesitas (entrada + gastos), no solo el precio. Por Toño Palacios, broker hipotecario nº E242 (Banco de España). Cálculo server-side, sin registro.',
   alternates: { canonical: URL },

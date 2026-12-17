@@ -16,7 +16,7 @@ import ViabilidadForm from './ViabilidadForm'
 const URL = `${SITE_URLS.psz}/test-viabilidad-hipotecaria`
 
 export const metadata: Metadata = {
-  title: 'Test de viabilidad hipotecaria 2026 · ¿Te daría el banco la hipoteca? · Toño Palacios',
+  title: 'Test de viabilidad hipotecaria 2026 · ¿Te daría el banco la hipoteca?',
   description:
     '¿Pasaría tu operación el filtro del banco? Con tus ingresos, deudas, precio, ahorro, plazo, edad y tipo de contrato, calcula la cuota, el ratio de esfuerzo, el LTV y la edad al vencimiento, y obtén un veredicto VIABLE / AJUSTADA / DIFÍCIL con los motivos. Por Toño Palacios, broker hipotecario nº E242 (Banco de España). Cálculo server-side, sin registro.',
   alternates: { canonical: URL },

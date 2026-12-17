@@ -9,6 +9,7 @@ import {
 } from '@psz/seo'
 import { Button, Container, CredentialBadge, Faq, JsonLd, Section } from '@psz/ui'
 import { WHY_TONO_BULLETS } from '../_data/whyTono'
+import { CITIES } from '../_data/cities'
 import { PILLAR_BROKER } from './content'
 import { AnswerCard } from '../_components/AnswerCard'
 import { LegalDisclaimer } from '../_components/LegalDisclaimer'
@@ -200,6 +201,19 @@ export default function BrokerHipotecarioPage() {
             {PILLAR_BROKER.national.paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+            <p>Si compras en una de estas ciudades, aquí tienes lo que cambia en cada una:</p>
+            <ul>
+              {CITIES.map((c) => (
+                <li key={c.slug}>
+                  <a
+                    href={`/broker-hipotecario-${c.slug}`}
+                    className="text-navy-700 hover:text-navy-900 underline"
+                  >
+                    Broker hipotecario en {c.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </Section>

@@ -15,7 +15,7 @@ import { ESTRUCTURAS } from './content'
 const URL = `${SITE_URLS.psz}/estructuras-societarias`
 
 export const metadata: Metadata = {
-  title: 'Estructuras societarias para inversores · Toño Palacios',
+  title: 'Estructuras societarias para inversores',
   description:
     'Diseño de holdings nacionales y estructuras societarias internacionales para inversores con patrimonio inmobiliario. Asesoría premium con visión patrimonial integrada.',
   alternates: { canonical: URL },

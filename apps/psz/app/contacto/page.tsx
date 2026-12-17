@@ -12,7 +12,7 @@ import { Button, Container, JsonLd, Section } from '@psz/ui'
 const URL = `${SITE_URLS.psz}/contacto`
 
 export const metadata: Metadata = {
-  title: 'Contacto · Toño Palacios broker hipotecario',
+  title: 'Contacto',
   description:
     'Habla con Toño Palacios, broker hipotecario nº E242 y presidente de ANICI. Asesoría hipotecaria en toda España. Solicita tu hipoteca, infórmate sobre inversión inmobiliaria o únete al canal Telegram.',
   alternates: { canonical: URL },
