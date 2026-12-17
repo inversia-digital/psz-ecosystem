@@ -217,6 +217,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
         question: '¿Cuánto cobra un Personal Shopper Inmobiliario?',
         answer:
           'Toño Palacios cobra honorarios PSI desde 4.000€ + IVA, definidos por escrito antes de empezar. Incluye localización de la oportunidad, análisis financiero y fiscal de la operación, negociación y acompañamiento hasta la firma.',
+        deeperUrl: '/personal-shopper-inmobiliario-inversores',
       },
       {
         question: '¿El PSI me consigue oportunidades no públicas?',

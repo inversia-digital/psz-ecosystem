@@ -325,7 +325,7 @@ export const POSTS: PostMeta[] = [
   },
   // ── Perfiles y producto ───────────────────────────────────────────
   // 'hipoteca-para-autonomos-guia' retirada del listado el 17-dic-2026: no tiene página (404).
-  // El borrador está en el commit 3cdb35d, pendiente de revisión de Toño.
+  // Solo existía su ficha en el listado: el artículo nunca se escribió.
   {
     slug: 'hipoteca-fija-variable-o-mixta',
     title: 'Hipoteca fija, variable o mixta: cuál elegir en 2026',

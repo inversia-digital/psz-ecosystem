@@ -100,6 +100,14 @@ export default function SiteFooter() {
               </a>
             </p>
             <p>
+              <a
+                href="/personal-shopper-inmobiliario-inversores"
+                className="text-paper/70 hover:text-paper no-underline"
+              >
+                Personal shopper inmobiliario
+              </a>
+            </p>
+            <p>
               <a href="/alta-ici-banco-espana" className="text-paper/70 hover:text-paper no-underline">
                 Alta de sociedad como ICI
               </a>

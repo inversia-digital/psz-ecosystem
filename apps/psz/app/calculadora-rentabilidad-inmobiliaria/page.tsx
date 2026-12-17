@@ -475,7 +475,7 @@ export default function CalculadoraRentabilidadPage() {
               </a>{' '}
               o{' '}
               <a
-                href="/blog/personal-shopper-inmobiliario-para-inversores"
+                href="/personal-shopper-inmobiliario-inversores"
                 className="text-navy-700 hover:text-navy-900 underline"
               >
                 como Personal Shopper Inmobiliario
@@ -533,7 +533,7 @@ export default function CalculadoraRentabilidadPage() {
             <Button href={TELEGRAM_INVESTORS_URL_HERRAMIENTAS} variant="gold" size="lg" target="_blank" rel="noopener noreferrer">
               Canal Telegram de inversores →
             </Button>
-            <Button href="/blog/personal-shopper-inmobiliario-para-inversores" variant="primary" size="lg">
+            <Button href="/personal-shopper-inmobiliario-inversores" variant="primary" size="lg">
               Ver mi servicio PSI
             </Button>
           </div>
