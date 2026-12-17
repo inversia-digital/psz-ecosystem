@@ -35,7 +35,7 @@ export const LASTMOD: Record<string, string> = {
   '/blog/minipisos-dividir-vivienda-mas-rentabilidad': '2026-08-05',
   '/blog/nie-y-documentacion-para-comprar-casa-espana': '2026-08-05',
   '/blog/pedir-hipoteca-en-varios-bancos-a-la-vez-cirbe': '2026-09-15',
-  '/blog/personal-shopper-inmobiliario-para-inversores': '2026-08-05',
+  '/blog/personal-shopper-inmobiliario-para-inversores': '2026-12-17',
   '/blog/ratio-de-endeudamiento-hipoteca-como-lo-calcula-el-banco': '2026-09-15',
   '/blog/rehabilitar-para-alquilar-reforma-rentable': '2026-08-05',
   '/blog/rentabilidad-alquiler-por-ciudades-espana': '2026-08-05',

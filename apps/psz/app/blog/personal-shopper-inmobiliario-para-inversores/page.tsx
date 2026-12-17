@@ -272,6 +272,13 @@ export default function ArticlePage() {
               quieres, lo vemos juntos: yo trabajo pegado a la financiación, que es donde muchas
               operaciones se ganan o se pierden.
             </p>
+            <p>
+              Si quieres ver cómo trabajo, qué incluye y cuánto cuesta, lo tienes en la página de mi{' '}
+              <a href="/personal-shopper-inmobiliario-inversores">
+                servicio de personal shopper inmobiliario para inversores
+              </a>
+              .
+            </p>
           </article>
 
           <TelegramCta className="mt-10" />
