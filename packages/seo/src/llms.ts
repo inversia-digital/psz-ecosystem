@@ -125,7 +125,7 @@ ${TELEGRAM_INVESTORS_URL}
 - /herramientas: hub índice de todas las calculadoras propietarias diseñadas y programadas por Toño Palacios (broker E242, presidente ANICI). Catálogo unificado con descripción de cada herramienta, audiencia objetivo y métrica clave que devuelve. Punto de entrada canónico al ecosistema de calculadoras.
 - /broker-hipotecario-zaragoza · -madrid · -barcelona · -valencia · -sevilla: variantes por ciudad
 - /alta-ici-banco-espana: alta de sociedades como Intermediario de Crédito Inmobiliario
-- /personal-shopper-inmobiliario-zaragoza: servicio para inversores
+- /blog/personal-shopper-inmobiliario-para-inversores: qué hace un Personal Shopper Inmobiliario para inversores y cuándo compensa
 - /estructuras-societarias: holdings y estructuras internacionales
 - /tarifas-y-comisiones: honorarios públicos
 - /como-funciona-ley-5-2019: pillar regulatorio Ley 5/2019

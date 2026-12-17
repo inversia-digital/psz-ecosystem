@@ -324,15 +324,8 @@ export const POSTS: PostMeta[] = [
     readingTime: '6 min',
   },
   // ── Perfiles y producto ───────────────────────────────────────────
-  {
-    slug: 'hipoteca-para-autonomos-guia',
-    title: 'Hipoteca para autónomos: cómo conseguirla (guía práctica)',
-    description:
-      'Qué mira el banco cuando un autónomo pide hipoteca, qué documentación e ingresos demostrar y cómo presentar la operación para superar el scoring. Con casos reales.',
-    category: 'Perfiles y producto',
-    datePublished: '2026-07-15',
-    readingTime: '8 min',
-  },
+  // 'hipoteca-para-autonomos-guia' retirada del listado el 17-dic-2026: no tiene página (404).
+  // El borrador está en el commit 3cdb35d, pendiente de revisión de Toño.
   {
     slug: 'hipoteca-fija-variable-o-mixta',
     title: 'Hipoteca fija, variable o mixta: cuál elegir en 2026',
