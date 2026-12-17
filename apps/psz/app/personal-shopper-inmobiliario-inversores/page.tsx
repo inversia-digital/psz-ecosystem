@@ -81,7 +81,7 @@ export default function PersonalShopperInversoresPage() {
             {C.problems.items.map((p) => (
               <article
                 key={p.title}
-                className="bg-paper-card rounded-xl border border-navy-100 p-6 shadow-soft"
+                className="bg-paper-card rounded-xl border border-navy-100 p-6 shadow-soft md:last:odd:col-span-2"
               >
                 <h3 className="text-xl font-semibold mb-3 text-navy-800">{p.title}</h3>
                 <p className="text-ink-soft">{p.body}</p>
@@ -101,8 +101,9 @@ export default function PersonalShopperInversoresPage() {
           <div className="grid md:grid-cols-2 gap-4">
             {C.renovation.items.map((r) => (
               <div key={r.title} className="bg-paper-soft rounded-lg p-5 border border-navy-100">
-                <h3 className="text-lg font-semibold mb-2">{r.title}</h3>
-                <p className="text-ink-soft">{r.body}</p>
+                <p className="text-ink-soft">
+                  <strong className="text-navy-800">{r.title}</strong> {r.body}
+                </p>
               </div>
             ))}
           </div>
@@ -142,8 +143,9 @@ export default function PersonalShopperInversoresPage() {
           <div className="grid md:grid-cols-3 gap-6">
             {C.after.items.map((a) => (
               <article key={a.title} className="bg-paper-soft rounded-xl border border-navy-100 p-6">
-                <h3 className="text-lg font-semibold mb-2 text-navy-800">{a.title}</h3>
-                <p className="text-ink-soft">{a.body}</p>
+                <p className="text-ink-soft">
+                  <strong className="text-navy-800">{a.title}</strong> {a.body}
+                </p>
               </article>
             ))}
           </div>
