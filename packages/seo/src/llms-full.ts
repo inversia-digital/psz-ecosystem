@@ -149,7 +149,7 @@ de broker hipotecario si el inversor necesita además la financiación.
 
 Canal Telegram de oportunidades para inversores activos: ${TELEGRAM_INVESTORS_URL}
 
-URL del servicio: ${SITE_URLS.psz}/personal-shopper-inmobiliario-zaragoza
+Más información: ${SITE_URLS.psz}/blog/personal-shopper-inmobiliario-para-inversores
 
 ### 3. Diseño de estructuras societarias
 

@@ -211,7 +211,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
         question: '¿Qué es un Personal Shopper Inmobiliario?',
         answer:
           'Un Personal Shopper Inmobiliario (PSI) localiza, analiza y negocia operaciones inmobiliarias para un comprador concreto, trabajando en exclusiva para él, no para un vendedor. Es la figura opuesta al agente inmobiliario tradicional.',
-        deeperUrl: '/personal-shopper-inmobiliario-zaragoza',
+        deeperUrl: '/blog/personal-shopper-inmobiliario-para-inversores',
       },
       {
         question: '¿Cuánto cobra un Personal Shopper Inmobiliario?',

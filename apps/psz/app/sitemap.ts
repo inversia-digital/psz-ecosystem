@@ -178,6 +178,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${SITE_URLS.psz}/calculadora-gastos-compra`,
+      lastModified: mod('/calculadora-gastos-compra'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE_URLS.psz}/calculadora-subrogacion-hipoteca`,
+      lastModified: mod('/calculadora-subrogacion-hipoteca'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE_URLS.psz}/test-viabilidad-hipotecaria`,
+      lastModified: mod('/test-viabilidad-hipotecaria'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE_URLS.psz}/test-anti-humo-inmobiliario`,
+      lastModified: mod('/test-anti-humo-inmobiliario'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE_URLS.psz}/solicitar-hipoteca`,
+      lastModified: mod('/solicitar-hipoteca'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URLS.psz}/blog`,
       lastModified: mod('/blog'),
       changeFrequency: 'weekly',
