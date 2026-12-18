@@ -246,7 +246,7 @@ export default function TestAntiHumoPage({ searchParams }: { searchParams?: SP }
               operación real, trabajemos juntos —{' '}
               <a href="/broker-hipotecario" className="text-navy-700 hover:text-navy-900 underline">como broker hipotecario</a>{' '}
               o{' '}
-              <a href="/blog/personal-shopper-inmobiliario-para-inversores" className="text-navy-700 hover:text-navy-900 underline">
+              <a href="/personal-shopper-inmobiliario-inversores" className="text-navy-700 hover:text-navy-900 underline">
                 como Personal Shopper Inmobiliario
               </a>
               .

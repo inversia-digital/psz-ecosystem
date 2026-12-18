@@ -114,8 +114,8 @@ const nextConfig = {
       { source: '/sac', destination: '/reclamaciones', permanent: true },
 
       // Servicios — redirigen al pillar nacional o a su sección
-      // La página del servicio no existe todavía: lleva al artículo. Quitar cuando se cree.
-      { source: '/personal-shopper-inmobiliario-zaragoza', destination: '/blog/personal-shopper-inmobiliario-para-inversores', permanent: false },
+      // Dirección antigua del servicio: lleva a su página.
+      { source: '/personal-shopper-inmobiliario-zaragoza', destination: '/personal-shopper-inmobiliario-inversores', permanent: true },
       { source: '/psi', destination: '/sobre-mi#equipo', permanent: true },
       { source: '/reunificar-deudas', destination: '/broker-hipotecario#tipos', permanent: true },
       { source: '/eliminar-aval', destination: '/broker-hipotecario#tipos', permanent: true },

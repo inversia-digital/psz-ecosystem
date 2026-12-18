@@ -33,6 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${SITE_URLS.psz}/personal-shopper-inmobiliario-inversores`,
+      lastModified: mod('/personal-shopper-inmobiliario-inversores'),
+      changeFrequency: 'monthly',
+      priority: 0.95,
+    },
+    {
       url: `${SITE_URLS.psz}/hipoteca-primera-vivienda`,
       lastModified: mod('/hipoteca-primera-vivienda'),
       changeFrequency: 'monthly',
@@ -116,7 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.85,
     },
-    // /personal-shopper-inmobiliario-zaragoza no existe (404): retirada del sitemap el 26-oct-2026.
+    // /personal-shopper-inmobiliario-zaragoza redirige a /personal-shopper-inmobiliario-inversores.
     {
       url: `${SITE_URLS.psz}/preguntas-frecuentes`,
       lastModified: mod('/preguntas-frecuentes'),
