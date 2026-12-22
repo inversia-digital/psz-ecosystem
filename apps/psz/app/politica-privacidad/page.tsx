@@ -163,6 +163,13 @@ export default function PoliticaPrivacidadPage() {
                 videoconferenciadas.
               </li>
               <li>
+                <strong>Inteligencia artificial (app PSZ, apartado «Tu alquiler»):</strong> Anthropic
+                Ireland, Limited, para leer las facturas que el usuario decide subir y proponerle los
+                apuntes. Puede tratar los datos fuera del Espacio Económico Europeo con cláusulas
+                contractuales tipo de la Comisión Europea, y según sus condiciones contractuales no
+                utiliza esos datos para entrenar sus modelos.
+              </li>
+              <li>
                 <strong>Asesoría legal, fiscal, contable o tecnológica externa:</strong> los
                 profesionales colegiados o despachos que asisten al responsable acceden a los
                 datos en lo estrictamente necesario para emitir su dictamen, bajo secreto
@@ -234,6 +241,47 @@ export default function PoliticaPrivacidadPage() {
               prevalentes, etc.).
             </p>
 
+            <h2>7.ter App PSZ: «Tu alquiler» y tus facturas</h2>
+            <p>
+              En el apartado «Tu alquiler» de la app PSZ puedes apuntar las rentas y los gastos del
+              piso que compraste con PSZ y subir sus facturas y recibos. Eres tú quien decide qué
+              subes.
+            </p>
+            <ul>
+              <li>
+                <strong>Para qué los usamos:</strong> solo para leer el documento, proponerte los
+                apuntes y guardarlo en tu espacio privado. No los usamos para ofrecerte otros
+                servicios ni los cedemos a terceros.
+              </li>
+              <li>
+                <strong>Lectura automática:</strong> la lectura la hace un proveedor externo de
+                inteligencia artificial (Anthropic Ireland, Limited) que actúa como encargado del
+                tratamiento. Recibe el documento solo para devolvernos su contenido ordenado, y tú
+                revisas los apuntes antes de guardarlos: no se toma ninguna decisión automatizada.
+                Ese proveedor puede tratar los datos fuera del Espacio Económico Europeo, con las
+                garantías que exige la normativa.
+              </li>
+              <li>
+                <strong>Conservación:</strong> el documento se guarda cifrado mientras mantengas tu
+                cuenta o hasta que lo borres. Si borras el apunte de una factura, se borra también la
+                factura.
+              </li>
+              <li>
+                <strong>Datos de otras personas:</strong> tus documentos pueden incluir datos de tus
+                inquilinos o proveedores. Tú eres responsable de tener derecho a usarlos para
+                gestionar tu alquiler; nosotros los tratamos por tu cuenta y solo con ese fin.
+              </li>
+              <li>
+                <strong>Lo que no es:</strong> PSZ no cobra rentas ni administra tu inmueble. Las
+                cifras que ves son tus propios apuntes, y el borrador para la Renta es una ayuda para
+                ti y tu asesor, no asesoramiento fiscal.
+              </li>
+              <li>
+                <strong>Tus derechos:</strong> puedes pedir acceso, rectificación o borrado en
+                cualquier momento por los canales de contacto de esta política.
+              </li>
+            </ul>
+
             <h2>8. Medidas de seguridad</h2>
             <p>
               El responsable ha adoptado las medidas técnicas y organizativas apropiadas para
@@ -271,7 +319,7 @@ export default function PoliticaPrivacidadPage() {
             </p>
 
             <p className="text-sm text-ink-muted mt-12">
-              Última actualización: mayo de 2026. Esta política refleja el Anexo I de protección de
+              Última actualización: diciembre de 2026. Esta política refleja el Anexo I de protección de
               datos que firmamos con cada cliente al inicio del servicio.
             </p>
           </div>
