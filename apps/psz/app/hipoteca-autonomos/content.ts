@@ -19,7 +19,7 @@ export const PILLAR_AUTONOMOS = {
     eyebrow: 'Guía pillar · Hipoteca para autónomo',
     h1: 'Hipoteca para autónomos en España',
     sub:
-      'Guía operativa para autónomo español que quiere conseguir hipoteca. Por qué los bancos son más estrictos contigo, qué documentación específica te van a pedir, qué bancos son realmente receptivos al perfil autónomo, cómo presentar el dossier para sacarle partido a tu IRPF (módulos vs estimación directa) y qué errores cuestan caro. Por Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242.',
+      'Guía operativa para autónomo español que quiere conseguir hipoteca. Por qué los bancos son más estrictos contigo, qué documentación específica te van a pedir, qué bancos son realmente receptivos al perfil autónomo, cómo presentar el dossier para sacarle partido a tu IRPF (módulos vs estimación directa) y qué errores cuestan caro. Por Antonio Palacios (Toño Palacios), broker hipotecario nº E242.',
   },
 
   // Por qué los bancos son más estrictos

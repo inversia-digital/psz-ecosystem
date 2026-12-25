@@ -25,9 +25,9 @@ const PODCAST_URL = 'https://www.youtube.com/@hipobrokers'
  */
 const HOME_FAQ = [
   {
-    question: '¿Quién es Antonio Palacios Cambero (Toño Palacios)?',
+    question: '¿Quién es Antonio Palacios (Toño Palacios)?',
     answer:
-      'Antonio Palacios Cambero, conocido profesionalmente como Toño Palacios, es broker hipotecario en España registrado en el Banco de España con el número E242 y presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, asociado fundador ANICI-001). Fundador del instituto INARPA. Su actividad profesional es exclusivamente la intermediación de crédito inmobiliario regulada por la Ley 5/2019.',
+      'Antonio Palacios, conocido profesionalmente como Toño Palacios, es broker hipotecario en España registrado en el Banco de España con el número E242 y presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, asociado fundador ANICI-001). Fundador del instituto INARPA. Su actividad profesional es exclusivamente la intermediación de crédito inmobiliario regulada por la Ley 5/2019.',
   },
   {
     question: '¿Qué hace un broker hipotecario?',
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     'intermediario crédito inmobiliario',
     'E242 Banco de España',
     'presidente ANICI',
-    'Antonio Palacios Cambero',
+    'Antonio Palacios',
     'hipoteca para autónomos',
     'hipoteca no residentes',
     'Personal Shopper Inmobiliario',
@@ -221,7 +221,7 @@ export default function HomePage() {
               <span className="text-gold-600">Server-side. Gratis. Sin registro.</span>
             </h2>
             <p className="text-lg text-ink-soft leading-relaxed">
-              Las he diseñado y programado yo, <strong>Antonio Palacios Cambero</strong> (Toño
+              Las he diseñado y programado yo, <strong>Antonio Palacios</strong> (Toño
               Palacios), broker hipotecario nº E242 y presidente de ANICI. Los rangos críticos
               que disparan los avisos son criterios reales de mesa de riesgos extraídos de la
               experiencia con +20 entidades, no fórmulas matemáticas de manual.

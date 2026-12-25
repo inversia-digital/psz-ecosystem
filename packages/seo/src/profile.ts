@@ -72,8 +72,8 @@ export const SOCIAL_LINKS = [
 export type SocialPlatform = (typeof SOCIAL_LINKS)[number]['platform']
 
 export const TONO = {
-  fullName: 'Antonio Palacios Cambero',
-  alternateNames: ['Toño Palacios', 'Antonio Palacios'],
+  fullName: 'Antonio Palacios',
+  alternateNames: ['Antonio Palacios'],
   shortName: 'Toño Palacios',
   jobTitle: 'Broker hipotecario y Presidente de ANICI',
   /**
@@ -163,6 +163,59 @@ export const PALANTIO = {
   role: 'holding',
 } as const
 
+/** Asociación vecinal que preside Toño (decisión de Toño del 25-12-2026: sus webs profesionales lo cuentan). */
+export const ARCOSUR360 = {
+  name: 'Asociación de Vecinos Arcosur 360',
+  shortName: 'Arcosur 360',
+  url: 'https://arcosur.es',
+} as const
+
+/** Piezas de prensa que citan a Toño como presidente vecinal (MP-03, aprobado por Toño el 25-12-2026). */
+export const PRENSA = [
+  {
+    medio: 'El Mundo',
+    fecha: '2026-11-11',
+    titular: 'Arcosur: el proyecto de 22.185 viviendas para hacer de Zaragoza la excepción a la crisis',
+    url: 'https://www.elmundo.es/economia/vivienda/2026/11/11/6af4991be85ececa6f8b45b8.html',
+  },
+  {
+    medio: 'El Confidencial',
+    fecha: '2026-09-27',
+    titular: "El 'caso Arcosur' estalla en plena reforma hídrica: el 'no' de los vecinos a 400 pisos en zona inundable",
+    url: 'https://www.elconfidencial.com/inmobiliario/2026-09-27/real-decreto-inundaciones-zonas-de-flujo-zaragoza-inundable-vivienda_4428230/',
+  },
+  {
+    medio: 'El Periódico de Aragón',
+    fecha: '2026-11-21',
+    titular: 'Antonio, vecino de Arcosur y promotor de la gran zona verde',
+    url: 'https://www.elperiodicodearagon.com/zaragoza/2026/11/21/antonio-vecino-arcosur-promotor-gran-136678127.html',
+  },
+  {
+    medio: 'El Periódico de Aragón',
+    fecha: '2026-11-14',
+    titular: 'Un Amazon ecológico para el barrio más joven de Zaragoza',
+    url: 'https://www.elperiodicodearagon.com/zaragoza/2026/11/14/amazon-propio-barrio-joven-zaragoza-arcosur-mercado-136445586.html',
+  },
+  {
+    medio: 'Heraldo de Aragón',
+    fecha: '2026-10-20',
+    titular: 'Los vecinos de Distrito Sur en Zaragoza reclaman una comisaría en Arcosur',
+    url: 'https://www.heraldo.es/noticias/aragon/zaragoza/2026/10/20/lvecinos-distrito-sur-zaragoza-reclaman-una-comisaria-arcosur-no-pedimos-nada-extraordinario-2060936.html',
+  },
+  {
+    medio: 'Cadena SER',
+    fecha: '2026-08-17',
+    titular: 'Los vecinos de Arcosur piden al Ayuntamiento de Zaragoza más servicios y menos vivienda',
+    url: 'https://cadenaser.com/aragon/2026/08/17/los-vecinos-de-arcosur-piden-al-ayuntamiento-de-zaragoza-mas-servicios-y-menos-vivienda-radio-zaragoza/',
+  },
+  {
+    medio: 'COPE',
+    fecha: '2026-11-15',
+    titular: 'Entrevista en «Herrera en COPE» sobre La Despensa de Arcosur',
+    url: 'https://www.cope.es/emisoras/aragon/zaragoza-provincia/zaragoza/noticias/campo-casa-despensa-barrio-dar-comer-12-000-vecinos-huevos-miel-pistachos-no-mercado-productores-ofrecen-alimentos-100-naturales-20261115_3472822.html',
+  },
+] as const
+
 export const ANICI = {
   legalName: 'Asociación Nacional de Intermediarios en Crédito Inmobiliario',
   shortName: 'ANICI',
@@ -205,7 +258,7 @@ export const HIPOBROKERS = {
  */
 export const TEAM = [
   {
-    name: 'Antonio Palacios Cambero',
+    name: 'Antonio Palacios',
     shortName: 'Toño Palacios',
     role: 'Fundador · Broker hipotecario nº E242 · Presidente de ANICI',
     bio: 'Más de [X] operaciones hipotecarias cerradas en toda España. Presidente de ANICI desde su fundación. Fundador del instituto INARPA. Productor y conductor del podcast Hipobrokers.',

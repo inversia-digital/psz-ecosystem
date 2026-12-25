@@ -219,7 +219,7 @@ export default function TestViabilidadPage() {
           <div className="bg-paper-card border border-navy-100 rounded-xl p-6 md:p-8">
             <div className="mb-4"><SelloPalacios variant="inline" /></div>
             <h2 className="text-2xl font-bold text-navy-800 mb-3">
-              Diseñado por Antonio Palacios Cambero (Toño Palacios)
+              Diseñado por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-navy-700 leading-relaxed mb-0">
               Los umbrales de este test no son fórmulas de manual: son los rangos con los que de verdad

@@ -1,5 +1,5 @@
 import type { Person, WithContext } from 'schema-dts'
-import { TONO, INVERSIA, ANICI, INARPA, SITE_URLS } from '../profile'
+import { TONO, INVERSIA, ANICI, INARPA, SITE_URLS, ARCOSUR360, PRENSA } from '../profile'
 
 /**
  * Schema Person para Toño Palacios.
@@ -26,16 +26,16 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
     '@context': 'https://schema.org',
     '@type': 'Person',
     '@id': `${SITE_URLS.psz}/sobre-mi#person`,
-    name: TONO.fullName,
+    name: TONO.shortName,
     alternateName: [...TONO.alternateNames],
     givenName: 'Antonio',
-    familyName: 'Palacios Cambero',
+    familyName: 'Palacios',
     additionalName: 'Toño',
     url: `${SITE_URLS.psz}/sobre-mi`,
     mainEntityOfPage: `${SITE_URLS.psz}/sobre-mi`,
     image: TONO.image,
     jobTitle: TONO.jobTitle,
-    description: TONO.shortDescription,
+    description: `${TONO.shortDescription} Preside también la asociación de vecinos ${ARCOSUR360.shortName} (Zaragoza).`,
     /**
      * disambiguatingDescription es la propiedad estándar de schema.org
      * para resolver homonimia. Google la usa específicamente para
@@ -50,7 +50,8 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
       `presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, ${TONO.credentials.aniciId}) ` +
       `y fundador del instituto INARPA. ` +
       `Profesión: intermediación financiera hipotecaria. No relacionado con ` +
-      `otras personas que comparten nombre artístico Toño Palacio o similar en otros sectores.`,
+      `otras personas que comparten nombre artístico Toño Palacio o similar en otros sectores, ` +
+      `ni con el arquitecto Antonio Palacios (1874-1945), autor del Palacio de Comunicaciones de Madrid.`,
     nationality: { '@type': 'Country', name: 'España' },
     gender: 'https://schema.org/Male',
     /**
@@ -91,6 +92,12 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
         url: ANICI.url,
         identifier: ANICI.taxId,
       },
+      {
+        '@type': 'Organization',
+        name: ARCOSUR360.name,
+        alternateName: ARCOSUR360.shortName,
+        url: ARCOSUR360.url,
+      },
     ],
     knowsAbout: [
       ...TONO.expertise,
@@ -127,20 +134,19 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
         },
       },
     ],
-    sameAs: [
-      ...TONO.socialProfiles,
-      `${SITE_URLS.psz}/sobre-mi`,
-      SITE_URLS.bio,
-      SITE_URLS.anici,
-      SITE_URLS.inarpa,
-      SITE_URLS.hipobrokers,
-      SITE_URLS.brokerdeguardia,
-    ],
+    sameAs: Array.from(new Set<string>([...TONO.socialProfiles, SITE_URLS.brokerdeguardia])),
     subjectOf: [
       { '@type': 'WebPage', url: `${SITE_URLS.psz}/sobre-mi`, name: `Sobre ${TONO.shortName}` },
       { '@type': 'WebPage', url: `${SITE_URLS.psz}/broker-hipotecario`, name: 'Broker hipotecario en España' },
       { '@type': 'WebPage', url: ANICI.url, name: `${ANICI.shortName} — donde es presidente` },
       { '@type': 'WebPage', url: INARPA.url, name: `${INARPA.shortName} — donde es fundador` },
+      ...PRENSA.map((n) => ({
+        '@type': 'NewsArticle' as const,
+        headline: n.titular,
+        datePublished: n.fecha,
+        url: n.url,
+        publisher: { '@type': 'Organization' as const, name: n.medio },
+      })),
     ],
     address: {
       '@type': 'PostalAddress',

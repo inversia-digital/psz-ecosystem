@@ -330,7 +330,7 @@ export default function CalculadoraSeguroVidaHipotecaPage() {
               <SelloPalacios variant="inline" />
             </div>
             <h2 className="text-2xl font-bold text-navy-800 mb-3">
-              Diseñada por Antonio Palacios Cambero (Toño Palacios)
+              Diseñada por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-navy-700 leading-relaxed mb-3">
               Esta calculadora la he programado yo, no es un script genérico. La diferencia está en

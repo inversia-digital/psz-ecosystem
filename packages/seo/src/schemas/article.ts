@@ -24,7 +24,7 @@ export function articleSchema(input: ArticleSchemaInput): WithContext<Article> {
     image: input.image ?? TONO.image,
     author: {
       '@type': 'Person',
-      name: TONO.fullName,
+      name: TONO.shortName,
       url: `${SITE_URLS.psz}/sobre-mi`,
     },
     publisher: {

@@ -378,7 +378,7 @@ function LogomarkP2({ size = 80, mono = false }: { size?: number; mono?: boolean
           <path id="ring-p2" d="M 50 11 a 39 39 0 1 1 -0.01 0" fill="none" />
           <text fontSize="4.6" fontWeight={600} fill={ink} fontFamily={SERIF} letterSpacing="1.3">
             <textPath href="#ring-p2" startOffset="0">
-              ANTONIO PALACIOS CAMBERO · BROKER HIPOTECARIO · Nº E242 BANCO DE ESPAÑA ·&nbsp;
+              ANTONIO PALACIOS · BROKER HIPOTECARIO · Nº E242 BANCO DE ESPAÑA ·&nbsp;
             </textPath>
           </text>
         </>
@@ -782,7 +782,7 @@ const PRO = [
   {
     letter: 'P2',
     name: 'Sello intaglio — microtexto de seguridad',
-    desc: 'Anillos concéntricos finos (grabado calcográfico, como un billete o un sello notarial) con microtexto circular real: "ANTONIO PALACIOS CAMBERO · BROKER HIPOTECARIO · Nº E242 BANCO DE ESPAÑA". La credibilidad institucional hecha logo. Necesita tamaño; en favicon se simplifica.',
+    desc: 'Anillos concéntricos finos (grabado calcográfico, como un billete o un sello notarial) con microtexto circular real: "ANTONIO PALACIOS · BROKER HIPOTECARIO · Nº E242 BANCO DE ESPAÑA". La credibilidad institucional hecha logo. Necesita tamaño; en favicon se simplifica.',
     Component: LogomarkP2,
   },
   {
@@ -943,7 +943,7 @@ export default function PreviewLogosPage() {
                   </span>
                 </div>
                 <p style={{ fontSize: 11, color: NAVY, opacity: 0.6, marginTop: 16, fontFamily: SERIF }}>
-                  Antonio Palacios Cambero · Broker hipotecario nº E242 · Presidente ANICI
+                  Antonio Palacios · Broker hipotecario nº E242 · Presidente ANICI
                 </p>
               </div>
               <div style={{ background: GOLD_LIGHT, border: '1px solid #E5E5E5', borderRadius: 8, padding: 24, textAlign: 'center' }}>
@@ -1048,7 +1048,7 @@ export default function PreviewLogosPage() {
                   </span>
                 </div>
                 <p style={{ fontSize: 11, color: NAVY, opacity: 0.6, marginTop: 16, fontFamily: "'Inter', sans-serif" }}>
-                  Antonio Palacios Cambero · Broker hipotecario nº E242 · Presidente ANICI
+                  Antonio Palacios · Broker hipotecario nº E242 · Presidente ANICI
                 </p>
               </div>
               <div style={{ background: GOLD_LIGHT, border: '1px solid #E5E5E5', borderRadius: 8, padding: 24, textAlign: 'center' }}>
@@ -1164,7 +1164,7 @@ export default function PreviewLogosPage() {
                   </span>
                 </div>
                 <p style={{ fontSize: 11, color: NAVY, opacity: 0.6, marginTop: 16, fontFamily: "'Inter', sans-serif" }}>
-                  Antonio Palacios Cambero · Broker hipotecario nº E242 · Presidente ANICI
+                  Antonio Palacios · Broker hipotecario nº E242 · Presidente ANICI
                 </p>
               </div>
 
@@ -1267,7 +1267,7 @@ export default function PreviewLogosPage() {
                   </span>
                 </div>
                 <p style={{ fontSize: 11, color: NAVY, opacity: 0.6, marginTop: 16, fontFamily: "'Inter', sans-serif" }}>
-                  Antonio Palacios Cambero · Broker hipotecario nº E242 · Presidente ANICI
+                  Antonio Palacios · Broker hipotecario nº E242 · Presidente ANICI
                 </p>
               </div>
               <div style={{ background: GOLD_LIGHT, border: '1px solid #E5E5E5', borderRadius: 8, padding: 24, textAlign: 'center' }}>
@@ -1368,7 +1368,7 @@ export default function PreviewLogosPage() {
                   </span>
                 </div>
                 <p style={{ fontSize: 11, color: NAVY, opacity: 0.6, marginTop: 16, fontFamily: "'Inter', sans-serif" }}>
-                  Antonio Palacios Cambero · Broker hipotecario nº E242 · Presidente ANICI
+                  Antonio Palacios · Broker hipotecario nº E242 · Presidente ANICI
                 </p>
               </div>
               <div style={{ background: GOLD_LIGHT, border: '1px solid #E5E5E5', borderRadius: 8, padding: 24, textAlign: 'center' }}>

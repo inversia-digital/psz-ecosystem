@@ -9,6 +9,7 @@ import {
 } from '@psz/seo'
 import { Button, Container, Faq, JsonLd, Section, TelegramCta } from '@psz/ui'
 import { getPostBySlug } from '../_posts'
+import { AnswerCard } from '../../_components/AnswerCard'
 
 const SLUG = 'broker-hipotecario-vs-ir-directo-al-banco'
 const URL = `${SITE_URLS.psz}/blog/${SLUG}`
@@ -108,6 +109,9 @@ export default function ArticlePage() {
       {/* BODY */}
       <Section tone="paper" padding="md">
         <Container size="md">
+          <AnswerCard question="¿Me conviene ir a un bróker hipotecario o directamente al banco?">
+            {'Ve directo al banco si tu perfil es sencillo (contrato indefinido, ingresos estables, poca deuda), tienes ahorrado más del 30 % del precio entre entrada y gastos, y tienes tiempo para comparar varias ofertas. Ve con un bróker si tu caso es complejo (autónomo, no residente, compra con sociedad o inversión), si tienes prisa o si quieres negociar mejor el tipo y las vinculaciones. Un bróker compensa cuando lo que consigue supera sus honorarios. En los dos casos, si eliges intermediario, comprueba que está inscrito en el Banco de España y que conoces sus honorarios antes de empezar.'}
+          </AnswerCard>
           <article className="prose-psz">
             <p className="text-lg">
               Voy a hacer algo poco habitual en alguien que vive de esto: te voy a decir cuándo{' '}

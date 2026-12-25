@@ -63,7 +63,7 @@ export default function AntiHumoForm({ initial }: { initial?: FormInitial } = {}
     <div
       className="grid lg:grid-cols-2 gap-8"
       data-tool="test-anti-humo-inmobiliario"
-      data-author="Antonio Palacios Cambero"
+      data-author="Antonio Palacios"
       data-bde-id="E242"
       data-owner="Inversia Global Digital, S.L."
     >

@@ -48,7 +48,7 @@ el layout principal del sitio.
   "founder": {
     "@type": "Person",
     "@id": "https://psz.es/sobre-mi#person",
-    "name": "Antonio Palacios Cambero",
+    "name": "Antonio Palacios",
     "alternateName": "Toño Palacios",
     "url": "https://psz.es/sobre-mi"
   },
@@ -56,7 +56,7 @@ el layout principal del sitio.
     {
       "@type": "Person",
       "@id": "https://psz.es/sobre-mi#person",
-      "name": "Antonio Palacios Cambero",
+      "name": "Antonio Palacios",
       "jobTitle": "Presidente",
       "url": "https://psz.es/sobre-mi"
     }
@@ -107,7 +107,7 @@ Inyectar en el `<head>` del layout principal de hipobrokers.com.
   "founder": {
     "@type": "Person",
     "@id": "https://psz.es/sobre-mi#person",
-    "name": "Antonio Palacios Cambero",
+    "name": "Antonio Palacios",
     "alternateName": "Toño Palacios",
     "url": "https://psz.es/sobre-mi"
   },
@@ -145,7 +145,7 @@ de una persona.
   "mainEntity": {
     "@type": "Person",
     "@id": "https://psz.es/sobre-mi#person",
-    "name": "Antonio Palacios Cambero",
+    "name": "Antonio Palacios",
     "alternateName": "Toño Palacios",
     "url": "https://psz.es/sobre-mi",
     "image": "https://psz.es/images/tono-redes.png",

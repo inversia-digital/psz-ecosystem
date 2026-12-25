@@ -9,6 +9,7 @@ import {
 } from '@psz/seo'
 import { Button, Container, Faq, JsonLd, Section, TelegramCta } from '@psz/ui'
 import { getPostBySlug } from '../_posts'
+import { AnswerCard } from '../../_components/AnswerCard'
 
 const SLUG = 'comprar-inmueble-a-traves-de-sociedad'
 const URL = `${SITE_URLS.psz}/blog/${SLUG}`
@@ -108,6 +109,9 @@ export default function ArticlePage() {
       {/* BODY */}
       <Section tone="paper" padding="md">
         <Container size="md">
+          <AnswerCard question="¿Es mejor comprar un piso para alquilar a mi nombre o con una sociedad?">
+            {'Con un solo piso que alquilas para cobrar la renta cada mes, lo normal es que salga mejor comprarlo a tu nombre: conservas la reducción del IRPF por alquiler de vivienda y no pagas los costes anuales de una sociedad. La sociedad empieza a tener sentido cuando se dan varias cosas a la vez: tienes varios inmuebles, reinviertes los beneficios en lugar de gastarlos, tu tipo marginal de IRPF es alto y quieres ordenar el patrimonio o invertir con socios. Tiene tres costes que hay que contar antes: gestoría y contabilidad todos los años, doble tributación al repartir dividendos y una financiación bancaria más exigente. Esto es una orientación, no asesoramiento fiscal: la decisión depende de tu caso.'}
+          </AnswerCard>
           <article className="prose-psz">
             <p className="text-lg">
               "¿Y no me sale mejor montar una sociedad?" Es una de las preguntas que más me hacen los

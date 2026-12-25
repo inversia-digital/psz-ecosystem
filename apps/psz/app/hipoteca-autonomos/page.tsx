@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Hipoteca para autónomos · Guía operativa por Antonio Palacios Cambero',
+    title: 'Hipoteca para autónomos · Guía operativa por Antonio Palacios',
     description:
       'Requisitos reales, documentación, bancos receptivos, trucos IRPF y errores típicos del autónomo al pedir hipoteca. Por Toño Palacios broker E242.',
     authors: [TONO.fullName],
@@ -154,7 +154,7 @@ export default function HipotecaAutonomosPage() {
             alta en RETA al corriente, rendimiento neto declarado que justifique un{' '}
             <strong>ratio de esfuerzo ≤35%</strong>, sin incidencias en CIRBE. La banca minorista financia
             hasta <strong>70-75% LTV</strong> en primera vivienda (vs 80% del asalariado), con TIN +0,2-0,5 pp
-            sobre la mediana. Antonio Palacios Cambero, broker hipotecario nº E242, conoce los cupos
+            sobre la mediana. Antonio Palacios, broker hipotecario nº E242, conoce los cupos
             internos por trimestre y dirige la operación al banco correcto para perfil autónomo.
           </AnswerCard>
         </Container>

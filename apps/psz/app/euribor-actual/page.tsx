@@ -266,7 +266,7 @@ export default async function EuriborActualPage() {
             la media mensual que se aplica a las revisiones, actualizados cada día hábil sin
             intervención manual. Incluye el histórico desde 2008, cómo afecta a tu cuota, cuándo
             se aplica en revisiones y qué hacer si tu hipoteca variable se va a revisar. Por
-            Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242 (Banco de
+            Antonio Palacios (Toño Palacios), broker hipotecario nº E242 (Banco de
             España) y presidente de ANICI.
           </p>
         </Container>

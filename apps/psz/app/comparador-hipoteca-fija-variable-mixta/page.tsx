@@ -329,7 +329,7 @@ export default function ComparadorPage() {
               <SelloPalacios variant="inline" />
             </div>
             <h2 className="text-2xl font-bold text-navy-800 mb-3">
-              Diseñada por Antonio Palacios Cambero (Toño Palacios)
+              Diseñada por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-navy-700 leading-relaxed mb-3">
               Este comparador lo he diseñado yo, no es la suma de tres simuladores genéricos. La

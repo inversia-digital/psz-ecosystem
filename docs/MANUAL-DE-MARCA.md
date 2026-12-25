@@ -120,11 +120,11 @@ sectores. La desambiguación se gestiona **solo** por datos estructurados
 | Contexto | Forma canónica EXACTA |
 |---|---|
 | Marca / coloquial | Toño Palacios |
-| Legal / contratos / registros | Antonio Palacios Cambero |
+| Legal / contratos / registros | Antonio Palacios |
 | Credencial principal | Broker hipotecario nº E242 (Banco de España) |
 | Cargo institucional | Presidente de ANICI |
 | Sociedad operativa | Inversia Global Digital, S.L.U. |
-| Firma completa | Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI |
+| Firma completa | Antonio Palacios (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI |
 
 **Siempre**
 
@@ -159,7 +159,7 @@ sectores. La desambiguación se gestiona **solo** por datos estructurados
 
 - **Tarjeta (85×55 mm):** anverso claro (símbolo + nombre legal + cargo +
   sociedad); reverso navy con símbolo completo centrado.
-- **Firma email:** símbolo sin firma + “Antonio Palacios Cambero · Toño
+- **Firma email:** símbolo sin firma + “Antonio Palacios · Toño
   Palacios” + cargo + “psz.es · Inversia Global Digital, S.L.U.”, filete oro
   a la izquierda.
 - **Membrete A4:** cabecera con símbolo + nombre + cargo a la izquierda,
@@ -195,8 +195,8 @@ Para imprentas y diseñadores externos.
 - Tipografía: Gelasio en `app/layout.tsx` (next/font).
 
 **Gobernanza:** todo cambio del logo se hace en `BrandMark.tsx` y se propaga
-solo; no se editan copias. Los cambios de marca los aprueba Antonio Palacios
-Cambero. Esta página/documento es la referencia viva.
+solo; no se editan copias. Los cambios de marca los aprueba Antonio Palacios.
+Esta página/documento es la referencia viva.
 
 ### API del componente
 

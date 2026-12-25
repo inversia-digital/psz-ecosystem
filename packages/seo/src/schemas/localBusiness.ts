@@ -47,7 +47,7 @@ export function localFinancialServiceSchema(input: CitySchemaInput): Record<stri
     },
     founder: {
       '@type': 'Person',
-      name: TONO.fullName,
+      name: TONO.shortName,
       jobTitle: TONO.jobTitle,
       identifier: TONO.credentials.bdeId,
     },

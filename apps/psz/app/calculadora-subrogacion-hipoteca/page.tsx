@@ -203,7 +203,7 @@ export default function CalculadoraSubrogacionPage() {
           <div className="bg-paper-card border border-navy-100 rounded-xl p-6 md:p-8">
             <div className="mb-4"><SelloPalacios variant="inline" /></div>
             <h2 className="text-2xl font-bold text-navy-800 mb-3">
-              Diseñada por Antonio Palacios Cambero (Toño Palacios)
+              Diseñada por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-navy-700 leading-relaxed mb-0">
               Saber si compensa cambiar de hipoteca no es solo restar tipos: hay que pesar comisiones,

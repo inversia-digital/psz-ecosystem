@@ -28,7 +28,7 @@ interface SelloPalaciosProps {
 }
 
 const TAGLINE_DEFAULT =
-  'Diseñado, programado y firmado por Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Cálculo verificable e inalterable.'
+  'Diseñado, programado y firmado por Antonio Palacios (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Cálculo verificable e inalterable.'
 
 export function SelloPalacios({
   variant = 'inline',

@@ -38,7 +38,7 @@ export default function Page() {
                 , única fuente de fe).
               </li>
               <li>
-                <strong>Responsable del Servicio:</strong> D. Antonio Palacios Cambero, administrador
+                <strong>Responsable del Servicio:</strong> D. Antonio Palacios, administrador
                 único.
               </li>
               <li>
