@@ -161,7 +161,7 @@ export const HONORARIOS_GRUPOS: ServiceGroup[] = [
     subtitle: 'Lo que diferencia a un broker regulado de cualquier intermediario.',
     items: [
       'Inscripción pública en el Banco de España con el número E242, verificable por cualquier ciudadano en el registro oficial.',
-      'Pertenencia y presidencia de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario), con código deontológico vinculante y verificador propio.',
+      'Pertenencia y presidencia de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario), con código deontológico vinculante y verificador propio.',
       'Seguro de responsabilidad civil profesional vigente conforme a la Ley 5/2019.',
       'Formación continua acreditada según el RD 309/2019.',
       'Procedimiento de reclamaciones documentado y mediación previa antes de cualquier acción judicial (Ley 5/2012).',

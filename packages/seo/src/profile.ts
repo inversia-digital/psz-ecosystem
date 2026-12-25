@@ -81,7 +81,7 @@ export const TONO = {
    * NO sobreenfatizar Zaragoza — la oficina está allí pero el servicio es nacional.
    */
   shortDescription:
-    'Broker hipotecario registrado en Banco de España con el número E242. Presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario) y asociado ANICI-001. Asesoría hipotecaria en toda España.',
+    'Broker hipotecario registrado en Banco de España con el número E242. Presidente de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario) y asociado ANICI-001. Asesoría hipotecaria en toda España.',
   image: 'https://psz.es/images/tono-palacios.jpg',
   credentials: {
     bdeId: 'E242',
@@ -217,7 +217,7 @@ export const PRENSA = [
 ] as const
 
 export const ANICI = {
-  legalName: 'Asociación Nacional de Intermediarios en Crédito Inmobiliario',
+  legalName: 'Asociación Nacional de Intermediarios de Crédito Inmobiliario',
   shortName: 'ANICI',
   taxId: 'G21975008',
   presidentName: TONO.fullName,

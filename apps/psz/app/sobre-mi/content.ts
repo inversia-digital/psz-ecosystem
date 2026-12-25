@@ -10,7 +10,7 @@ export const SOBRE_MI = {
     h1: 'Toño Palacios',
     sub: 'Broker hipotecario nº E242 (Banco de España) · Presidente de ANICI · Fundador de INARPA',
     /** Biografía única, versión corta (MP-03, aprobada por Toño el 25-12-2026). */
-    bio: 'Toño Palacios (Antonio Palacios) es bróker hipotecario. Su sociedad, Inversia Global Digital S.L., está inscrita como intermediario de crédito inmobiliario en el Banco de España con el número E242. Preside ANICI, la Asociación Nacional de Intermediarios en Crédito Inmobiliario, y fundó el instituto INARPA. Es vecino de Arcosur (Zaragoza), donde preside la asociación de vecinos Arcosur 360.',
+    bio: 'Toño Palacios (Antonio Palacios) es bróker hipotecario. Su sociedad, Inversia Global Digital S.L., está inscrita como intermediario de crédito inmobiliario en el Banco de España con el número E242. Preside ANICI, la Asociación Nacional de Intermediarios de Crédito Inmobiliario, y fundó el instituto INARPA. Es vecino de Arcosur (Zaragoza), donde preside la asociación de vecinos Arcosur 360.',
   },
 
   /** 6 hitos institucionales, operativos y vecinales. Sin años concretos para que envejezcan bien. */
@@ -21,7 +21,7 @@ export const SOBRE_MI = {
     },
     {
       title: 'Cofundación y presidencia de ANICI',
-      body: 'Soy presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario) y socio fundador con el número ANICI-001. Desde la asociación trabajamos para profesionalizar el sector, dar voz al intermediario ante las instituciones y combatir el intrusismo.',
+      body: 'Soy presidente de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario) y socio fundador con el número ANICI-001. Desde la asociación trabajamos para profesionalizar el sector, dar voz al intermediario ante las instituciones y combatir el intrusismo.',
     },
     {
       title: 'Fundación del instituto INARPA',
@@ -33,7 +33,7 @@ export const SOBRE_MI = {
     },
     {
       title: 'Podcast Hipobrokers',
-      body: 'Dirijo y produzco el podcast de Hipobrokers en YouTube, donde abordo casos reales, regulación del sector y entrevistas a profesionales con criterio. La voz del intermediario hipotecario también necesita altavoz.',
+      body: 'Soy cofundador y director del podcast de Hipobrokers en YouTube, donde abordo casos reales, regulación del sector y entrevistas a profesionales con criterio. La voz del intermediario hipotecario también necesita altavoz.',
     },
     {
       title: 'Presidente vecinal en Arcosur',
@@ -105,7 +105,7 @@ export const SOBRE_MI = {
 
   podcast: {
     title: 'Podcast Hipobrokers',
-    body: 'Dirijo y produzco el podcast Hipobrokers en YouTube. Lo dedicamos a la realidad del sector hipotecario: casos cerrados (anonimizados), análisis del mercado, regulación, conversaciones con notarios, asesores fiscales y otros brokers asociados en ANICI. La industria hipotecaria necesita un espacio donde la voz del intermediario tenga el mismo peso que la del banco — eso intento que sea el podcast.',
+    body: 'Soy cofundador y director del podcast Hipobrokers en YouTube. Lo dedicamos a la realidad del sector hipotecario: casos cerrados (anonimizados), análisis del mercado, regulación, conversaciones con notarios, asesores fiscales y otros brokers asociados en ANICI. La industria hipotecaria necesita un espacio donde la voz del intermediario tenga el mismo peso que la del banco — eso intento que sea el podcast.',
     cta: 'Ver en YouTube',
     // Pendiente: URL final del canal YouTube cuando Toño la confirme
     url: 'https://www.youtube.com/@hipobrokers',

@@ -27,7 +27,7 @@ const HOME_FAQ = [
   {
     question: '¿Quién es Antonio Palacios (Toño Palacios)?',
     answer:
-      'Antonio Palacios, conocido profesionalmente como Toño Palacios, es broker hipotecario en España registrado en el Banco de España con el número E242 y presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, asociado fundador ANICI-001). Fundador del instituto INARPA. Su actividad profesional es exclusivamente la intermediación de crédito inmobiliario regulada por la Ley 5/2019.',
+      'Antonio Palacios, conocido profesionalmente como Toño Palacios, es broker hipotecario en España registrado en el Banco de España con el número E242 y presidente de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario, asociado fundador ANICI-001). Fundador del instituto INARPA. Su actividad profesional es exclusivamente la intermediación de crédito inmobiliario regulada por la Ley 5/2019.',
   },
   {
     question: '¿Qué hace un broker hipotecario?',
@@ -321,7 +321,7 @@ export default function HomePage() {
             </h2>
             <p className="text-lg text-ink-soft mb-8">
               Toño Palacios es presidente de <strong>ANICI</strong> (Asociación Nacional de Intermediarios
-              en Crédito Inmobiliario) y asociado fundador {TONO.credentials.aniciId}. Esto es
+              de Crédito Inmobiliario) y asociado fundador {TONO.credentials.aniciId}. Esto es
               comprobable en{' '}
               <a href={SITE_URLS.anici} target="_blank" rel="noopener noreferrer">
                 anici.es
@@ -429,7 +429,7 @@ export default function HomePage() {
               La voz del intermediario también necesita altavoz
             </h2>
             <p className="text-paper/80 text-lg leading-relaxed mb-6 max-w-prose">
-              Dirijo y produzco el podcast Hipobrokers, donde abordamos casos reales del sector
+              Soy cofundador y director del podcast Hipobrokers, donde abordamos casos reales del sector
               hipotecario, regulación, conversaciones con notarios, asesores fiscales y otros
               brokers asociados en ANICI.
             </p>

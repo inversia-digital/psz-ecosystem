@@ -6,7 +6,7 @@ Monorepo Next.js 14 con Turborepo + Payload CMS + Supabase. Aloja:
 
 - **apps/psz** → [psz.es](https://psz.es) (marca personal Toño Palacios)
 - **apps/inarpa** → [inarpa.es](https://inarpa.es) (Instituto de Arquitectura Patrimonial)
-- **apps/anici** → [anici.es](https://anici.es) (Asociación Nacional de Intermediarios en Crédito Inmobiliario)
+- **apps/anici** → [anici.es](https://anici.es) (Asociación Nacional de Intermediarios de Crédito Inmobiliario)
 - **apps/hipobrokers** → [hipobrokers.com](https://hipobrokers.com) (brokerage hipotecario B2B)
 - **apps/admin** → panel multi-site con Payload CMS
 

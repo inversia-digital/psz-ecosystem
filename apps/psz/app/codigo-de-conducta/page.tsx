@@ -20,7 +20,7 @@ export default function Page() {
               Toño Palacios y INVERSIA GLOBAL DIGITAL, S.L. asumen los siguientes compromisos
               deontológicos en el ejercicio de su actividad como intermediarios de crédito
               inmobiliario, derivados tanto de la normativa vigente (Ley 5/2019, Real Decreto
-              309/2019) como de su pertenencia a ANICI (Asociación Nacional de Intermediarios en
+              309/2019) como de su pertenencia a ANICI (Asociación Nacional de Intermediarios de
               Crédito Inmobiliario), de la que Toño Palacios es presidente.
             </p>
 
