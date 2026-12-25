@@ -136,7 +136,7 @@ export default function HerramientasHubPage() {
           </h1>
           <p className="speakable-summary text-lg text-paper/85 max-w-3xl">
             {HERRAMIENTAS_LIVE.length} herramientas hipotecarias profesionales que he diseñado y
-            programado yo mismo, <strong className="text-paper">Antonio Palacios Cambero</strong>{' '}
+            programado yo mismo, <strong className="text-paper">Antonio Palacios</strong>{' '}
             (Toño Palacios), broker hipotecario nº E242 (Banco de España) y presidente de ANICI.
             Lógica propietaria basada en los criterios reales de scoring bancario, cálculo
             server-side, sin registro, gratis.
@@ -287,7 +287,7 @@ export default function HerramientasHubPage() {
             tagline={
               <>
                 Todas las calculadoras del catálogo llevan El Sello Palacios: diseñadas y
-                programadas por <strong>Antonio Palacios Cambero</strong> (Toño Palacios), broker
+                programadas por <strong>Antonio Palacios</strong> (Toño Palacios), broker
                 hipotecario nº E242 (Banco de España) y presidente de ANICI. Los rangos críticos
                 que disparan los avisos son criterios reales de mesa de riesgos extraídos de la
                 experiencia con +20 entidades — no fórmulas matemáticas de manual. Propiedad

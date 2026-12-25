@@ -7,7 +7,7 @@
 export const SOBRE_MI = {
   hero: {
     eyebrow: 'Sobre Toño Palacios',
-    h1: 'Antonio Palacios Cambero',
+    h1: 'Antonio Palacios',
     sub: 'Broker hipotecario nº E242 (Banco de España) · Presidente de ANICI · Fundador de INARPA',
   },
 

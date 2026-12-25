@@ -136,7 +136,7 @@ export default function ManualDeMarcaPage() {
               Toño Palacios
             </h1>
             <p style={{ fontSize: 15, color: 'rgba(255,255,255,0.75)', margin: 0, lineHeight: 1.5 }}>
-              Antonio Palacios Cambero · Broker hipotecario nº E242 (Banco de España) ·
+              Antonio Palacios · Broker hipotecario nº E242 (Banco de España) ·
               Presidente de ANICI. Versión 2.0 · documento interno.
             </p>
           </div>
@@ -614,11 +614,11 @@ export default function ManualDeMarcaPage() {
               <tbody>
                 {[
                   ['Marca / coloquial', 'Toño Palacios'],
-                  ['Legal / contratos / registros', 'Antonio Palacios Cambero'],
+                  ['Legal / contratos / registros', 'Antonio Palacios'],
                   ['Credencial principal', 'Broker hipotecario nº E242 (Banco de España)'],
                   ['Cargo institucional', 'Presidente de ANICI'],
                   ['Sociedad operativa', 'Inversia Global Digital, S.L.'],
-                  ['Firma completa', 'Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI'],
+                  ['Firma completa', 'Antonio Palacios (Toño Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI'],
                 ].map((r, i) => (
                   <tr key={i} style={{ borderTop: '1px solid #EFEDE6' }}>
                     <td style={{ padding: '12px 16px', color: INK_MUTED }}>{r[0]}</td>
@@ -714,7 +714,7 @@ export default function ManualDeMarcaPage() {
                 <BrandMark size={52} bg="light" registry={false} title={null} />
                 <div>
                   <p style={{ fontSize: 17, fontWeight: 800, color: NAVY, margin: 0 }}>
-                    Antonio Palacios Cambero
+                    Antonio Palacios
                   </p>
                   <p style={{ fontSize: 11, color: INK_MUTED, margin: '3px 0 0', letterSpacing: 0.5 }}>
                     Broker hipotecario nº E242 · Presidente de ANICI
@@ -756,7 +756,7 @@ export default function ManualDeMarcaPage() {
                 <BrandMark size={56} bg="light" registry={false} title={null} />
                 <div>
                   <p style={{ fontSize: 15, fontWeight: 800, color: NAVY, margin: 0 }}>
-                    Antonio Palacios Cambero <span style={{ color: INK_MUTED, fontWeight: 500 }}>· Toño Palacios</span>
+                    Antonio Palacios <span style={{ color: INK_MUTED, fontWeight: 500 }}>· Toño Palacios</span>
                   </p>
                   <p style={{ fontSize: 12, color: NAVY, margin: '3px 0 0' }}>
                     Broker hipotecario nº E242 (Banco de España) · Presidente de ANICI
@@ -885,7 +885,7 @@ export default function ManualDeMarcaPage() {
             <p style={{ fontSize: 13.5, color: NAVY, marginTop: 16, lineHeight: 1.6 }}>
               <strong>Gobernanza:</strong> cualquier cambio del logo se hace en
               <code> BrandMark.tsx</code> y se propaga solo. No se editan copias. Cambios de marca
-              los aprueba Antonio Palacios Cambero; esta página es la referencia viva.
+              los aprueba Antonio Palacios; esta página es la referencia viva.
             </p>
           </Card>
           <p style={{ fontSize: 12, color: INK_MUTED, marginTop: 28, textAlign: 'center' }}>

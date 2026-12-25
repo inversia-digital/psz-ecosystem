@@ -1,6 +1,6 @@
 # PSZ Ecosystem
 
-Ecosistema digital de **Toño Palacios** (Antonio Palacios Cambero) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI.
+Ecosistema digital de **Toño Palacios** (Antonio Palacios) — broker hipotecario nº E242 (Banco de España) y presidente de ANICI.
 
 Monorepo Next.js 14 con Turborepo + Payload CMS + Supabase. Aloja:
 

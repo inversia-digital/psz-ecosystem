@@ -497,7 +497,7 @@ export function RoiPdfDocument({ result, fechaIso, canaryToken }: RoiPdfProps) {
   return (
     <Document
       title="Análisis de rentabilidad inmobiliaria · El Pulso Palacios"
-      author="Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242 (Banco de España) — presidente ANICI"
+      author="Antonio Palacios (Toño Palacios) — broker hipotecario nº E242 (Banco de España) — presidente ANICI"
       subject="Análisis propietario de rentabilidad de adquisición y rentabilidad real para inversión inmobiliaria. Calculadora de psz.es."
       keywords={keywords}
       creator="psz.es / Inversia Global Digital, S.L. (CIF B75281394)"

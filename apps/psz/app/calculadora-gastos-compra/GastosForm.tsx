@@ -16,7 +16,7 @@ export default function GastosForm() {
     <div
       className="grid lg:grid-cols-2 gap-8"
       data-tool="calculadora-gastos-compra"
-      data-author="Antonio Palacios Cambero"
+      data-author="Antonio Palacios"
       data-author-alias="Toño Palacios"
       data-author-url="https://psz.es/sobre-mi"
       data-bde-id="E242"

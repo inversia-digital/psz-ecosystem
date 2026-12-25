@@ -61,13 +61,13 @@ const URL = `${SITE_URLS.psz}/sobre-mi`
 export const metadata: Metadata = {
   title: 'Sobre Toño Palacios · Broker hipotecario E242 y presidente de ANICI',
   description:
-    'Antonio Palacios Cambero (Toño): broker hipotecario nº E242 en Banco de España, presidente y socio fundador de ANICI, fundador de INARPA. Equipo de brokers asociados en ANICI en toda España.',
+    'Antonio Palacios (Toño): broker hipotecario nº E242 en Banco de España, presidente y socio fundador de ANICI, fundador de INARPA. Equipo de brokers asociados en ANICI en toda España.',
   alternates: { canonical: URL },
   openGraph: {
     url: URL,
     title: 'Sobre Toño Palacios · Broker hipotecario E242 y presidente de ANICI',
     description:
-      'Antonio Palacios Cambero (Toño): broker hipotecario nº E242, presidente de ANICI, fundador de INARPA. Equipo de brokers en toda España.',
+      'Antonio Palacios (Toño): broker hipotecario nº E242, presidente de ANICI, fundador de INARPA. Equipo de brokers en toda España.',
     type: 'profile',
     locale: 'es_ES',
   },
@@ -126,7 +126,7 @@ export default function SobreMiPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/tono-formal.jpg"
-                alt="Antonio (Toño) Palacios Cambero, broker hipotecario nº E242 y presidente de ANICI"
+                alt="Antonio (Toño) Palacios, broker hipotecario nº E242 y presidente de ANICI"
                 className="w-full h-full object-cover"
               />
             </div>

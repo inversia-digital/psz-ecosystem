@@ -41,7 +41,7 @@ export default function AvisoLegalPage() {
               INVERSIA GLOBAL DIGITAL, S.L. o, en su caso, por sociedades, profesionales o
               colaboradores vinculados al grupo, lo cual será informado al usuario antes de la
               contratación cuando resulte aplicable. La marca personal "Toño Palacios" es el
-              nombre profesional de Antonio Palacios Cambero, fundador y administrador del grupo.
+              nombre profesional de Antonio Palacios, fundador y administrador del grupo.
             </p>
 
             <h2>2. Actividad regulada</h2>

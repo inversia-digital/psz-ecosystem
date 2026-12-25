@@ -72,8 +72,8 @@ export const SOCIAL_LINKS = [
 export type SocialPlatform = (typeof SOCIAL_LINKS)[number]['platform']
 
 export const TONO = {
-  fullName: 'Antonio Palacios Cambero',
-  alternateNames: ['Toño Palacios', 'Antonio Palacios'],
+  fullName: 'Toño Palacios',
+  alternateNames: ['Antonio Palacios'],
   shortName: 'Toño Palacios',
   jobTitle: 'Broker hipotecario y Presidente de ANICI',
   /**
@@ -205,7 +205,7 @@ export const HIPOBROKERS = {
  */
 export const TEAM = [
   {
-    name: 'Antonio Palacios Cambero',
+    name: 'Antonio Palacios',
     shortName: 'Toño Palacios',
     role: 'Fundador · Broker hipotecario nº E242 · Presidente de ANICI',
     bio: 'Más de [X] operaciones hipotecarias cerradas en toda España. Presidente de ANICI desde su fundación. Fundador del instituto INARPA. Productor y conductor del podcast Hipobrokers.',

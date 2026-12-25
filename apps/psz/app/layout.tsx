@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   publisher: 'Inversia Global Digital, S.L.',
   generator: 'Next.js',
   other: {
-    'copyright': `© ${new Date().getFullYear()} Inversia Global Digital, S.L. (CIF B75281394). Diseño y código de Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242 (Banco de España). https://psz.es/sobre-mi`,
-    'designer': 'Antonio Palacios Cambero (Toño Palacios) — broker hipotecario nº E242',
+    'copyright': `© ${new Date().getFullYear()} Inversia Global Digital, S.L. (CIF B75281394). Diseño y código de Antonio Palacios (Toño Palacios), broker hipotecario nº E242 (Banco de España). https://psz.es/sobre-mi`,
+    'designer': 'Antonio Palacios (Toño Palacios) — broker hipotecario nº E242',
     'owner': 'Inversia Global Digital, S.L. — CIF B75281394 — https://psz.es',
     'reply-to': 'info@inversiadigital.es',
     'identifier-URL': SITE_URLS.psz,
@@ -133,7 +133,7 @@ function SourceCredit() {
 ═══════════════════════════════════════════════════════════════════════════════
   psz.es — Calculadoras y contenido propiedad intelectual de:
 
-  Antonio Palacios Cambero ("Toño Palacios")
+  Antonio Palacios ("Toño Palacios")
   Broker hipotecario nº E242 (Banco de España, Ley 5/2019)
   Presidente de ANICI · Asociado fundador ANICI-001
   Fundador del instituto INARPA

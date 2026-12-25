@@ -29,7 +29,7 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
     name: TONO.fullName,
     alternateName: [...TONO.alternateNames],
     givenName: 'Antonio',
-    familyName: 'Palacios Cambero',
+    familyName: 'Palacios',
     additionalName: 'Toño',
     url: `${SITE_URLS.psz}/sobre-mi`,
     mainEntityOfPage: `${SITE_URLS.psz}/sobre-mi`,

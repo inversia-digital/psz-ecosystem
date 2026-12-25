@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Tipos de hipoteca en España · Guía operativa por Antonio Palacios Cambero',
+    title: 'Tipos de hipoteca en España · Guía operativa por Antonio Palacios',
     description:
       'Fija, variable, mixta y modalidades menos habituales con criterios de elección por perfil y gotchas contractuales. Por Toño Palacios broker E242.',
     authors: [TONO.fullName],
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Tipos de hipoteca España · psz.es',
-    description: 'Modalidades, perfiles y gotchas. Por Antonio Palacios Cambero, broker E242.',
+    description: 'Modalidades, perfiles y gotchas. Por Antonio Palacios, broker E242.',
   },
 }
 
@@ -141,7 +141,7 @@ export default function TiposHipotecaPage() {
             variable). Además existen modalidades menos habituales como IRPH, multidivisa,
             hipoteca inversa (para mayores de 65) y bonificaciones tipo hipoteca verde. La
             elección depende del horizonte de permanencia, perfil de riesgo y previsión sobre
-            los tipos. Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242,
+            los tipos. Antonio Palacios (Toño Palacios), broker hipotecario nº E242,
             integra estos criterios con la oferta real de +20 entidades.
           </AnswerCard>
         </Container>

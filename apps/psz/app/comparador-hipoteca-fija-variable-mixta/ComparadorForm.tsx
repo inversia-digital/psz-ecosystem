@@ -60,7 +60,7 @@ export default function ComparadorForm() {
     <div
       className="space-y-8"
       data-tool="comparador-hipoteca-fija-variable-mixta"
-      data-author="Antonio Palacios Cambero"
+      data-author="Antonio Palacios"
       data-author-alias="Toño Palacios"
       data-author-url="https://psz.es/sobre-mi"
       data-bde-id="E242"

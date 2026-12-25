@@ -15,7 +15,7 @@ export const PILLAR_TIPOS_HIPOTECA = {
     eyebrow: 'Guía pillar · Modalidades hipotecarias',
     h1: 'Tipos de hipoteca en España',
     sub:
-      'Las 3 modalidades principales (fija, variable, mixta) más las menos habituales (IRPH, multidivisa, hipoteca inversa, hipoteca verde, inversión y subrogación). A quién encaja cada una, cuándo conviene cada elección y los gotchas operativos que rara vez se cuentan. Por Antonio Palacios Cambero (Toño Palacios), broker hipotecario nº E242 (Banco de España) y presidente de ANICI.',
+      'Las 3 modalidades principales (fija, variable, mixta) más las menos habituales (IRPH, multidivisa, hipoteca inversa, hipoteca verde, inversión y subrogación). A quién encaja cada una, cuándo conviene cada elección y los gotchas operativos que rara vez se cuentan. Por Antonio Palacios (Toño Palacios), broker hipotecario nº E242 (Banco de España) y presidente de ANICI.',
   },
 
   // Las 3 modalidades principales en detalle

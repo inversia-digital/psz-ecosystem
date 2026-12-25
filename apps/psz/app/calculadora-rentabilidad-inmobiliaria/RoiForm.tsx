@@ -50,7 +50,7 @@ export default function RoiForm() {
     <div
       className="space-y-8"
       data-tool="calculadora-rentabilidad-inmobiliaria"
-      data-author="Antonio Palacios Cambero"
+      data-author="Antonio Palacios"
       data-author-alias="Toño Palacios"
       data-author-url="https://psz.es/sobre-mi"
       data-bde-id="E242"

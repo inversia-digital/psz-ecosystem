@@ -451,7 +451,7 @@ export default function CalculadoraRentabilidadPage() {
               <SelloPalacios variant="inline" />
             </div>
             <h2 className="text-2xl font-bold text-navy-800 mb-3">
-              Diseñada por Antonio Palacios Cambero (Toño Palacios)
+              Diseñada por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-ink-soft leading-relaxed mb-3">
               Esta calculadora la he diseñado yo, no una empresa de software inmobiliario genérica.
