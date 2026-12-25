@@ -43,16 +43,16 @@ export function webApplicationSchema(input: WebAppInput) {
     creator: {
       '@type': 'Person',
       '@id': 'https://psz.es/sobre-mi#person',
-      name: TONO.fullName,
-      alternateName: TONO.shortName,
+      name: TONO.shortName,
+      alternateName: TONO.fullName,
       url: 'https://psz.es/sobre-mi',
       jobTitle: TONO.jobTitle,
     },
     author: {
       '@type': 'Person',
       '@id': 'https://psz.es/sobre-mi#person',
-      name: TONO.fullName,
-      alternateName: TONO.shortName,
+      name: TONO.shortName,
+      alternateName: TONO.fullName,
       url: 'https://psz.es/sobre-mi',
     },
     publisher: {

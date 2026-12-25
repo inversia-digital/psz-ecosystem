@@ -68,7 +68,7 @@ export function professionalServiceSchema(
     },
     founder: {
       '@type': 'Person',
-      name: TONO.fullName,
+      name: TONO.shortName,
       jobTitle: TONO.jobTitle,
       identifier: TONO.credentials.bdeId,
     },

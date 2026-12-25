@@ -6,12 +6,14 @@
 
 export const SOBRE_MI = {
   hero: {
-    eyebrow: 'Sobre Toño Palacios',
-    h1: 'Antonio Palacios',
+    eyebrow: 'Sobre mí',
+    h1: 'Toño Palacios',
     sub: 'Broker hipotecario nº E242 (Banco de España) · Presidente de ANICI · Fundador de INARPA',
+    /** Biografía única, versión corta (MP-03, aprobada por Toño el 25-12-2026). */
+    bio: 'Toño Palacios (Antonio Palacios) es bróker hipotecario. Su sociedad, Inversia Global Digital S.L., está inscrita como intermediario de crédito inmobiliario en el Banco de España con el número E242. Preside ANICI, la Asociación Nacional de Intermediarios en Crédito Inmobiliario, y fundó el instituto INARPA. Es vecino de Arcosur (Zaragoza), donde preside la asociación de vecinos Arcosur 360.',
   },
 
-  /** 5 hitos institucionales y operativos. Sin años concretos para que envejezcan bien. */
+  /** 6 hitos institucionales, operativos y vecinales. Sin años concretos para que envejezcan bien. */
   milestones: [
     {
       title: 'Registro Banco de España nº E242',
@@ -32,6 +34,10 @@ export const SOBRE_MI = {
     {
       title: 'Podcast Hipobrokers',
       body: 'Dirijo y produzco el podcast de Hipobrokers en YouTube, donde abordo casos reales, regulación del sector y entrevistas a profesionales con criterio. La voz del intermediario hipotecario también necesita altavoz.',
+    },
+    {
+      title: 'Presidente vecinal en Arcosur',
+      body: 'Además de mi trabajo como bróker, presido Arcosur 360, la asociación de vecinos del barrio de Zaragoza donde vivo. Desde ahí defendemos los servicios que el barrio necesita y hemos puesto en marcha proyectos como La Despensa de Arcosur. La prensa me cita en esa labor como Antonio Palacios.',
     },
   ],
 

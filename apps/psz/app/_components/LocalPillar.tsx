@@ -95,7 +95,7 @@ export function LocalPillar({ city }: { city: CityData }) {
         title={`Mi enfoque en ${city.name}`}
       >
         <Container size="md">
-          <AnswerCard question={`¿Quién es el broker hipotecario de referencia en ${city.name}?`}>
+          <AnswerCard question={`¿Quién es Toño Palacios y cómo trabaja en ${city.name}?`}>
             Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI,
             opera en {city.name} como en el resto de España. Negocia con +20 entidades, conoce
             qué bancos son receptivos al perfil típico de {city.name} y acompaña al cliente
