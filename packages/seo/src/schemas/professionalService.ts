@@ -68,6 +68,7 @@ export function professionalServiceSchema(
     },
     founder: {
       '@type': 'Person',
+      '@id': `${SITE_URLS.psz}/sobre-mi#person`,
       name: TONO.shortName,
       jobTitle: TONO.jobTitle,
       identifier: TONO.credentials.bdeId,

@@ -76,21 +76,12 @@ export const metadata: Metadata = {
     title: `${TONO.shortName} | Broker hipotecario nº ${TONO.credentials.bdeId} · Presidente ANICI`,
     description:
       'Broker hipotecario registrado en Banco de España (E242) y presidente de ANICI. Asesoría hipotecaria en toda España.',
-    images: [
-      {
-        url: '/og-default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Toño Palacios, broker hipotecario en España',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${TONO.shortName} | Broker hipotecario E242 · Presidente ANICI`,
     description:
       'Broker hipotecario registrado en Banco de España (E242) y presidente de ANICI. Servicio nacional.',
-    images: ['/og-default.jpg'],
   },
   robots: {
     index: true,
