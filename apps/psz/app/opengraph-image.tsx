@@ -1,5 +1,4 @@
 import { ImageResponse } from 'next/og'
-import { brandMarkDataUri } from './_components/BrandMark'
 
 export const runtime = 'edge'
 export const alt = 'Toño Palacios, broker hipotecario nº E242 en España'
@@ -49,15 +48,16 @@ export default async function Image() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div
             style={{
+              display: 'flex',
+              flexDirection: 'column',
               fontSize: 84,
               fontWeight: 800,
               lineHeight: 1.05,
               letterSpacing: -1.5,
             }}
           >
-            Broker hipotecario
-            <br />
-            nº E242 en España
+            <div>Broker hipotecario</div>
+            <div>nº E242 en España</div>
           </div>
           <div
             style={{
@@ -81,8 +81,6 @@ export default async function Image() {
           }}
         >
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img width={52} height={52} alt="" src={brandMarkDataUri({ size: 52, bg: 'dark', registry: false })} style={{ marginBottom: 14 }} />
             <div style={{ fontSize: 24, fontWeight: 700 }}>Toño Palacios</div>
             <div style={{ fontSize: 18, color: 'rgba(255,255,255,0.7)' }}>
               Broker hipotecario nº E242 · Presidente de ANICI
