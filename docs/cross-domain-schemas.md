@@ -35,7 +35,7 @@ el layout principal del sitio.
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://anici.es#org",
-  "name": "Asociación Nacional de Intermediarios en Crédito Inmobiliario",
+  "name": "Asociación Nacional de Intermediarios de Crédito Inmobiliario",
   "alternateName": "ANICI",
   "url": "https://anici.es",
   "identifier": "G21975008",

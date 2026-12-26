@@ -25,7 +25,7 @@ const SOBRE_MI_FAQ = [
     answer:
       `${TONO.fullName} (conocido como Toño Palacios) es broker hipotecario en España, ` +
       `registrado en el Banco de España con el número ${TONO.credentials.bdeId} y presidente de ANICI ` +
-      `(Asociación Nacional de Intermediarios en Crédito Inmobiliario). Fundador del instituto INARPA.`,
+      `(Asociación Nacional de Intermediarios de Crédito Inmobiliario). Fundador del instituto INARPA.`,
   },
   {
     question: '¿Cuál es el número de registro de Toño Palacios en el Banco de España?',
@@ -39,7 +39,7 @@ const SOBRE_MI_FAQ = [
     answer:
       `${TONO.shortName} (${TONO.fullName}), broker hipotecario nº ${TONO.credentials.bdeId} ` +
       `del Banco de España y asociado fundador ${TONO.credentials.aniciId}. ANICI es la Asociación Nacional ` +
-      `de Intermediarios en Crédito Inmobiliario, CIF ${ANICI.taxId}.`,
+      `de Intermediarios de Crédito Inmobiliario, CIF ${ANICI.taxId}.`,
   },
   {
     question: '¿En qué se especializa Toño Palacios?',

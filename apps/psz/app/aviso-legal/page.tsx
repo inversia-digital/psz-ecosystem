@@ -55,7 +55,7 @@ export default function AvisoLegalPage() {
             </p>
             <p>
               El titular es además fundador y presidente de la Asociación Nacional de Intermediarios
-              en Crédito Inmobiliario (<a href="https://anici.es/" target="_blank" rel="noopener noreferrer">ANICI</a>),
+              de Crédito Inmobiliario (<a href="https://anici.es/" target="_blank" rel="noopener noreferrer">ANICI</a>),
               con NIF G-21975008.
             </p>
 
@@ -144,7 +144,7 @@ export default function AvisoLegalPage() {
                 tratamiento de datos personales (RGPD + LOPDGDD).
               </li>
               <li>
-                <strong>ANICI</strong> (Asociación Nacional de Intermediarios en Crédito
+                <strong>ANICI</strong> (Asociación Nacional de Intermediarios de Crédito
                 Inmobiliario) — autoridad deontológica voluntaria asumida por el titular como
                 miembro fundador (ANICI-001) y presidente.
               </li>

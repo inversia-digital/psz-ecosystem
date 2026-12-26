@@ -97,7 +97,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Toño Palacios es presidente de ANICI?',
         answer:
-          'Sí. Toño Palacios es presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, CIF G21975008) y asociado fundador con el código ANICI-001.',
+          'Sí. Toño Palacios es presidente de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario, CIF G21975008) y asociado fundador con el código ANICI-001.',
         deeperUrl: 'https://anici.es',
       },
       {
@@ -301,7 +301,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es ANICI?',
         answer:
-          'ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario) es la asociación profesional española del sector, con CIF G21975008. Toño Palacios es presidente y asociado fundador (ANICI-001). Su web es anici.es.',
+          'ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario) es la asociación profesional española del sector, con CIF G21975008. Toño Palacios es presidente y asociado fundador (ANICI-001). Su web es anici.es.',
         deeperUrl: 'https://anici.es',
       },
       {

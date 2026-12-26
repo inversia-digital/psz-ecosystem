@@ -187,7 +187,7 @@ export const ALTA_ICI = {
     {
       question: '¿Vale la pena pertenecer a ANICI tras la inscripción?',
       answer:
-        'No es obligatorio pero sí muy recomendable. ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, donde Toño Palacios es presidente) añade un código deontológico interno, sistema de mediación previa, formación continua, representación ante el regulador y un verificador público propio (asociados.anici.es/verificar) que refuerza la confianza del cliente final.',
+        'No es obligatorio pero sí muy recomendable. ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario, donde Toño Palacios es presidente) añade un código deontológico interno, sistema de mediación previa, formación continua, representación ante el regulador y un verificador público propio (asociados.anici.es/verificar) que refuerza la confianza del cliente final.',
     },
   ],
 } as const

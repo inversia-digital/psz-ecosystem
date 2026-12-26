@@ -251,7 +251,7 @@ export default function ArticlePage() {
               <a href={SITE_URLS.anici} target="_blank" rel="noopener noreferrer">
                 ANICI
               </a>
-              {' '}(Asociación Nacional de Intermediarios en Crédito Inmobiliario). Sus asociados
+              {' '}(Asociación Nacional de Intermediarios de Crédito Inmobiliario). Sus asociados
               están comprometidos con un código de conducta que va más allá del mínimo legal.
             </p>
             <p>Para comprobar si un broker está asociado a ANICI:</p>

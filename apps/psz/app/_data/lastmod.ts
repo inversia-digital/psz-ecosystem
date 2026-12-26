@@ -5,7 +5,7 @@
  */
 export const LASTMOD: Record<string, string> = {
   '/': '2026-12-25',
-  '/alta-ici-banco-espana': '2026-12-10',
+  '/alta-ici-banco-espana': '2026-12-25',
   '/aviso-legal': '2026-12-25',
   '/blog': '2026-12-18',
   '/blog/amortizar-hipoteca-anticipadamente': '2026-08-05',
@@ -14,8 +14,8 @@ export const LASTMOD: Record<string, string> = {
   '/blog/avales-ico-primera-vivienda': '2026-09-15',
   '/blog/broker-hipotecario-vs-ir-directo-al-banco': '2026-12-25',
   '/blog/como-detectar-humo-oportunidad-inversion': '2026-08-05',
-  '/blog/como-hacerse-intermediario-credito-inmobiliario-ici': '2026-12-10',
-  '/blog/como-verificar-broker-hipotecario-banco-de-espana': '2026-12-10',
+  '/blog/como-hacerse-intermediario-credito-inmobiliario-ici': '2026-12-25',
+  '/blog/como-verificar-broker-hipotecario-banco-de-espana': '2026-12-25',
   '/blog/comprar-inmueble-a-traves-de-sociedad': '2026-12-25',
   '/blog/comprar-piso-para-alquilar-guia': '2026-08-05',
   '/blog/comprar-primera-vivienda-paso-a-paso': '2026-08-05',
@@ -61,7 +61,7 @@ export const LASTMOD: Record<string, string> = {
   '/calculadora-stress-test-euribor': '2026-12-25',
   '/calculadora-subrogacion-hipoteca': '2026-12-25',
   '/canal-telegram-inversion-inmobiliaria': '2026-12-10',
-  '/codigo-de-conducta': '2026-12-10',
+  '/codigo-de-conducta': '2026-12-25',
   '/como-funciona-ley-5-2019': '2026-05-14',
   '/comparador-hipoteca-fija-variable-mixta': '2026-12-25',
   '/condiciones-inarpa': '2026-12-10',

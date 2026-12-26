@@ -307,7 +307,7 @@ export default function ArticlePage() {
               <a href={SITE_URLS.anici} target="_blank" rel="noopener noreferrer">
                 ANICI
               </a>{' '}
-              (Asociación Nacional de Intermediarios en Crédito Inmobiliario) añade código de
+              (Asociación Nacional de Intermediarios de Crédito Inmobiliario) añade código de
               conducta, formación continua, representación ante el regulador y una comunidad que
               comparte criterio. No es obligatorio, pero un cliente que sabe verificar valora la
               diferencia. Como presidente y asociado fundador, lo digo con toda la parcialidad del

@@ -47,7 +47,7 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
      */
     disambiguatingDescription:
       `Broker hipotecario en España registrado en el Banco de España con el número ${TONO.credentials.bdeId}, ` +
-      `presidente de ANICI (Asociación Nacional de Intermediarios en Crédito Inmobiliario, ${TONO.credentials.aniciId}) ` +
+      `presidente de ANICI (Asociación Nacional de Intermediarios de Crédito Inmobiliario, ${TONO.credentials.aniciId}) ` +
       `y fundador del instituto INARPA. ` +
       `Profesión: intermediación financiera hipotecaria. No relacionado con ` +
       `otras personas que comparten nombre artístico Toño Palacio o similar en otros sectores, ` +
@@ -68,7 +68,7 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
       },
       {
         '@type': 'PropertyValue',
-        propertyID: 'ANICI — Asociación Nacional de Intermediarios en Crédito Inmobiliario',
+        propertyID: 'ANICI — Asociación Nacional de Intermediarios de Crédito Inmobiliario',
         value: TONO.credentials.aniciId,
         url: TONO.credentials.aniciVerifierUrl,
       },

@@ -17,7 +17,7 @@ export const WHY_TONO_BULLETS: WhyTonoBullet[] = [
   },
   {
     title: 'Presidente de ANICI',
-    body: 'Soy presidente de la Asociación Nacional de Intermediarios en Crédito Inmobiliario y miembro fundador (ANICI-001). No soy un intermediario más: represento institucionalmente al sector.',
+    body: 'Soy presidente de la Asociación Nacional de Intermediarios de Crédito Inmobiliario y miembro fundador (ANICI-001). No soy un intermediario más: represento institucionalmente al sector.',
   },
   {
     title: 'Servicio en toda España, oficina en Zaragoza',
