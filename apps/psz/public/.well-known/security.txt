@@ -1,0 +1,4 @@
+Contact: mailto:info@inversiadigital.es
+Expires: 2027-12-27T00:00:00Z
+Preferred-Languages: es
+Canonical: https://psz.es/.well-known/security.txt
