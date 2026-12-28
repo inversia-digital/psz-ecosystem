@@ -16,6 +16,7 @@ export function organizationSchema(siteUrl: string = SITE_URLS.psz): WithContext
     taxID: INVERSIA.taxId,
     founder: {
       '@type': 'Person',
+      '@id': `${SITE_URLS.psz}/sobre-mi#person`,
       name: INVERSIA.founderName,
       url: INVERSIA.founderUrl,
     },

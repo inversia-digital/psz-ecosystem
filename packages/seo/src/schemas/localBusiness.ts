@@ -1,4 +1,4 @@
-import { INVERSIA, TONO } from '../profile'
+import { INVERSIA, TONO, SITE_URLS } from '../profile'
 
 export interface CitySchemaInput {
   cityName: string
@@ -47,6 +47,7 @@ export function localFinancialServiceSchema(input: CitySchemaInput): Record<stri
     },
     founder: {
       '@type': 'Person',
+      '@id': `${SITE_URLS.psz}/sobre-mi#person`,
       name: TONO.shortName,
       jobTitle: TONO.jobTitle,
       identifier: TONO.credentials.bdeId,
