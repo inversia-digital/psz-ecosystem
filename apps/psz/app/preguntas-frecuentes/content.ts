@@ -356,7 +356,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es el ITP (Impuesto de Transmisiones Patrimoniales)?',
         answer:
-          'El ITP grava la compra de vivienda usada (segunda mano). Tipo impositivo variable por comunidad autónoma del 4% (País Vasco) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 7%. En vivienda nueva no se paga ITP sino IVA (10%) + AJD.',
+          'El ITP grava la compra de vivienda usada (segunda mano). Tipo impositivo variable por comunidad autónoma del 4% (País Vasco) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 7%. En vivienda nueva se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla, IPSI.',
       },
       {
         question: '¿Qué es el AJD (Actos Jurídicos Documentados)?',
@@ -376,7 +376,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es una subrogación de hipoteca?',
         answer:
-          'La subrogación de acreedor es el cambio del banco titular de la hipoteca, manteniendo el cliente las mismas condiciones del préstamo con un banco distinto. Útil cuando otro banco ofrece mejor TIN. Coste limitado por ley a 0,5% del capital pendiente como máximo.',
+          'La subrogación de acreedor es el cambio del banco titular de la hipoteca, manteniendo el cliente las mismas condiciones del préstamo con un banco distinto. Útil cuando otro banco ofrece mejor TIN. La comisión máxima la limita la ley y depende de si la hipoteca es fija o variable y de los años que lleve firmada.',
       },
       {
         question: '¿Qué es una novación hipotecaria?',

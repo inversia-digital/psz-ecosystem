@@ -49,7 +49,7 @@ const FAQ_ITEMS = [
   {
     question: '¿Cuánto son los gastos de comprar una vivienda de segunda mano frente a obra nueva?',
     answer:
-      'En vivienda de segunda mano el impuesto principal es el ITP (Impuesto de Transmisiones Patrimoniales), que fija cada comunidad autónoma y suele moverse entre el 6% y el 10%. En obra nueva se paga IVA (10% con carácter general en vivienda) más AJD (Actos Jurídicos Documentados, según comunidad). A eso se suman notaría, registro, gestoría y tasación, comunes a ambos casos. Por eso el total de gastos ronda el 10-12% del precio.',
+      'En vivienda de segunda mano el impuesto principal es el ITP (Impuesto de Transmisiones Patrimoniales), que fija cada comunidad autónoma y suele moverse entre el 6% y el 10%. En vivienda nueva se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla, IPSI. A eso se suman notaría, registro, gestoría y tasación, comunes a ambos casos. Por eso el total de gastos ronda el 10-12% del precio.',
   },
   {
     question: '¿Cuánto puedo pagar de hipoteca según mis ingresos?',
@@ -142,7 +142,7 @@ export default function ArticlePage() {
               <li>
                 <strong>Impuesto.</strong> En vivienda de segunda mano, el ITP (Impuesto de
                 Transmisiones Patrimoniales), que fija cada comunidad autónoma y suele ir del 6% al
-                10%. En obra nueva, IVA (10% general) más AJD.
+                10%. En vivienda nueva se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla, IPSI.
               </li>
               <li><strong>Notaría</strong> por la escritura de compraventa y la de hipoteca.</li>
               <li><strong>Registro de la Propiedad.</strong></li>

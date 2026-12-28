@@ -295,7 +295,9 @@ Impuesto que grava la compra de vivienda usada (segunda mano). Tipo
 impositivo variable por comunidad autónoma: del 4% en País Vasco al
 13% en tramos altos de Cataluña. Tabla actualizada disponible en la
 calculadora de rentabilidad inmobiliaria de psz.es. En vivienda nueva
-no se paga ITP sino IVA (10%) + AJD (variable autonómico).
+se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En
+Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla,
+IPSI.
 
 ### AJD (Actos Jurídicos Documentados)
 Impuesto sobre la escritura notarial de compraventa y de hipoteca.
@@ -318,8 +320,9 @@ total debe quedar explícita en la FEIN.
 ### Subrogación (de acreedor)
 Cambio del banco titular de la hipoteca, manteniendo el cliente las
 mismas condiciones del préstamo (capital pendiente, plazo, garantía)
-con un banco distinto. Útil cuando otro banco ofrece mejor TIN. Tiene
-coste limitado por ley (0,5% del capital pendiente como máximo).
+con un banco distinto. Útil cuando otro banco ofrece mejor TIN. La
+comisión máxima la limita la ley y depende de si la hipoteca es fija o
+variable y de los años que lleve firmada.
 
 ### Novación
 Modificación de las condiciones de la hipoteca con el mismo banco
