@@ -39,8 +39,9 @@ export interface CapacidadScenario {
   cuotaMensualMax: number       // €/mes que el banco aceptaría como cuota
   importeFinanciableMax: number // €  que el banco prestaría
   plazoAniosUsado: number       // años usados para PV de la cuota
-  precioMaxInmueble: number     // € (importe financiable + aporte propio)
-  ltvImplicito: number          // % LTV del precioMaxInmueble
+  precioMaxInmueble: number     // € precio que cubren préstamo y ahorro tras restar gastos
+  ltvImplicito: number          // % préstamo realmente usado / precioMaxInmueble
+  limitadoPorAhorro: boolean    // true si el precio lo fija el ahorro (ahorro ÷ 0,30)
 }
 
 export interface CapacidadWarning {
@@ -76,6 +77,7 @@ const EDAD_MAXIMA_FIN_HIPOTECA = 75  // años; mediana de banca española
 const PLAZO_MAXIMO_ANIOS = 30
 const PLAZO_MINIMO_ANIOS = 10
 const LTV_MAXIMO_TIPICO = 0.80       // 80% LTV para primera vivienda
+const GASTOS_COMPRA_PCT = 0.10       // impuestos y gastos orientativos sobre el precio
 
 const ESCENARIOS: Record<EscenarioKey, EscenarioInputs> = {
   conservador: {
@@ -182,9 +184,19 @@ export async function calculateCapacidad(
       const importeFinanciableMax = Math.round(
         presentValueFromMonthlyPayment(cuotaMensualMax, tinPct, plazoMeses),
       )
-      const precioMaxInmueble = importeFinanciableMax + aportePropio
+      // Precio máximo: el menor entre lo que cubren préstamo + ahorro tras
+      // pagar los gastos, y lo que permite el ahorro (20 % de entrada + gastos).
+      const precioPorPrestamo = (importeFinanciableMax + aportePropio) / (1 + GASTOS_COMPRA_PCT)
+      const precioPorAhorro = aportePropio / (1 - LTV_MAXIMO_TIPICO + GASTOS_COMPRA_PCT)
+      const limitadoPorAhorro = precioPorAhorro < precioPorPrestamo
+      const precioMaxInmueble = Math.max(0, Math.min(precioPorPrestamo, precioPorAhorro))
+      // Préstamo realmente usado con ese precio
+      const prestamoUsado = Math.max(
+        0,
+        precioMaxInmueble * (1 + GASTOS_COMPRA_PCT) - aportePropio,
+      )
       const ltvImplicito =
-        precioMaxInmueble > 0 ? (importeFinanciableMax / precioMaxInmueble) * 100 : 0
+        precioMaxInmueble > 0 ? (prestamoUsado / precioMaxInmueble) * 100 : 0
 
       acc[key] = {
         key,
@@ -194,6 +206,7 @@ export async function calculateCapacidad(
         plazoAniosUsado,
         precioMaxInmueble: Math.round(precioMaxInmueble),
         ltvImplicito,
+        limitadoPorAhorro,
       }
       return acc
     },
@@ -254,26 +267,15 @@ export async function calculateCapacidad(
     })
   }
 
-  // 4. Aporte propio bajo (LTV implícito > 80%)
-  if (scenarios.estandar.ltvImplicito >= 95) {
-    warnings.push({
-      severity: 'red',
-      title: `Aporte propio muy bajo (LTV implícito ${scenarios.estandar.ltvImplicito.toFixed(0)}%)`,
-      detail:
-        'Con el aporte que indicas, tendrías que financiar más del 95% del precio del inmueble. ' +
-        'La banca rara vez supera el 80-90% LTV en primera vivienda y nunca en inversión. Sin ' +
-        'más aporte o aval adicional, esta operación no es viable hoy.',
-    })
-  } else if (scenarios.estandar.ltvImplicito >= 85) {
+  // 4. El ahorro fija el precio (antes: aviso de LTV alto)
+  if (aportePropio > 0 && scenarios.estandar.limitadoPorAhorro) {
     warnings.push({
       severity: 'amber',
-      title: `Vas a necesitar LTV alto (${scenarios.estandar.ltvImplicito.toFixed(0)}%) — sobrecoste probable`,
+      title: 'Te frena el ahorro, no el sueldo',
       detail:
-        'Por encima del 80% LTV la banca habitualmente sube el TIN o exige garantías adicionales. ' +
-        'Si puedes aumentar el aporte propio aunque sea 5-10%, los términos de la oferta mejoran ' +
-        'sensiblemente.',
+        'Algunos bancos y los avales públicos permiten pasar del 80 %, según el caso.',
     })
-  } else if (scenarios.estandar.ltvImplicito <= 60) {
+  } else if (aportePropio > 0 && scenarios.estandar.ltvImplicito <= 60) {
     warnings.push({
       severity: 'green',
       title: `LTV implícito bajo (${scenarios.estandar.ltvImplicito.toFixed(0)}%) — perfil cómodo para el banco`,
@@ -289,22 +291,9 @@ export async function calculateCapacidad(
       severity: 'amber',
       title: 'No has indicado aporte propio',
       detail:
-        'El precio máximo del inmueble se calcula sumando el importe financiable más tu aporte ' +
-        'propio. Sin aporte, el banco te financia como mucho el 80% del valor de tasación — ' +
-        'el 20% restante más los gastos de cierre (~3-5%) tienen que salir de tu bolsillo. ' +
-        'Si todavía no sabes cuánto puedes aportar, ése es el primer dato a definir.',
-    })
-  }
-
-  // 6. Estrés sobre el bono — meta-aviso pedagógico (no bloqueante)
-  if (tinPct > 0 && tinPct < BONO_10Y_ES.yieldPct + 0.5) {
-    warnings.push({
-      severity: 'amber',
-      title: `TIN estimado por debajo del bono español a 10 años + 0,5 pp`,
-      detail:
-        `El bono español a 10 años está en ${BONO_10Y_ES.yieldPct.toFixed(2)}% (${BONO_10Y_ES.asOf}). ` +
-        `La banca minorista no suele ofrecer hipotecas a TIN inferior al bono + 0,5-1,5 pp. ` +
-        `Si tu TIN simulado está por debajo, probablemente la realidad será más cara.`,
+        'Sin ahorro no se puede calcular el precio máximo. Con una hipoteca de hasta el 80 % ' +
+        'del precio, el otro 20 % y los impuestos y gastos salen de tu ahorro. Si todavía no ' +
+        'sabes cuánto puedes aportar, ése es el primer dato a definir.',
     })
   }
 

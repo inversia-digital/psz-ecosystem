@@ -22,10 +22,9 @@ const URL = `${SITE_URLS.psz}/calculadora-capacidad-endeudamiento`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Calculadora capacidad de endeudamiento 2026 · ¿Cuánto te daría el banco? · Toño Palacios',
+  title: 'Capacidad de endeudamiento: calcula tu hipoteca según tu sueldo',
   description:
-    'Calculadora propietaria de capacidad de endeudamiento hipotecaria diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula cuánta hipoteca te concedería realmente un banco español según tus ingresos netos, edad, otras deudas mensuales y aporte propio. 3 escenarios paralelos: conservador (ratio esfuerzo 30%), estándar (35%, tope habitual de la banca minorista) y agresivo (40%, solo con perfiles muy sólidos). Aplica criterios reales de mesa de riesgos (LTV, plazo recortado por edad, ratio deudas). Cálculo server-side, lógica propietaria.',
+    'Calcula cuánta hipoteca podrías pedir según tu sueldo, tu edad y tus deudas. Con una tabla por sueldos, de 1.200 a 5.000 euros al mes.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -77,7 +76,7 @@ const FAQ = [
   {
     question: '¿Por qué la calculadora muestra 3 escenarios y no uno?',
     answer:
-      'Porque el banco no tiene un único umbral. Trabaja con un rango. El escenario conservador (30% ratio) es el que aprueba sin discusión; el estándar (35%) es la mediana; el agresivo (40%) sólo entra con perfiles muy sólidos y sin otras deudas. Ver los 3 te da el rango realista de tu operación.',
+      'Porque el banco no tiene un único umbral. Trabaja con un rango. Con el 30 % queda más margen para imprevistos; el 35 % es una referencia muy extendida; el agresivo (40%) sólo entra con perfiles muy sólidos y sin otras deudas. Ver los 3 te da el rango realista de tu operación.',
   },
   {
     question: '¿Influye mi edad en la capacidad de endeudamiento?',
@@ -87,7 +86,7 @@ const FAQ = [
   {
     question: '¿Cuánto sube mi capacidad si añado un co-titular?',
     answer:
-      'Suben los ingresos sumados pero también puede subir la edad máxima si el co-titular es mayor. La mejora suele estar entre 30% y 60% sobre la capacidad individual, dependiendo de si el co-titular tiene otras deudas y de cuántos años haya entre los dos.',
+      'Se suman los ingresos y también las deudas de los dos. Si ganáis lo mismo y ninguno tiene deudas, el importe se duplica. Si el cotitular es mayor que tú, el plazo puede ser más corto, porque cuenta la edad del mayor.',
   },
   {
     question: '¿Qué pasa si tengo otras deudas?',
@@ -97,12 +96,12 @@ const FAQ = [
   {
     question: '¿Qué TIN debo usar en el simulador?',
     answer:
-      'En mayo 2026 el TIN mediano para primera vivienda está alrededor del 3,5-4% en hipoteca fija. Para inversión sube al 4,5-5,5%. Usa el slider para ver cómo cambia tu capacidad si el TIN sube o baja — un punto porcentual cambia tu capacidad financiable un 10-12% aprox.',
+      'Las hipotecas fijas nuevas se firmaron al 3,07 % de media en octubre de 2026, según el INE. Es una media: a ti pueden ofrecerte más o menos. Prueba con el 3 % y con el 4 %: a 30 años, ese punto cambia el importe alrededor de un 12 %.',
   },
   {
     question: '¿Es lo mismo capacidad de endeudamiento y precio máximo del inmueble?',
     answer:
-      'No. La capacidad de endeudamiento es el importe que te presta el banco. El precio máximo del inmueble es esa cantidad MÁS tu aporte propio (entrada + gastos de cierre). Si tu capacidad es 200.000 € y tienes 50.000 € de aporte, puedes comprar un inmueble de hasta 250.000 € aproximadamente, dejando margen para los gastos de cierre.',
+      'No. Del ahorro salen la entrada y también los impuestos y gastos. Para comprar una vivienda de 250.000 € con una hipoteca de 200.000 €, necesitas 50.000 € de entrada y unos 25.000 € de gastos, según la comunidad: 75.000 € en total.',
   },
   {
     question: '¿Por qué algunos perfiles cobran lo mismo y reciben hipotecas muy distintas?',
@@ -114,6 +113,30 @@ const FAQ = [
     answer:
       'No. Es una primera aproximación realista, pero el estudio profesional incluye análisis del expediente completo, identificación de qué bancos son receptivos a tu perfil concreto y negociación de condiciones. La calculadora te dice si tu caso es viable; el broker maximiza la oferta.',
   },
+] as const
+
+// ─────────────────────────────────────────────────────────────────────────
+// Tablas de hipoteca según sueldo (PZ-07). Cuota constante, 360 meses.
+// ─────────────────────────────────────────────────────────────────────────
+
+const TABLA_SUELDO = [
+  ['1.200 €', '420 €', '99.600 €', '88.000 €'],
+  ['1.500 €', '525 €', '124.500 €', '110.000 €'],
+  ['1.800 €', '630 €', '149.400 €', '132.000 €'],
+  ['2.000 €', '700 €', '166.000 €', '146.600 €'],
+  ['2.500 €', '875 €', '207.500 €', '183.300 €'],
+  ['3.000 €', '1.050 €', '249.000 €', '219.900 €'],
+  ['3.500 €', '1.225 €', '290.600 €', '256.600 €'],
+  ['4.000 €', '1.400 €', '332.100 €', '293.200 €'],
+  ['5.000 €', '1.750 €', '415.100 €', '366.600 €'],
+] as const
+
+const TABLA_HIPOTECA = [
+  ['100.000 €', '422 €', '1.205 €'],
+  ['150.000 €', '632 €', '1.807 €'],
+  ['200.000 €', '843 €', '2.409 €'],
+  ['250.000 €', '1.054 €', '3.011 €'],
+  ['300.000 €', '1.265 €', '3.614 €'],
 ] as const
 
 // ─────────────────────────────────────────────────────────────────────────
@@ -139,7 +162,7 @@ export default function CalculadoraCapacidadPage() {
           features: [
             'Cálculo de cuota mensual máxima admisible por el banco',
             'Cálculo del importe máximo financiable según ratio de esfuerzo',
-            'Cálculo del precio máximo del inmueble (importe + aporte propio)',
+            'Cálculo del precio máximo del inmueble: el que cubren el préstamo y el ahorro después de restar los gastos',
             'Cálculo del LTV implícito',
             'Plazo máximo recortado por edad del titular',
             'Soporte para co-titular (pareja)',
@@ -182,10 +205,9 @@ export default function CalculadoraCapacidadPage() {
             Calculadora de capacidad de endeudamiento
           </h1>
           <p className="speakable-summary text-lg text-paper/80 max-w-3xl">
-            ¿Cuánto te daría realmente el banco? Calcula tu capacidad de endeudamiento hipotecaria
-            según tus ingresos, edad, otras deudas y aporte propio. Tres escenarios paralelos según
-            ratio de esfuerzo (30%, 35%, 40%) — el rango realista entre lo que aprobaría sin
-            discusión y el techo absoluto.
+            Calcula cuánta hipoteca podrías pedir según tus ingresos, tu edad, tus deudas y tu
+            ahorro. Verás tres resultados, según dediques a las cuotas el 30 %, el 35 % o el 40 %
+            de lo que ganas.
           </p>
         </Container>
       </Section>
@@ -194,6 +216,103 @@ export default function CalculadoraCapacidadPage() {
       <Section tone="paper" padding="md">
         <Container size="xl">
           <CapacidadForm />
+        </Container>
+      </Section>
+
+      {/* HIPOTECA SEGÚN SUELDO (PZ-07) */}
+      <Section tone="soft" padding="md" title="¿Cuánta hipoteca puedo pedir con mi sueldo?">
+        <Container size="md">
+          <div className="prose-psz">
+            <p>
+              <strong>Respuesta corta.</strong> Si ganas 2.000 € netos al mes y no tienes deudas,
+              una cuota de 700 € permite pedir unos 166.000 € a 30 años al 3 %, o unos 147.000 € al
+              4 %. Se calcula con el 35 % del sueldo, una referencia muy extendida que no fija
+              ninguna ley. Cada banco aplica la suya.
+            </p>
+          </div>
+          <div className="overflow-x-auto my-6">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b-2 border-navy-200">
+                  <th className="py-3 pr-4">Sueldo neto al mes</th>
+                  <th className="py-3 pr-4">Cuota (35 %)</th>
+                  <th className="py-3 pr-4">Hipoteca al 3 %</th>
+                  <th className="py-3">Hipoteca al 4 %</th>
+                </tr>
+              </thead>
+              <tbody>
+                {TABLA_SUELDO.map((r) => (
+                  <tr key={r[0]} className="border-b border-navy-100">
+                    <td className="py-2 pr-4 font-semibold text-navy-800">{r[0]}</td>
+                    <td className="py-2 pr-4">{r[1]}</td>
+                    <td className="py-2 pr-4">{r[2]}</td>
+                    <td className="py-2">{r[3]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-ink-muted italic mb-8">
+            Hipoteca a 30 años, sin otras deudas. Importes redondeados. Si sois dos, suma los dos
+            sueldos. Si cobras 14 pagas, suma lo que ganas en el año y divide entre 12.
+          </p>
+
+          <h3 className="text-xl font-bold text-navy-800 mb-3">
+            ¿Qué sueldo necesito para la hipoteca que quiero?
+          </h3>
+          <div className="overflow-x-auto my-4">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b-2 border-navy-200">
+                  <th className="py-3 pr-4">Hipoteca</th>
+                  <th className="py-3 pr-4">Cuota al 3 %</th>
+                  <th className="py-3">Sueldo neto al mes</th>
+                </tr>
+              </thead>
+              <tbody>
+                {TABLA_HIPOTECA.map((r) => (
+                  <tr key={r[0]} className="border-b border-navy-100">
+                    <td className="py-2 pr-4 font-semibold text-navy-800">{r[0]}</td>
+                    <td className="py-2 pr-4">{r[1]}</td>
+                    <td className="py-2">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-ink-muted italic mb-8">
+            A 30 años, sin otras deudas y con la cuota en el 35 % del sueldo.
+          </p>
+
+          <h3 className="text-xl font-bold text-navy-800 mb-3">¿Qué puede bajar esa cantidad?</h3>
+          <div className="prose-psz">
+            <ul>
+              <li>
+                <strong>Otras deudas.</strong> Con 2.000 € de sueldo, una letra del coche de 200 €
+                baja la hipoteca de 166.000 € a unos 118.600 €.
+              </li>
+              <li>
+                <strong>La edad.</strong> Muchos bancos piden terminar de pagar antes de los 75
+                años. Con 55 años quedarían 20 de plazo, y los 166.000 € bajan a unos 126.200 €.
+              </li>
+              <li>
+                <strong>El ahorro.</strong> Con una hipoteca del 80 % del precio, hace falta ahorrar
+                el otro 20 % más los impuestos y gastos.
+              </li>
+            </ul>
+            <p>
+              Sigue leyendo:{' '}
+              <a href="/blog/ratio-de-endeudamiento-hipoteca-como-lo-calcula-el-banco">
+                cómo calcula el banco el ratio de endeudamiento
+              </a>
+              ,{' '}
+              <a href="/calculadora-gastos-compra">calculadora de gastos de compra</a> y{' '}
+              <a href="/blog/cuanto-ahorro-necesito-comprar-primera-vivienda">
+                cuánto ahorro necesitas para comprar tu primera vivienda
+              </a>
+              .
+            </p>
+          </div>
         </Container>
       </Section>
 
@@ -255,8 +374,10 @@ export default function CalculadoraCapacidadPage() {
                 cerrados — sin eso, la mitad de bancos rechaza directamente.
               </li>
               <li>
-                <strong>CIRBE y scoring crediticio.</strong> Si tienes incidencias previas (ASNEF,
-                CIRBE positiva, devoluciones recientes), el banco corta antes de mirar el ratio.
+                <strong>CIRBE y scoring crediticio.</strong> Si tienes impagos o apareces en un
+                fichero de morosos como ASNEF, es difícil que el banco siga adelante. La CIRBE no es
+                una lista de morosos: recoge los préstamos y avales que tienes, y el banco la
+                consulta para saber cuánto debes.
                 La calculadora no simula esto porque no es público.
               </li>
               <li>

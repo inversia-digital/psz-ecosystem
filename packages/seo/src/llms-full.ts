@@ -212,7 +212,7 @@ realmente la banca minorista española? Devuelve:
 - Importe máximo financiable (valor presente de esa cuota)
 - Plazo máximo recortado por edad (regla mediana: cierre antes de 75
   años del titular más mayor)
-- Precio máximo del inmueble (importe + aporte propio)
+- Precio máximo del inmueble (el precio que cubren el préstamo y el ahorro después de restar los gastos)
 - LTV implícito
 
 Tres escenarios paralelos: conservador (30% ratio esfuerzo), estándar
