@@ -262,7 +262,7 @@ export const GLOSARIO_TERMS: GlosarioTerm[] = [
     slug: 'subrogacion',
     name: 'Subrogación de acreedor',
     description:
-      'Cambio del banco titular de la hipoteca, manteniendo el cliente las mismas condiciones del préstamo (capital pendiente, plazo, garantía) con un banco distinto que ofrece mejores condiciones. Útil cuando otro banco ofrece mejor TIN o menos vinculaciones. Coste limitado por ley a 0,5% del capital pendiente como máximo. Procedimiento regulado por la Ley 2/1994.',
+      'Cambio del banco titular de la hipoteca, manteniendo el cliente las mismas condiciones del préstamo (capital pendiente, plazo, garantía) con un banco distinto que ofrece mejores condiciones. Útil cuando otro banco ofrece mejor TIN o menos vinculaciones. La comisión máxima la limita la ley y depende de si la hipoteca es fija o variable y de los años que lleve firmada. Procedimiento regulado por la Ley 2/1994.',
     categoria: 'operativo',
     relatedSlugs: ['novacion', 'tin', 'hipoteca'],
   },

@@ -58,7 +58,7 @@ export type ActionState =
 // nueva, orientativo por CA. Varía ~0,5–1,5%. (En 2ª mano no hay AJD de
 // compra; y el AJD de la hipoteca lo paga el banco desde el RDL 17/2018.)
 const AJD_OBRA_NUEVA: Record<string, number> = {
-  MD: 0.75, PV: 0.0, NC: 0.5, CN: 1.0, AN: 1.2, AR: 1.5, AS: 1.2, IB: 1.2,
+  MD: 0.75, PV: 0.0, NC: 0.5, CN: 1.0, AN: 1.2, AR: 1.5, AS: 1.2, IB: 1.5,
   CB: 1.5, CM: 1.5, CL: 1.5, CT: 1.5, EX: 1.5, GA: 1.5, RI: 1.0, MC: 1.5,
   VC: 1.4, CE: 0.5, ME: 0.5,
 }
@@ -110,10 +110,16 @@ export async function calculateGastosCompra(
       nota: `Tipo orientativo ${ca.range || ca.rate + '%'}. ${ca.notes || ''}`.trim(),
     })
   } else {
-    const iva = precio * 0.1
     const ajdPct = AJD_OBRA_NUEVA[ca.code] ?? 1.2
     const ajd = precio * (ajdPct / 100)
-    lineas.push({ concepto: 'IVA (10%)', importe: iva, nota: 'Vivienda nueva: 10% de IVA (4% para VPO de régimen especial).' })
+    if (ca.code === 'CN') {
+      // Canarias: IGIC en vez de IVA (Ley 4/2012 de Canarias, art. 51.1.d; tipos reducidos, art. 58).
+      lineas.push({ concepto: 'IGIC (7%)', importe: precio * 0.07, nota: 'En algunas viviendas habituales puede ser el 3 % o el 0 %, según el comprador, el precio y si es vivienda protegida.' })
+    } else if (ca.code === 'CE' || ca.code === 'ME') {
+      // Ceuta y Melilla: IPSI en vez de IVA. Tipo sin comprobar: no se da cifra.
+    } else {
+      lineas.push({ concepto: 'IVA (10%)', importe: precio * 0.1, nota: 'Vivienda nueva: 10% de IVA (4% para VPO de régimen especial).' })
+    }
     lineas.push({ concepto: `AJD (${ajdPct.toFixed(2).replace('.', ',')}%)`, importe: ajd, nota: `Actos Jurídicos Documentados sobre la escritura de compra en ${ca.name}. Orientativo; varía por CA.` })
   }
 
@@ -195,8 +201,14 @@ function generarWarnings(d: {
   } else {
     w.push({
       severity: 'info',
-      title: `Gastos ≈ ${d.gastosPctSobrePrecio.toFixed(1)}% del precio`,
-      body: 'En obra nueva paga IVA (10%) + AJD en lugar de ITP. La regla práctica es reservar un 11-13% del precio para gastos.',
+      title: d.ca.code === 'CE' || d.ca.code === 'ME'
+        ? `Gastos ≈ ${d.gastosPctSobrePrecio.toFixed(1)}% del precio, sin contar el IPSI`
+        : `Gastos ≈ ${d.gastosPctSobrePrecio.toFixed(1)}% del precio`,
+      body: d.ca.code === 'CE' || d.ca.code === 'ME'
+        ? 'En Ceuta y Melilla la vivienda nueva paga IPSI, no IVA. Consúltalo antes de firmar.'
+        : d.ca.code === 'CN'
+          ? 'En Canarias la obra nueva paga IGIC (7 % general) + AJD en lugar de ITP.'
+          : 'En obra nueva paga IVA (10%) + AJD en lugar de ITP. La regla práctica es reservar un 11-13% del precio para gastos.',
     })
   }
 
