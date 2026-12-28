@@ -21,10 +21,9 @@ const URL = `${SITE_URLS.psz}/calculadora-stress-test-euribor`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Stress test Euríbor 2026 · ¿Cuánto subirá tu hipoteca? · Toño Palacios broker E242',
+  title: 'Cuánto sube tu hipoteca si sube el Euríbor: calculadora',
   description:
-    'Calculadora propietaria de stress test del Euríbor diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Simula cuánto subiría tu cuota mensual en hipoteca variable si el Euríbor sube 0,5, 1, 1,5 o 2 puntos porcentuales. 5 escenarios paralelos con TIN proyectado, cuota nueva, subida vs cuota actual, coste anual extra y ratio de esfuerzo proyectado. Cálculo server-side, sin registro.',
+    'Calcula cuánto subiría tu cuota si el Euríbor sube 0,5, 1, 1,5 o 2 puntos. Pon tu capital, los años y el diferencial. Gratis y sin registro.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -81,7 +80,7 @@ const FAQ = [
   {
     question: '¿Cuánto cuesta cambiar de hipoteca variable a fija?',
     answer:
-      'Por la Ley 5/2019 la comisión por subrogación de acreedor (cambio de banco) está limitada al 0,5% del capital pendiente como máximo, y desaparece tras el quinto año. La novación con el mismo banco (cambio interno de modalidad) suele ser gratuita o tener un coste limitado pactado en contrato. Suma además gastos de tasación nueva si la subrogación lo requiere.',
+      'En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Suma además gastos de tasación nueva si la subrogación lo requiere.',
   },
   {
     question: '¿De dónde sacas el Euríbor a aplicar en mi hipoteca actual?',
@@ -216,7 +215,7 @@ export default function CalculadoraStressTestEuriborPage() {
             La subida del Euríbor se traslada a tu cuota cada 6 o 12 meses, según contrato. Una
             subida de 1 punto porcentual sobre una hipoteca variable de 150.000 € a 20 años
             restantes incrementa la cuota mensual aproximadamente 70-90 € (840-1.080 € al año).
-            Una subida de 2 puntos casi duplica esa cifra. Tres palancas para reaccionar:
+            Con 2 puntos, ese aumento es algo más del doble. Tres palancas para reaccionar:
             amortización parcial anticipada, novación a fija con el mismo banco o subrogación a
             otra entidad con mejor TIN fijo.
           </AnswerCard>
@@ -238,9 +237,8 @@ export default function CalculadoraStressTestEuriborPage() {
                 2% y la fija en 3,2%, no compensa salvo que prevés subidas masivas.
               </li>
               <li>
-                <strong>Comisión de subrogación / novación.</strong> Limitada por Ley 5/2019 a un
-                máximo de 0,5% del capital pendiente. Hay que sumar tasación nueva si la
-                subrogación lo requiere (~300-500 €).
+                <strong>Comisión de subrogación / novación.</strong> En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Hay que sumar
+                tasación nueva si la subrogación lo requiere (~300-500 €).
               </li>
               <li>
                 <strong>Horizonte de permanencia en la vivienda.</strong> Si vas a vender o

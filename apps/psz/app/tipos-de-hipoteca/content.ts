@@ -132,7 +132,7 @@ export const PILLAR_TIPOS_HIPOTECA = {
         name: 'Subrogación de acreedor',
         verdict: 'No es modalidad nueva, es cambio de banco',
         body:
-          'Cambias el banco titular de tu hipoteca actual sin perder la garantía. Útil cuando otro banco ofrece mejor TIN o menos vinculaciones. Comisión limitada por Ley 5/2019 al 0,5% del capital pendiente máximo. Operación parecida a firmar una nueva con menos trámites.',
+          'Cambias el banco titular de tu hipoteca actual sin perder la garantía. Útil cuando otro banco ofrece mejor TIN o menos vinculaciones. La comisión máxima la limita la Ley 5/2019 y depende de si tu hipoteca es fija o variable y de los años que lleve firmada. Operación parecida a firmar una nueva con menos trámites.',
       },
     ],
   },
@@ -264,7 +264,7 @@ export const PILLAR_TIPOS_HIPOTECA = {
     {
       question: '¿Qué pasa si elegí variable y el Euríbor sube fuerte?',
       answer:
-        'Tu cuota sube en la próxima revisión. Tres opciones operativas: (1) amortizar parcialmente para reducir el capital expuesto, (2) novar con tu banco actual cambiando de variable a fija, (3) subrogar a otra entidad con mejor oferta fija. La comisión de subrogación está limitada por Ley 5/2019 a 0,5% del capital pendiente máximo. Usa el stress test para anticipar el impacto.',
+        'Tu cuota sube en la próxima revisión. Tres opciones operativas: (1) amortizar parcialmente para reducir el capital expuesto, (2) novar con tu banco actual cambiando de variable a fija, (3) subrogar a otra entidad con mejor oferta fija. En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Usa el stress test para anticipar el impacto.',
     },
     {
       question: '¿Qué es la hipoteca verde y conviene?',

@@ -213,8 +213,8 @@ export async function calculateStressTest(
       title: `TIN actual elevado (${tinBasePct.toFixed(2)}%) — la subrogación puede compensar`,
       detail:
         'Si tu TIN actual ya está por encima del 5%, conviene comparar con ofertas fijas de mercado. ' +
-        'En muchos casos compensa cambiar a una hipoteca fija con TIN más bajo aunque pagues la ' +
-        'comisión de subrogación (máximo 0,5% del capital pendiente por Ley 5/2019).',
+        'En muchos casos compensa cambiar a una hipoteca fija con TIN más bajo. ' +
+        'En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla.',
     })
   }
 

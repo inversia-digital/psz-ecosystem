@@ -70,8 +70,8 @@ export const ITP_TABLE: ItpRate[] = [
   {
     code: 'CB',
     name: 'Cantabria',
-    rate: 10,
-    notes: 'Tarifa general 10%. 9% si es vivienda habitual del adquirente. Bonificaciones adicionales para familias numerosas y discapacidad.',
+    rate: 9,
+    notes: 'Tarifa general 9%. En vivienda habitual, 7% hasta 300.000 €. Bonificaciones adicionales para familias numerosas y discapacidad.',
   },
   {
     code: 'CM',
@@ -122,8 +122,8 @@ export const ITP_TABLE: ItpRate[] = [
   {
     code: 'GA',
     name: 'Galicia',
-    rate: 9,
-    notes: 'Tipo general 9%. Bonificaciones específicas para jóvenes, familias numerosas y municipios pequeños.',
+    rate: 8,
+    notes: 'Tipo general 8%. 7% en vivienda habitual con requisitos. Bonificaciones específicas para jóvenes, familias numerosas y municipios pequeños.',
   },
   {
     code: 'RI',
@@ -140,8 +140,9 @@ export const ITP_TABLE: ItpRate[] = [
   {
     code: 'MC',
     name: 'Región de Murcia',
-    rate: 8,
-    notes: 'Tarifa general 8%. Bonificaciones para vivienda habitual y jóvenes en determinados municipios.',
+    rate: 7.75,
+    range: '7,75%',
+    notes: 'Tarifa general 7,75%. Bonificaciones para vivienda habitual y jóvenes en determinados municipios.',
   },
   {
     code: 'NC',
