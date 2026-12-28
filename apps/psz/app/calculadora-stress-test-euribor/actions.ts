@@ -214,7 +214,7 @@ export async function calculateStressTest(
       detail:
         'Si tu TIN actual ya está por encima del 5%, conviene comparar con ofertas fijas de mercado. ' +
         'En muchos casos compensa cambiar a una hipoteca fija con TIN más bajo. ' +
-        'En las hipotecas firmadas con la Ley 5/2019, pasar de variable a fijo tiene una comisión máxima del 0,05 % del capital durante los tres primeros años. Después, el banco no puede cobrar comisión por ese cambio, ni si lo haces con él ni si te vas a otro banco.',
+        'En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla.',
     })
   }
 

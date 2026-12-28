@@ -80,7 +80,7 @@ const FAQ = [
   {
     question: '¿Cuánto cuesta cambiar de hipoteca variable a fija?',
     answer:
-      'En las hipotecas firmadas con la Ley 5/2019, pasar de variable a fijo tiene una comisión máxima del 0,05 % del capital durante los tres primeros años. Después, el banco no puede cobrar comisión por ese cambio, ni si lo haces con él ni si te vas a otro banco. Suma además gastos de tasación nueva si la subrogación lo requiere.',
+      'En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Suma además gastos de tasación nueva si la subrogación lo requiere.',
   },
   {
     question: '¿De dónde sacas el Euríbor a aplicar en mi hipoteca actual?',
@@ -215,7 +215,7 @@ export default function CalculadoraStressTestEuriborPage() {
             La subida del Euríbor se traslada a tu cuota cada 6 o 12 meses, según contrato. Una
             subida de 1 punto porcentual sobre una hipoteca variable de 150.000 € a 20 años
             restantes incrementa la cuota mensual aproximadamente 70-90 € (840-1.080 € al año).
-            Una subida de 2 puntos la duplica. Tres palancas para reaccionar:
+            Una subida de 2 puntos la aumenta algo más del doble. Tres palancas para reaccionar:
             amortización parcial anticipada, novación a fija con el mismo banco o subrogación a
             otra entidad con mejor TIN fijo.
           </AnswerCard>
@@ -237,7 +237,7 @@ export default function CalculadoraStressTestEuriborPage() {
                 2% y la fija en 3,2%, no compensa salvo que prevés subidas masivas.
               </li>
               <li>
-                <strong>Comisión de subrogación / novación.</strong> En las hipotecas firmadas con la Ley 5/2019, pasar de variable a fijo tiene una comisión máxima del 0,05 % del capital durante los tres primeros años. Después, el banco no puede cobrar comisión por ese cambio, ni si lo haces con él ni si te vas a otro banco. Hay que sumar
+                <strong>Comisión de subrogación / novación.</strong> En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Hay que sumar
                 tasación nueva si la subrogación lo requiere (~300-500 €).
               </li>
               <li>

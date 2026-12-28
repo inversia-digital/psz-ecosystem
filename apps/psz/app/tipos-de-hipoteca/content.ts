@@ -264,7 +264,7 @@ export const PILLAR_TIPOS_HIPOTECA = {
     {
       question: '¿Qué pasa si elegí variable y el Euríbor sube fuerte?',
       answer:
-        'Tu cuota sube en la próxima revisión. Tres opciones operativas: (1) amortizar parcialmente para reducir el capital expuesto, (2) novar con tu banco actual cambiando de variable a fija, (3) subrogar a otra entidad con mejor oferta fija. En las hipotecas firmadas con la Ley 5/2019, pasar de variable a fijo tiene una comisión máxima del 0,05 % del capital durante los tres primeros años. Después, el banco no puede cobrar comisión por ese cambio, ni si lo haces con él ni si te vas a otro banco. Usa el stress test para anticipar el impacto.',
+        'Tu cuota sube en la próxima revisión. Tres opciones operativas: (1) amortizar parcialmente para reducir el capital expuesto, (2) novar con tu banco actual cambiando de variable a fija, (3) subrogar a otra entidad con mejor oferta fija. En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Usa el stress test para anticipar el impacto.',
     },
     {
       question: '¿Qué es la hipoteca verde y conviene?',
