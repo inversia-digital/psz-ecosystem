@@ -88,7 +88,7 @@ const ESCENARIOS: Record<EscenarioKey, EscenarioInputs> = {
   estandar: {
     ratioEsfuerzoPct: 35,
     label: 'Estándar',
-    description: 'Ratio de esfuerzo 35%. Tope habitual de la banca minorista.',
+    description: 'Ratio de esfuerzo 35 %. Referencia muy extendida; cada banco aplica la suya.',
   },
   agresivo: {
     ratioEsfuerzoPct: 40,
@@ -280,7 +280,7 @@ export async function calculateCapacidad(
       severity: 'green',
       title: `LTV implícito bajo (${scenarios.estandar.ltvImplicito.toFixed(0)}%) — perfil cómodo para el banco`,
       detail:
-        'Con un LTV inferior al 65% tienes margen para negociar mejor TIN, plazo flexible y ' +
+        'Con un LTV del 60 % o menos tienes margen para negociar mejor TIN, plazo flexible y ' +
         'menos vinculaciones. Tu aporte propio te da posición.',
     })
   }

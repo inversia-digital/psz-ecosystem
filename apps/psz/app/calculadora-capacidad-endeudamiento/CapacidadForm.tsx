@@ -181,6 +181,7 @@ export default function CapacidadForm() {
               scenarios={state.result.scenarios}
               warnings={state.result.warnings}
               edadMaxima={state.result.inputs.edadMaxima}
+              sinAhorro={state.result.inputs.aportePropio <= 0}
             />
           )}
         </div>
@@ -245,10 +246,12 @@ function ResultPanel({
   scenarios,
   warnings,
   edadMaxima,
+  sinAhorro,
 }: {
   scenarios: Record<EscenarioKey, CapacidadScenario>
   warnings: CapacidadWarning[]
   edadMaxima: number
+  sinAhorro: boolean
 }) {
   const order: EscenarioKey[] = ['conservador', 'estandar', 'agresivo']
 
@@ -286,11 +289,13 @@ function ResultPanel({
                 cuota {eur(sc.cuotaMensualMax)}/mes
               </p>
               <p className="text-[11px] text-ink-muted">
-                precio máx {eur(sc.precioMaxInmueble)}
+                precio máx {sinAhorro ? 'Falta tu ahorro' : eur(sc.precioMaxInmueble)}
               </p>
-              <p className="text-[11px] text-ink-muted">
-                LTV {pct(sc.ltvImplicito)}
-              </p>
+              {!sinAhorro && (
+                <p className="text-[11px] text-ink-muted">
+                  LTV {pct(sc.ltvImplicito)}
+                </p>
+              )}
             </article>
           )
         })}

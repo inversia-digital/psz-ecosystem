@@ -47,14 +47,14 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Calculadora de capacidad de endeudamiento — ¿Cuánto te darían?',
+    title: 'Capacidad de endeudamiento: calcula tu hipoteca según tu sueldo',
     description:
-      'Calcula cuánta hipoteca te aprobaría un banco según tus ingresos, edad, deudas y aporte propio. 3 escenarios paralelos según ratio de esfuerzo.',
+      'Calcula cuánta hipoteca podrías pedir según tu sueldo, tu edad y tus deudas. Con una tabla por sueldos, de 1.200 a 5.000 euros al mes.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Calculadora de capacidad de endeudamiento · psz.es',
-    description: '¿Cuánto banco te darían realmente? 3 escenarios paralelos según ratio de esfuerzo.',
+    title: 'Capacidad de endeudamiento: calcula tu hipoteca según tu sueldo',
+    description: 'Calcula cuánta hipoteca podrías pedir según tu sueldo, tu edad y tus deudas. Con una tabla por sueldos, de 1.200 a 5.000 euros al mes.',
   },
 }
 
