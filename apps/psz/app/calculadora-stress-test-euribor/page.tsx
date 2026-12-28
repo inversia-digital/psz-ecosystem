@@ -215,7 +215,7 @@ export default function CalculadoraStressTestEuriborPage() {
             La subida del Euríbor se traslada a tu cuota cada 6 o 12 meses, según contrato. Una
             subida de 1 punto porcentual sobre una hipoteca variable de 150.000 € a 20 años
             restantes incrementa la cuota mensual aproximadamente 70-90 € (840-1.080 € al año).
-            Una subida de 2 puntos la aumenta algo más del doble. Tres palancas para reaccionar:
+            Con 2 puntos, ese aumento es algo más del doble. Tres palancas para reaccionar:
             amortización parcial anticipada, novación a fija con el mismo banco o subrogación a
             otra entidad con mejor TIN fijo.
           </AnswerCard>
