@@ -53,7 +53,7 @@ export const LASTMOD: Record<string, string> = {
   '/broker-hipotecario-sevilla': '2026-12-25',
   '/broker-hipotecario-valencia': '2026-12-25',
   '/broker-hipotecario-zaragoza': '2026-12-25',
-  '/calculadora-capacidad-endeudamiento': '2026-12-25',
+  '/calculadora-capacidad-endeudamiento': '2026-12-28',
   '/calculadora-gastos-compra': '2026-12-28',
   '/calculadora-hipoteca': '2026-12-25',
   '/calculadora-rentabilidad-inmobiliaria': '2026-12-28',
