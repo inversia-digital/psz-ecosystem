@@ -71,7 +71,7 @@ const FAQ = [
   {
     question: '¿Cuál es la fórmula real que usa el banco?',
     answer:
-      'Hay tres filtros simultáneos: (1) ratio de esfuerzo máximo del 35-40% sobre ingresos netos, incluyendo otras deudas; (2) plazo máximo recortado para que la hipoteca termine antes de los 75 años del titular más mayor; (3) LTV máximo del 80% en primera vivienda y 60-70% en inversión. El banco aplica el más restrictivo de los tres.',
+      'No hay una fórmula única: cada banco aplica sus criterios. Lo habitual es que mire tres cosas a la vez: (1) que todas tus cuotas, incluidas otras deudas, no pasen del 35-40 % de tus ingresos netos; (2) que la hipoteca termine antes de los 75 años del titular de más edad; (3) que el préstamo no pase del 80 % del valor en primera vivienda, o del 60-70 % en inversión. Manda la más restrictiva de las tres.',
   },
   {
     question: '¿Por qué la calculadora muestra 3 escenarios y no uno?',
