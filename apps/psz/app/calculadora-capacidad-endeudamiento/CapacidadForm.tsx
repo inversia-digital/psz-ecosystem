@@ -133,7 +133,7 @@ export default function CapacidadForm() {
             <label className="block text-sm font-semibold text-ink mb-2">
               TIN estimado · {pct(tinPct)}
               <span className="ml-2 text-xs text-ink-muted font-normal">
-                (mediana actual del mercado en hipoteca primera vivienda)
+                (ejemplo prudente; la media de las hipotecas nuevas fue del 3,03 % en octubre de 2026, según el INE)
               </span>
             </label>
             <input
@@ -181,6 +181,7 @@ export default function CapacidadForm() {
               scenarios={state.result.scenarios}
               warnings={state.result.warnings}
               edadMaxima={state.result.inputs.edadMaxima}
+              sinAhorro={state.result.inputs.aportePropio <= 0}
             />
           )}
         </div>
@@ -245,10 +246,12 @@ function ResultPanel({
   scenarios,
   warnings,
   edadMaxima,
+  sinAhorro,
 }: {
   scenarios: Record<EscenarioKey, CapacidadScenario>
   warnings: CapacidadWarning[]
   edadMaxima: number
+  sinAhorro: boolean
 }) {
   const order: EscenarioKey[] = ['conservador', 'estandar', 'agresivo']
 
@@ -286,15 +289,26 @@ function ResultPanel({
                 cuota {eur(sc.cuotaMensualMax)}/mes
               </p>
               <p className="text-[11px] text-ink-muted">
-                precio máx {eur(sc.precioMaxInmueble)}
+                precio máx {sinAhorro ? 'Falta tu ahorro' : eur(sc.precioMaxInmueble)}
               </p>
-              <p className="text-[11px] text-ink-muted">
-                LTV {pct(sc.ltvImplicito)}
-              </p>
+              {!sinAhorro && (
+                <p className="text-[11px] text-ink-muted">
+                  LTV {pct(sc.ltvImplicito)}
+                </p>
+              )}
             </article>
           )
         })}
       </div>
+
+      <p className="text-xs text-ink-muted">
+        Con unos gastos del 10 % y una hipoteca de hasta el 80 % del precio. Los gastos cambian
+        según la comunidad:{' '}
+        <a href="/calculadora-gastos-compra" className="text-navy-700 hover:text-navy-900 underline font-semibold">
+          calcula los de la tuya
+        </a>
+        .
+      </p>
 
       <div className="bg-paper-card border border-navy-100 rounded-lg p-4 text-xs text-ink-soft">
         <p className="font-semibold text-navy-800 mb-2">Cómo leer estos escenarios</p>
