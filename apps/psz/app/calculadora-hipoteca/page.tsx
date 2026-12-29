@@ -16,9 +16,9 @@ import MortgageForm from './MortgageForm'
 const URL = `${SITE_URLS.psz}/calculadora-hipoteca`
 
 export const metadata: Metadata = {
-  title: 'Calculadora de hipoteca 2026 · Cuota, intereses, LTV y ratio de esfuerzo · Toño Palacios',
+  title: 'Calculadora de hipoteca: cuota mensual e intereses',
   description:
-    'Calculadora de hipoteca profesional diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula cuota mensual estimada por amortización francesa, intereses totales, LTV efectivo y ratio de esfuerzo financiero. Avisos automáticos sobre rangos críticos de scoring bancario (ratio > 35%, LTV > 80%, plazo > 30 años, TIN fuera de mediana) basados en criterios reales de mesa de riesgos de +20 entidades. Cálculo server-side, lógica propietaria, sin registro.',
+    'Calcula la cuota de tu hipoteca, los intereses que pagarás en total y qué parte de tu sueldo se lleva. Gratis y sin registro.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Calculadora de hipoteca profesional · Toño Palacios broker E242',
+    title: 'Calculadora de hipoteca: cuota mensual e intereses',
     description:
       'Cuota, intereses, LTV y ratio de esfuerzo. Avisos automáticos sobre rangos críticos de scoring bancario. Por Toño Palacios, broker nº E242.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Calculadora de hipoteca · psz.es',
+    title: 'Calculadora de hipoteca: cuota mensual e intereses',
     description: 'Cuota, intereses, LTV y ratio de esfuerzo con avisos sobre scoring bancario. Por Toño Palacios broker E242.',
   },
 }

@@ -4,20 +4,55 @@ import {
   SITE_URLS,
   TONO,
   breadcrumbSchema,
+  faqPageSchema,
   speakableWebPageSchema,
   webApplicationSchema,
 } from '@psz/seo'
-import { Button, Container, JsonLd, Section } from '@psz/ui'
+import { Button, Container, Faq, JsonLd, Section } from '@psz/ui'
 import { LegalDisclaimer } from '../_components/LegalDisclaimer'
 import { SelloPalacios } from '../_components/SelloPalacios'
 import SubrogacionForm from './SubrogacionForm'
 
 const URL = `${SITE_URLS.psz}/calculadora-subrogacion-hipoteca`
 
+// Apartado «¿Cuánto se ahorra al cambiar la hipoteca de banco?» (PZ-08).
+// Cuota constante a 20 años; comisiones: Ley 5/2019, art. 23.
+const TABLA_AHORRO = [
+  ['50.000 €', '303 €', '277 €', '26 €', '6.200 €'],
+  ['100.000 €', '606 €', '555 €', '51 €', '12.300 €'],
+  ['150.000 €', '909 €', '832 €', '77 €', '18.500 €'],
+  ['200.000 €', '1.212 €', '1.109 €', '103 €', '24.700 €'],
+] as const
+
+const TABLA_COMISION = [
+  ['Fija, 10 primeros años', '2 %', '3.000 €'],
+  ['Fija, después', '1,5 %', '2.250 €'],
+  ['Variable, según el contrato', '0,15 % durante 5 años o 0,25 % durante 3', '225 € o 375 €'],
+  ['De variable a fijo, 3 primeros años', '0,05 %', '75 €'],
+] as const
+
+const FAQ = [
+  {
+    question: '¿Puede negarse mi banco?',
+    answer:
+      'No. La Ley 2/1994 te permite cambiar sin su consentimiento. Tu banco sí puede hacerte una oferta mejor: tiene quince días naturales, desde que entrega el certificado de tu deuda, para firmar contigo unas condiciones nuevas.',
+  },
+  {
+    question: '¿Puedo pedir más dinero al cambiar de banco?',
+    answer:
+      'En la escritura de subrogación, no: solo se pueden cambiar el tipo de interés y el plazo. Para ampliar el importe hace falta otra operación.',
+  },
+  {
+    question: '¿Es lo mismo que una novación?',
+    answer:
+      'No. En la subrogación te vas a otro banco. En la novación cambias las condiciones con el tuyo.',
+  },
+] as const
+
 export const metadata: Metadata = {
-  title: 'Calculadora de subrogación de hipoteca 2026 · ¿Me compensa cambiar? · Toño Palacios',
+  title: 'Simulador de subrogación de hipoteca: ¿te compensa cambiar?',
   description:
-    '¿Te compensa subrogar o cambiar tu hipoteca a otro banco? Compara los intereses que te quedan con tu TIN actual frente a un TIN nuevo, descuenta los costes del cambio y calcula el ahorro neto, el ahorro mensual y el punto de equilibrio. Por Toño Palacios, broker hipotecario nº E242 (Banco de España). Cálculo server-side, sin registro.',
+    'Calcula cuánto ahorras si cambias tu hipoteca de banco, con los gastos descontados, y en cuántos meses los recuperas. Gratis y sin registro.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -38,13 +73,13 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Calculadora de subrogación de hipoteca · ¿Me compensa cambiar? · Toño Palacios',
+    title: 'Simulador de subrogación de hipoteca: ¿te compensa cambiar?',
     description:
       'Compara tu TIN actual vs uno nuevo, descuenta costes y calcula el ahorro neto y el punto de equilibrio. Por Toño Palacios, broker E242.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Calculadora de subrogación de hipoteca · psz.es',
+    title: 'Simulador de subrogación de hipoteca: ¿te compensa cambiar?',
     description: '¿Te compensa cambiar de hipoteca? Ahorro neto, ahorro mensual y punto de equilibrio.',
   },
 }
@@ -67,6 +102,7 @@ export default function CalculadoraSubrogacionPage() {
           cssSelectors: ['h1', '.speakable-summary'],
         })}
       />
+      <JsonLd data={faqPageSchema([...FAQ])} />
       <JsonLd
         data={webApplicationSchema({
           url: URL,
@@ -102,7 +138,7 @@ export default function CalculadoraSubrogacionPage() {
             Herramienta propietaria con El Sello Palacios · Cálculo server-side
           </p>
           <h1 className="text-4xl md:text-5xl font-bold text-paper leading-tight mb-4">
-            ¿Me compensa cambiar de hipoteca?
+            Calculadora de subrogación de hipoteca: ¿te compensa cambiar?
           </h1>
           <p className="speakable-summary text-lg text-paper/80 max-w-3xl">
             Compara los intereses que te quedan por pagar con tu tipo actual frente a un tipo nuevo,
@@ -116,6 +152,102 @@ export default function CalculadoraSubrogacionPage() {
       <Section tone="paper" padding="md">
         <Container size="xl">
           <SubrogacionForm />
+        </Container>
+      </Section>
+
+      {/* AHORRO AL CAMBIAR DE BANCO (PZ-08) */}
+      <Section tone="soft" padding="md" title="¿Cuánto se ahorra al cambiar la hipoteca de banco?">
+        <Container size="md">
+          <div className="prose-psz">
+            <p>
+              <strong>Respuesta corta.</strong> Si te quedan 150.000 € y 20 años, bajar del 4 % al
+              3 % reduce la cuota unos 77 € al mes. Son unos 18.500 € menos de intereses hasta el
+              final, antes de restar los gastos del cambio.
+            </p>
+          </div>
+          <div className="overflow-x-auto my-6">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b-2 border-navy-200">
+                  <th className="py-3 pr-4">Te queda por pagar</th>
+                  <th className="py-3 pr-4">Cuota al 4 %</th>
+                  <th className="py-3 pr-4">Cuota al 3 %</th>
+                  <th className="py-3 pr-4">Ahorro al mes</th>
+                  <th className="py-3">Ahorro en 20 años</th>
+                </tr>
+              </thead>
+              <tbody>
+                {TABLA_AHORRO.map((r) => (
+                  <tr key={r[0]} className="border-b border-navy-100">
+                    <td className="py-2 pr-4 font-semibold text-navy-800">{r[0]}</td>
+                    <td className="py-2 pr-4">{r[1]}</td>
+                    <td className="py-2 pr-4">{r[2]}</td>
+                    <td className="py-2 pr-4">{r[3]}</td>
+                    <td className="py-2">{r[4]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-ink-muted italic mb-8">
+            Con 20 años por delante, sin contar los gastos del cambio ni los seguros u otros
+            productos que pida el banco nuevo. Importes redondeados.
+          </p>
+
+          <h3 className="text-xl font-bold text-navy-800 mb-3">¿Qué gastos tiene?</h3>
+          <div className="prose-psz">
+            <ul>
+              <li>
+                <strong>La comisión de tu banco actual</strong>, si está en tu escritura. Los topes
+                de la Ley 5/2019 son:
+              </li>
+            </ul>
+          </div>
+          <div className="overflow-x-auto my-4">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b-2 border-navy-200">
+                  <th className="py-3 pr-4">Tu hipoteca</th>
+                  <th className="py-3 pr-4">Comisión máxima</th>
+                  <th className="py-3">Con 150.000 €</th>
+                </tr>
+              </thead>
+              <tbody>
+                {TABLA_COMISION.map((r) => (
+                  <tr key={r[0]} className="border-b border-navy-100">
+                    <td className="py-2 pr-4 font-semibold text-navy-800">{r[0]}</td>
+                    <td className="py-2 pr-4">{r[1]}</td>
+                    <td className="py-2">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-ink-muted italic mb-4">
+            La comisión nunca puede pasar de la pérdida que tenga el banco. Si firmaste antes del 16
+            de junio de 2019, la ley también se aplica cuando cambias de banco: pide al tuyo por
+            escrito qué comisión te cobraría.
+          </p>
+          <div className="prose-psz">
+            <ul>
+              <li>
+                <strong>La tasación</strong>, que pagas tú. La gestoría le corresponde al banco.
+              </li>
+            </ul>
+          </div>
+
+          <h3 className="text-xl font-bold text-navy-800 mt-8 mb-3">Preguntas frecuentes</h3>
+          <Faq items={[...FAQ]} />
+
+          <div className="prose-psz mt-6">
+            <p>
+              Sigue leyendo:{' '}
+              <a href="/blog/subrogacion-de-hipoteca-cuando-compensa">
+                subrogación de hipoteca: cuándo compensa
+              </a>{' '}
+              y el <a href="/calculadora-stress-test-euribor">stress test del Euríbor</a>.
+            </p>
+          </div>
         </Container>
       </Section>
 
@@ -161,7 +293,7 @@ export default function CalculadoraSubrogacionPage() {
             </p>
             <p>
               Esta calculadora compara los intereses que pagarías con tu tipo actual frente al nuevo, le
-              resta los costes (comisión, tasación, gestoría) y te da el <strong>ahorro neto</strong> y
+              resta los costes (comisión, tasación y otros gastos) y te da el <strong>ahorro neto</strong> y
               el <strong>punto de equilibrio</strong>: cuántos meses tardas en recuperar lo que cuesta
               cambiar. Si quedan pocos años, ojo: en el sistema francés ya has pagado el grueso de
               intereses, y el margen es pequeño.

@@ -32,7 +32,7 @@ export default function SubrogacionForm() {
         </div>
         <div className="grid grid-cols-2 gap-3">
           <Input name="comisionPct" label="Comisión por cambio" placeholder="0" suffix="%" help="Sobre el capital (mira tu escritura)" required={false} />
-          <Input name="costesFijos" label="Tasación + gestoría" placeholder="400" suffix="€" required={false} />
+          <Input name="costesFijos" label="Tasación y otros gastos" placeholder="400" suffix="€" required={false} />
         </div>
         <Submit />
         <p className="text-xs text-ink-muted leading-relaxed mt-2">

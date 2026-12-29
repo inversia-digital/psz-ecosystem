@@ -327,7 +327,9 @@ variable y de los años que lleve firmada.
 ### Novación
 Modificación de las condiciones de la hipoteca con el mismo banco
 (cambio de TIN, ampliación de plazo, cambio de modalidad fija/variable,
-etc.). El cliente paga una comisión por novación según contrato.
+etc.). Puede tener una comisión, si está en el contrato. Al pasar de
+variable a fijo sin amortizar capital, el banco no puede cobrar comisión
+por amortización anticipada.
 
 ### SAREB / Servihabitat / Aliseda / Anticipa / Hayadirect
 Plataformas inmobiliarias gestoras de carteras hipotecarias de bancos

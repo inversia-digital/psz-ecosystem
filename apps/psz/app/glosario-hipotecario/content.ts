@@ -232,7 +232,7 @@ export const GLOSARIO_TERMS: GlosarioTerm[] = [
     slug: 'novacion',
     name: 'Novación hipotecaria',
     description:
-      'Modificación de las condiciones de la hipoteca con el mismo banco: cambio de TIN, ampliación o reducción de plazo, cambio de fija a variable o viceversa, cambio de titularidad, etc. El cliente paga una comisión por novación según contrato (típicamente 0-1% sobre capital pendiente). No implica cambio de banco — para eso se usa la subrogación.',
+      'Modificación de las condiciones de la hipoteca con el mismo banco: cambio de TIN, ampliación o reducción de plazo, cambio de fija a variable o viceversa, cambio de titularidad, etc. Puede tener una comisión, si está en el contrato. Al pasar de variable a fijo sin amortizar capital, el banco no puede cobrar comisión por amortización anticipada. No implica cambio de banco — para eso se usa la subrogación.',
     categoria: 'operativo',
     relatedSlugs: ['subrogacion', 'tin', 'hipoteca'],
   },

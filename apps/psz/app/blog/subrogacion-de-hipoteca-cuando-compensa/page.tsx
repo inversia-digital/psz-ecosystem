@@ -34,12 +34,12 @@ const FAQ_ITEMS = [
   {
     question: '¿Qué es la subrogación de una hipoteca?',
     answer:
-      'La subrogación de acreedor consiste en trasladar tu hipoteca de un banco a otro que te ofrece mejores condiciones, sin cancelarla ni firmar una nueva compraventa. Cambia la entidad prestamista, pero el préstamo sigue vinculado al mismo inmueble y a la misma deuda pendiente. Se regula en la Ley 5/2019 de crédito inmobiliario.',
+      'La subrogación de acreedor consiste en trasladar tu hipoteca de un banco a otro que te ofrece mejores condiciones, sin cancelarla ni firmar una nueva compraventa. Cambia la entidad prestamista, pero el préstamo sigue vinculado al mismo inmueble y a la misma deuda pendiente. La regula la Ley 2/1994.',
   },
   {
     question: '¿Cuánto cuesta subrogar una hipoteca con la Ley 5/2019?',
     answer:
-      'La Ley 5/2019 limita las comisiones por reembolso o subrogación. En las hipotecas a tipo variable la comisión máxima es del 0,25% del capital durante los tres primeros años y 0,15% del cuarto al quinto, y cero después; en las de tipo fijo puede llegar al 2% los diez primeros años y 1,5% después. Son máximos legales: el importe real depende de tu escritura y del capital pendiente, así que conviene verificar las condiciones vigentes de tu contrato.',
+      'La comisión tiene topes en la Ley 5/2019. En una hipoteca variable, el contrato puede fijar hasta el 0,15 % del capital durante cinco años o hasta el 0,25 % durante tres, pero no las dos. En una fija, hasta el 2 % los diez primeros años y hasta el 1,5 % después. Si pasas de variable a fijo, el tope es el 0,05 % los tres primeros años, y nada después. La comisión nunca puede pasar de la pérdida del banco. Aparte, pagas la tasación.',
   },
   {
     question: '¿Qué diferencia hay entre subrogación y novación?',
@@ -127,16 +127,16 @@ export default function ArticlePage() {
               La <strong>subrogación de acreedor</strong> consiste en trasladar tu hipoteca de tu banco
               actual a otro que te ofrece mejores condiciones. No cancelas el préstamo ni firmas una
               nueva compraventa: la deuda pendiente y el inmueble son los mismos, lo que cambia es la
-              entidad que te presta y, con ella, el tipo de interés y las condiciones. Está regulada
-              en la{' '}
+              entidad que te presta y, con ella, el tipo de interés y las condiciones. La regula la{' '}
               <a
-                href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"
+                href="https://www.boe.es/buscar/act.php?id=BOE-A-1994-7556"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Ley 5/2019 de crédito inmobiliario
+                Ley 2/1994
               </a>
-              , que precisamente facilitó y abarató este cambio para dar más poder al cliente.
+              , y tu banco no puede negarse. Sí puede hacerte una oferta mejor y, si la firmas con él
+              en un plazo de quince días, te quedas donde estás.
             </p>
             <p>
               Es distinto de la <strong>subrogación de deudor</strong>, que es cuando te subrogas en la
@@ -175,19 +175,26 @@ export default function ArticlePage() {
             </p>
             <ul>
               <li>
-                <strong>Hipoteca a tipo variable:</strong> comisión máxima del 0,25% del capital
-                reembolsado durante los tres primeros años, 0,15% entre el cuarto y el quinto año, y
-                <strong> 0%</strong> a partir de ahí.
+                <strong>Hipoteca a tipo variable:</strong> el contrato puede fijar una de estas dos
+                comisiones, no las dos: hasta el 0,15 % del capital durante los cinco primeros años,
+                o hasta el 0,25 % durante los tres primeros. Después, nada.
               </li>
               <li>
                 <strong>Hipoteca a tipo fijo:</strong> hasta el 2% del capital durante los diez
                 primeros años y hasta el 1,5% después.
               </li>
+              <li>
+                <strong>Si pasas de variable a fijo:</strong> hasta el 0,05 % durante los tres
+                primeros años del préstamo, y nada después. Vale si el tipo fijo es para el resto del
+                préstamo o al menos para tres años.
+              </li>
             </ul>
             <p>
-              Son <strong>máximos</strong>: lo que pagues depende de lo que diga tu escritura y del
-              capital pendiente. Además de esta comisión, cuenta con la <strong>tasación</strong> del
-              inmueble (que suele exigir el banco nuevo) y posibles gastos de gestión. Como los
+              Son <strong>máximos</strong>, y la comisión nunca puede pasar de la pérdida que tenga el
+              banco. Si tu hipoteca es anterior al 16 de junio de 2019, la Ley 5/2019 también se
+              aplica cuando la cambias de banco: pide al tuyo por escrito qué comisión te cobraría.
+              Además, cuenta con la <strong>tasación</strong>, que pagas tú. La gestoría le
+              corresponde al banco. Como los
               importes y algún detalle pueden cambiar, conviene{' '}
               <strong>verificar las condiciones vigentes</strong> de tu contrato y consultar el marco
               en{' '}

@@ -22,10 +22,9 @@ const URL = `${SITE_URLS.psz}/calculadora-rentabilidad-inmobiliaria`
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    'Calculadora rentabilidad inmobiliaria 2026 · ITP por CCAA · Toño Palacios broker E242',
+  title: 'Calculadora de rentabilidad inmobiliaria en tres escenarios',
   description:
-    'Calculadora propietaria de rentabilidad inmobiliaria diseñada y programada por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI. Calcula rentabilidad de adquisición y rentabilidad real con 3 escenarios paralelos (pesimista, probable, optimista), ITP actualizado por comunidad autónoma 2026, vacancia opcional, flujo neto mensual, amortización del ITP en años, payback total y comparativa con el bono español a 10 años. PDF descargable con marca propia. Cálculo server-side, lógica propietaria, sin registro.',
+    'Calcula la rentabilidad de un piso en alquiler con impuestos de compra y gastos, en tres escenarios: optimista, probable y pesimista.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -53,15 +52,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_ES',
     siteName: 'psz.es',
-    title:
-      'Calculadora rentabilidad inmobiliaria 2026 · ITP por CCAA + flujo neto mensual',
+    title: 'Calculadora de rentabilidad inmobiliaria en tres escenarios',
     description:
       'Rentabilidad de adquisición, rentabilidad real, flujo neto mensual y payback en 3 escenarios. Con ITP por comunidad autónoma, comparativa con el bono del estado y PDF descargable.',
   },
   twitter: {
     card: 'summary_large_image',
-    title:
-      'Calculadora rentabilidad inmobiliaria · ITP por CCAA + flujo neto',
+    title: 'Calculadora de rentabilidad inmobiliaria en tres escenarios',
     description:
       '3 escenarios paralelos, ITP por CCAA, vacancia opcional y comparativa con el bono del estado. Por Toño Palacios.',
   },

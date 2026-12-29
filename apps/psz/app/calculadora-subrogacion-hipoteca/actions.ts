@@ -138,7 +138,7 @@ function generarWarnings(d: {
     w.push({
       severity: 'warning',
       title: 'El ahorro no cubre los costes del cambio',
-      body: 'Con estos números, lo que te ahorrarías en intereses no compensa los costes de cambiar (comisión, tasación, gestoría). Revisa si puedes negociar un TIN mejor o reducir comisiones antes de mover la hipoteca.',
+      body: 'Con estos números, lo que te ahorrarías en intereses no compensa los costes de cambiar (comisión, tasación y otros gastos). Revisa si puedes negociar un TIN mejor o reducir comisiones antes de mover la hipoteca.',
     })
   }
 
