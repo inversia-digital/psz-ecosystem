@@ -39,7 +39,7 @@ const FAQ_ITEMS = [
   {
     question: '¿Cuánto se paga de comisión por amortizar anticipadamente?',
     answer:
-      'La Ley 5/2019 limita las comisiones por amortización anticipada. En hipotecas a tipo variable el máximo es del 0,25% del capital amortizado durante los tres primeros años y 0,15% del cuarto al quinto, y cero después; en las de tipo fijo puede llegar al 2% los diez primeros años y 1,5% después. Son topes legales y en muchos casos la comisión real es menor o nula, así que conviene verificar las condiciones de tu escritura.',
+      'La Ley 5/2019 limita las comisiones por amortización anticipada. En las hipotecas a tipo variable, el contrato puede fijar hasta el 0,15 % del capital amortizado durante cinco años o hasta el 0,25 % durante tres, pero no las dos; en las de tipo fijo puede llegar al 2% los diez primeros años y 1,5% después. Son topes legales y en muchos casos la comisión real es menor o nula, así que conviene verificar las condiciones de tu escritura.',
   },
   {
     question: '¿Compensa amortizar la hipoteca o invertir ese dinero?',
@@ -169,9 +169,9 @@ export default function ArticlePage() {
             </p>
             <ul>
               <li>
-                <strong>Tipo variable:</strong> máximo del 0,25% del capital amortizado durante los
-                tres primeros años, 0,15% entre el cuarto y el quinto, y <strong>0%</strong> a partir
-                de ahí.
+                <strong>Tipo variable:</strong> el contrato puede fijar una de estas dos comisiones,
+                no las dos: hasta el 0,15 % del capital amortizado durante los cinco primeros años, o
+                hasta el 0,25 % durante los tres primeros. Después, nada.
               </li>
               <li>
                 <strong>Tipo fijo:</strong> hasta el 2% del capital durante los diez primeros años y

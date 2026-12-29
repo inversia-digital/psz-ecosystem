@@ -381,7 +381,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es una novación hipotecaria?',
         answer:
-          'La novación es la modificación de las condiciones de la hipoteca con el mismo banco (cambio de TIN, ampliación de plazo, cambio de fija a variable). El cliente paga una comisión por novación según contrato. No implica cambio de banco.',
+          'La novación es la modificación de las condiciones de la hipoteca con el mismo banco (cambio de TIN, ampliación de plazo, cambio de fija a variable). Puede tener una comisión, si está en el contrato. Al pasar de variable a fijo sin amortizar capital, el banco no puede cobrar comisión por amortización anticipada. No implica cambio de banco.',
       },
       {
         question: '¿Cuál es la diferencia entre hipoteca fija, variable y mixta?',

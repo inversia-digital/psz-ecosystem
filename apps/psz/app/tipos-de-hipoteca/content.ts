@@ -57,7 +57,7 @@ export const PILLAR_TIPOS_HIPOTECA = {
         upside: [
           'TIN inicial significativamente más bajo que fija',
           'Si el Euríbor baja, baja tu cuota automáticamente',
-          'Comisión de amortización anticipada limitada por Ley 5/2019 (máximo 0,25% del capital amortizado en variable durante los primeros 3 años, 0,15% después)',
+          'Comisión por amortización anticipada limitada por la Ley 5/2019: en variable, hasta el 0,15 % durante cinco años o hasta el 0,25 % durante tres, según el contrato',
           'Plazo flexible',
         ],
         downside: [
