@@ -357,8 +357,9 @@ export default function CalculadoraCapacidadPage() {
           <AnswerCard question="¿Cuánta hipoteca me daría el banco?">
             Tu capacidad de endeudamiento depende de cuatro variables: ingresos netos mensuales,
             edad del titular más mayor (que recorta el plazo máximo), otras deudas existentes y
-            aporte propio disponible. La banca minorista española aplica un ratio de esfuerzo
-            máximo del 35% y un plazo máximo que cierre antes de los 75 años. Toño Palacios,
+            aporte propio disponible. Muchos bancos toman como referencia que las cuotas no
+            pasen del 35 % de tus ingresos y que la hipoteca termine antes de los 75 años, pero
+            cada uno aplica sus criterios. Toño Palacios,
             broker hipotecario nº E242, opera con +20 entidades y conoce qué bancos amplían
             esos umbrales en perfiles concretos.
           </AnswerCard>
