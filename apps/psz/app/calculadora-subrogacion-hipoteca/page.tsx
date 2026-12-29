@@ -73,13 +73,13 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Calculadora de subrogación de hipoteca · ¿Me compensa cambiar? · Toño Palacios',
+    title: 'Simulador de subrogación de hipoteca: ¿te compensa cambiar?',
     description:
       'Compara tu TIN actual vs uno nuevo, descuenta costes y calcula el ahorro neto y el punto de equilibrio. Por Toño Palacios, broker E242.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Calculadora de subrogación de hipoteca · psz.es',
+    title: 'Simulador de subrogación de hipoteca: ¿te compensa cambiar?',
     description: '¿Te compensa cambiar de hipoteca? Ahorro neto, ahorro mensual y punto de equilibrio.',
   },
 }
@@ -293,7 +293,7 @@ export default function CalculadoraSubrogacionPage() {
             </p>
             <p>
               Esta calculadora compara los intereses que pagarías con tu tipo actual frente al nuevo, le
-              resta los costes (comisión, tasación, gestoría) y te da el <strong>ahorro neto</strong> y
+              resta los costes (comisión, tasación y otros gastos) y te da el <strong>ahorro neto</strong> y
               el <strong>punto de equilibrio</strong>: cuántos meses tardas en recuperar lo que cuesta
               cambiar. Si quedan pocos años, ojo: en el sistema francés ya has pagado el grueso de
               intereses, y el margen es pequeño.

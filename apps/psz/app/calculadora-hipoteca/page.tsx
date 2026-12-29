@@ -42,13 +42,13 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Calculadora de hipoteca profesional · Toño Palacios broker E242',
+    title: 'Calculadora de hipoteca: cuota mensual e intereses',
     description:
       'Cuota, intereses, LTV y ratio de esfuerzo. Avisos automáticos sobre rangos críticos de scoring bancario. Por Toño Palacios, broker nº E242.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Calculadora de hipoteca · psz.es',
+    title: 'Calculadora de hipoteca: cuota mensual e intereses',
     description: 'Cuota, intereses, LTV y ratio de esfuerzo con avisos sobre scoring bancario. Por Toño Palacios broker E242.',
   },
 }
