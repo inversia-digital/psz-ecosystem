@@ -12,14 +12,34 @@ import { Button, Container, CredentialBadge, Faq, JsonLd, Section } from '@psz/u
 import { AnswerCard } from '../_components/AnswerCard'
 import { LegalDisclaimer } from '../_components/LegalDisclaimer'
 import { SelloPalacios } from '../_components/SelloPalacios'
-import { PILLAR_AUTONOMOS } from './content'
+import { PILLAR_AUTONOMOS, type Fuente } from './content'
 
 const URL = `${SITE_URLS.psz}/hipoteca-autonomos`
 
+const TITLE = 'Hipoteca para autónomos 2027: requisitos y qué piden los bancos'
+const DESCRIPTION =
+  'Cuántos años de actividad piden, qué ingresos cuentan y qué papeles preparar. Comparativa de cinco bancos y cambios del modelo 130 desde enero de 2027.'
+
+function Fuentes({ items }: { items: ReadonlyArray<Fuente> }) {
+  return (
+    <p className="text-sm text-ink-muted mt-4">
+      {items.length > 1 ? 'Fuentes: ' : 'Fuente: '}
+      {items.map((f, i) => (
+        <span key={f.url}>
+          {i > 0 ? ' · ' : ''}
+          <a href={f.url} target="_blank" rel="noopener noreferrer">
+            {f.label}
+          </a>
+        </span>
+      ))}
+      .
+    </p>
+  )
+}
+
 export const metadata: Metadata = {
-  title: 'Hipoteca para autónomos 2026: qué bancos sí y qué piden · broker E242',
-  description:
-    'Qué exigen los bancos a un autónomo (dos ejercicios de IRPF, rendimiento neto, modelos 100, 130 y 303), qué entidades son receptivas y cómo presentar la renta para que aprueben. Broker registrado en el Banco de España (E242).',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -42,15 +62,14 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Hipoteca para autónomos · Guía operativa por Antonio Palacios',
-    description:
-      'Requisitos reales, documentación, bancos receptivos, trucos IRPF y errores típicos del autónomo al pedir hipoteca. Por Toño Palacios broker E242.',
+    title: TITLE,
+    description: DESCRIPTION,
     authors: [TONO.fullName],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Hipoteca autónomos · psz.es',
-    description: 'Guía operativa para autónomo español. Bancos receptivos, IRPF, errores. Por Toño Palacios broker E242.',
+    title: TITLE,
+    description: DESCRIPTION,
   },
 }
 
@@ -67,20 +86,19 @@ export default function HipotecaAutonomosPage() {
       />
       <JsonLd
         data={articleSchema({
-          headline: 'Hipoteca para autónomos en España 2026',
-          description:
-            'Guía operativa para autónomo español que quiere conseguir hipoteca: requisitos, documentación, bancos receptivos, IRPF anti-optimización, errores.',
+          headline: P.hero.h1,
+          description: DESCRIPTION,
           url: URL,
           datePublished: '2026-05-14',
-          dateModified: '2026-05-14',
+          dateModified: '2026-12-30',
         })}
       />
       <JsonLd data={faqPageSchema([...P.faq])} />
       <JsonLd
         data={speakableWebPageSchema({
           url: URL,
-          name: 'Hipoteca para autónomos en España',
-          description: 'Guía operativa para autónomo español que quiere conseguir hipoteca.',
+          name: P.hero.h1,
+          description: DESCRIPTION,
           cssSelectors: ['h1', '.speakable-summary', 'summary'],
         })}
       />
@@ -135,11 +153,12 @@ export default function HipotecaAutonomosPage() {
       <nav aria-label="Tabla de contenidos" className="bg-paper-soft border-b border-navy-100">
         <Container size="lg" className="py-4">
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-muted">
-            <li><a href="#why-stricter">Por qué más estrictos</a></li>
+            <li><a href="#why-stricter">Por qué más papeles</a></li>
             <li><a href="#requirements">Requisitos mínimos</a></li>
             <li><a href="#documentation">Documentación</a></li>
-            <li><a href="#bancos">Bancos receptivos</a></li>
-            <li><a href="#anti-opt">Anti-optimización IRPF</a></li>
+            <li><a href="#bancos">Qué piden los bancos</a></li>
+            <li><a href="#novedad-2027">Modelo 130 en 2027</a></li>
+            <li><a href="#anti-opt">Impuestos e hipoteca</a></li>
             <li><a href="#tips">Trucos operativos</a></li>
             <li><a href="#errores">Errores típicos</a></li>
             <li><a href="#faq">FAQ</a></li>
@@ -149,14 +168,7 @@ export default function HipotecaAutonomosPage() {
 
       <Section tone="paper" padding="md">
         <Container size="md">
-          <AnswerCard question="¿Puede un autónomo conseguir hipoteca en España?">
-            Sí, pero con condiciones distintas. Requisitos mínimos: <strong>2 ejercicios IRPF cerrados</strong>,
-            alta en RETA al corriente, rendimiento neto declarado que justifique un{' '}
-            <strong>ratio de esfuerzo ≤35%</strong>, sin incidencias en CIRBE. La banca minorista financia
-            hasta <strong>70-75% LTV</strong> en primera vivienda (vs 80% del asalariado), con TIN +0,2-0,5 pp
-            sobre la mediana. Antonio Palacios, broker hipotecario nº E242, conoce los cupos
-            internos por trimestre y dirige la operación al banco correcto para perfil autónomo.
-          </AnswerCard>
+          <AnswerCard question={P.answer.question}>{P.answer.text}</AnswerCard>
         </Container>
       </Section>
 
@@ -165,6 +177,7 @@ export default function HipotecaAutonomosPage() {
           <div className="prose-psz">
             {P.whyStricter.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
           </div>
+          <Fuentes items={P.whyStricter.sources} />
         </Container>
       </Section>
 
@@ -178,6 +191,7 @@ export default function HipotecaAutonomosPage() {
               >
                 <h3 className="text-lg font-bold text-navy-800 mb-2">{item.title}</h3>
                 <p className="text-ink-soft leading-relaxed">{item.body}</p>
+                {item.source ? <Fuentes items={[item.source]} /> : null}
               </article>
             ))}
           </div>
@@ -198,16 +212,48 @@ export default function HipotecaAutonomosPage() {
         </Container>
       </Section>
 
-      <Section id="bancos" tone="soft" padding="md" title={P.bancosReceptivos.title}>
+      <Section id="bancos" tone="soft" padding="md" title={P.bancos.title}>
         <Container size="md">
-          <p className="text-lg text-ink-soft mb-4">{P.bancosReceptivos.intro}</p>
-          <div className="prose-psz">
-            {P.bancosReceptivos.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+          <p className="text-lg text-ink-soft mb-4">{P.bancos.intro}</p>
+          <div className="overflow-x-auto bg-paper-card border border-navy-100 rounded-xl">
+            <table className="w-full text-sm text-left text-ink-soft">
+              <thead className="bg-navy-50 text-navy-800">
+                <tr>
+                  {P.bancos.headers.map((h) => (
+                    <th key={h} scope="col" className="px-4 py-3 font-semibold">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {P.bancos.rows.map((row) => (
+                  <tr key={row[0]} className="border-t border-navy-100 align-top">
+                    {row.map((cell, i) =>
+                      i === 0 ? (
+                        <th key={i} scope="row" className="px-4 py-3 font-semibold text-navy-800">{cell}</th>
+                      ) : (
+                        <td key={i} className="px-4 py-3">{cell}</td>
+                      ),
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="text-lg text-ink-soft mt-6">{P.bancos.outro}</p>
+          <Fuentes items={P.bancos.sources} />
         </Container>
       </Section>
 
-      <Section id="anti-opt" tone="paper" padding="md" title={P.antiOptimization.title}>
+      <Section id="novedad-2027" tone="paper" padding="md" title={P.novedad2027.title}>
+        <Container size="md">
+          <div className="prose-psz">
+            {P.novedad2027.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+          </div>
+          <Fuentes items={P.novedad2027.sources} />
+        </Container>
+      </Section>
+
+      <Section id="anti-opt" tone="soft" padding="md" title={P.antiOptimization.title}>
         <Container size="md">
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-6 text-sm text-amber-900">
             <p className="font-bold mb-1">⚠ Tema delicado — léelo entero antes de decidir</p>
@@ -222,7 +268,7 @@ export default function HipotecaAutonomosPage() {
         </Container>
       </Section>
 
-      <Section id="tips" tone="soft" padding="md" title={P.operationalTips.title}>
+      <Section id="tips" tone="paper" padding="md" title={P.operationalTips.title}>
         <Container size="md">
           <div className="space-y-3">
             {P.operationalTips.items.map((item, i) => (
@@ -238,7 +284,7 @@ export default function HipotecaAutonomosPage() {
         </Container>
       </Section>
 
-      <Section id="errores" tone="paper" padding="md" title={P.mistakes.title}>
+      <Section id="errores" tone="soft" padding="md" title={P.mistakes.title}>
         <Container size="md">
           <div className="space-y-3">
             {P.mistakes.items.map((item, i) => (
@@ -275,7 +321,7 @@ export default function HipotecaAutonomosPage() {
             <a href="/calculadora-capacidad-endeudamiento" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Herramienta</p>
               <h3 className="text-lg font-semibold text-navy-800 mb-2">Capacidad de endeudamiento</h3>
-              <p className="text-sm text-ink-soft">Aplica LTV 70-75% mental para perfil autónomo.</p>
+              <p className="text-sm text-ink-soft">Calcula tu cuota máxima con tu rendimiento neto mensual.</p>
             </a>
             <a href="/calculadora-hipoteca" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Herramienta</p>
@@ -285,7 +331,7 @@ export default function HipotecaAutonomosPage() {
             <a href="/broker-hipotecario" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Servicio</p>
               <h3 className="text-lg font-semibold text-navy-800 mb-2">Broker hipotecario</h3>
-              <p className="text-sm text-ink-soft">Para autónomo el broker hace más diferencia que para asalariado.</p>
+              <p className="text-sm text-ink-soft">Preparo tu expediente y comparo varias entidades.</p>
             </a>
             <a href="/glosario-hipotecario" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Recurso</p>
@@ -308,9 +354,8 @@ export default function HipotecaAutonomosPage() {
             ¿Eres autónomo y quieres hipoteca?
           </h2>
           <p className="text-paper/85 text-lg mb-8 max-w-prose mx-auto">
-            Te analizo el caso completo: viabilidad con tu IRPF actual, qué bancos están receptivos a
-            tu sector y antigüedad, qué documentación preparar y cómo "framear" el dossier para
-            minimizar fricción. Primera consulta gratis.
+            Miro tu caso completo: tu última renta, tus años de actividad y tus deudas. Te digo qué
+            papeles faltan y si es buen momento para pedirla. Primera consulta gratis.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Button href={MORTGAGE_FORM_URL} variant="gold" size="lg" target="_blank" rel="noopener noreferrer">
