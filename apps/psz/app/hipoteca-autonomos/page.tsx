@@ -331,7 +331,7 @@ export default function HipotecaAutonomosPage() {
             <a href="/broker-hipotecario" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Servicio</p>
               <h3 className="text-lg font-semibold text-navy-800 mb-2">Broker hipotecario</h3>
-              <p className="text-sm text-ink-soft">Para autónomo el broker hace más diferencia que para asalariado.</p>
+              <p className="text-sm text-ink-soft">Preparo tu expediente y comparo varias entidades.</p>
             </a>
             <a href="/glosario-hipotecario" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Recurso</p>
