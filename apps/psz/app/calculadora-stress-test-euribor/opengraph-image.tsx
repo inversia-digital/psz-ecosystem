@@ -3,7 +3,7 @@ import { brandMarkDataUri } from '../_components/BrandMark'
 
 export const runtime = 'edge'
 export const alt =
-  'Stress test Euríbor · ¿Cuánto subirá tu hipoteca si sube el Euríbor? · Toño Palacios broker E242'
+  '¿Cuánto sube tu hipoteca si sube el Euríbor? Calculadora de Toño Palacios'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -38,22 +38,20 @@ export default async function Image() {
             HERRAMIENTA · PSZ.ES
           </div>
           <div style={{ fontSize: 18, color: '#C8A852', letterSpacing: 1 }}>
-            5 escenarios · Server-side
+            Gratis · Sin registro
           </div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div
             style={{
-              fontSize: 78,
+              fontSize: 64,
               fontWeight: 800,
               lineHeight: 1.05,
               letterSpacing: -1.5,
             }}
           >
-            Stress test
-            <br />
-            Euríbor
+            ¿Cuánto sube tu hipoteca si sube el Euríbor?
           </div>
           <div
             style={{
@@ -63,8 +61,7 @@ export default async function Image() {
               lineHeight: 1.35,
             }}
           >
-            Si el Euríbor sube X puntos, ¿cuánto subirá tu cuota mensual? · 5 escenarios paralelos
-            · Avisos sobre ratio de esfuerzo proyectado.
+            Pon tu capital, los años y tu diferencial y mira tu cuota.
           </div>
         </div>
 

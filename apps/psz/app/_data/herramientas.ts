@@ -123,9 +123,9 @@ export const HERRAMIENTAS: Herramienta[] = [
     slug: 'calculadora-stress-test-euribor',
     url: `${ROOT}calculadora-stress-test-euribor`,
     name: 'Cuánto sube tu hipoteca si sube el Euríbor',
-    shortName: 'Stress test',
+    shortName: 'subida del Euríbor',
     description:
-      'Si el Euríbor sube X puntos, ¿cuánto subirá tu cuota mensual? Simula 5 escenarios paralelos (+0, +0,5, +1, +1,5, +2 pp) sobre tu hipoteca variable actual para anticipar el impacto en tu economía y decidir si conviene novar a fija.',
+      'Mira cuánto subiría tu cuota si el Euríbor sube 0,5, 1, 1,5 o 2 puntos. Con tu capital, tus años y tu diferencial.',
     features: [
       'Cuota nueva en 5 escenarios de Euríbor',
       'TIN aplicado en cada escenario',

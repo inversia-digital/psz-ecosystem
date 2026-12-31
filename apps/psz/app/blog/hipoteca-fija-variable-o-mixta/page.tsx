@@ -186,7 +186,7 @@ export default function ArticlePage() {
               La regla de oro: <strong>elige la opción que sobrevive a tu escenario pesimista</strong>
               , no la que gana en el optimista. Puedes hacer exactamente este ejercicio con la{' '}
               <a href="/calculadora-stress-test-euribor">
-                calculadora de stress test del Euríbor
+                calculadora de subida del Euríbor
               </a>
               , que te enseña cómo quedaría tu cuota si el índice se tensiona, y afinar la cuota base
               con la <a href="/calculadora-hipoteca">calculadora de hipoteca</a>.
@@ -283,7 +283,7 @@ export default function ArticlePage() {
               Solicitar mi hipoteca →
             </Button>
             <Button href="/calculadora-stress-test-euribor" variant="primary" size="lg">
-              Probar el stress test del Euríbor
+              Calcular cuánto sube mi cuota
             </Button>
           </div>
         </Container>

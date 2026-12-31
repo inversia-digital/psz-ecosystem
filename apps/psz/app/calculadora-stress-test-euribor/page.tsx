@@ -31,16 +31,13 @@ export const metadata: Metadata = {
   creator: `${TONO.fullName} (${TONO.shortName})`,
   publisher: 'Inversia Global Digital, S.L.',
   keywords: [
-    'stress test euribor',
     'simulador euribor hipoteca',
     'si euribor sube cuanto sube mi cuota',
     'calculadora subida euribor',
     'hipoteca variable euribor',
     'impacto euribor cuota',
-    'proyeccion euribor 2026',
     'calculadora revision hipoteca',
     'cuota nueva euribor',
-    'estres financiero hipoteca',
   ],
   openGraph: {
     type: 'website',
@@ -49,12 +46,13 @@ export const metadata: Metadata = {
     locale: 'es_ES',
     title: 'Cuánto sube tu hipoteca si sube el Euríbor: calculadora',
     description:
-      '5 escenarios paralelos: cuota proyectada si el Euríbor sube 0, 0,5, 1, 1,5 o 2 puntos. Server-side, sin registro.',
+      'Calcula cuánto subiría tu cuota si el Euríbor sube 0,5, 1, 1,5 o 2 puntos. Pon tu capital, los años y el diferencial. Gratis y sin registro.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Cuánto sube tu hipoteca si sube el Euríbor: calculadora',
-    description: '5 escenarios paralelos para anticipar cuánto subirá tu hipoteca. Por Toño Palacios broker E242.',
+    description:
+      'Calcula cuánto subiría tu cuota si el Euríbor sube 0,5, 1, 1,5 o 2 puntos. Pon tu capital, los años y el diferencial. Gratis y sin registro.',
   },
 }
 
@@ -194,19 +192,16 @@ export default function CalculadoraStressTestEuriborPage() {
       <JsonLd
         data={webApplicationSchema({
           url: URL,
-          name: 'Stress test Euríbor',
+          name: 'Cuánto sube tu hipoteca si sube el Euríbor',
           description:
-            'Calculadora propietaria que simula cuánto subiría tu cuota hipotecaria mensual en hipoteca variable si el Euríbor 12 meses subiera 0, 0,5, 1, 1,5 o 2 puntos porcentuales en la próxima revisión. Devuelve TIN proyectado, cuota nueva, incremento mensual, coste anual extra y ratio de esfuerzo proyectado.',
+            'Calcula cuánto subiría la cuota de una hipoteca variable si el Euríbor sube 0,5, 1, 1,5 o 2 puntos en la próxima revisión.',
           category: 'FinanceApplication',
           features: [
-            '5 escenarios paralelos de Euríbor (+0 / +0,5 / +1 / +1,5 / +2 pp)',
-            'Cuota mensual proyectada en cada escenario',
-            'Incremento mensual y anual sobre la cuota actual',
-            'TIN aplicado en cada escenario (Euríbor + diferencial)',
-            'Ratio de esfuerzo financiero proyectado (opcional con ingresos)',
-            'Avisos sobre criterios de mesa de riesgos',
-            'Recomendaciones operativas (amortización, novación, subrogación)',
-            'Cálculo server-side (lógica protegida, no scrapeable)',
+            'Cuota con cada subida del Euríbor',
+            'Subida al mes y al año',
+            'Interés aplicado en cada caso',
+            'Parte de los ingresos que se lleva la hipoteca, si se indican',
+            'Avisos y opciones para revisar',
           ],
         })}
       />
@@ -214,9 +209,9 @@ export default function CalculadoraStressTestEuriborPage() {
       <JsonLd
         data={speakableWebPageSchema({
           url: URL,
-          name: 'Stress test Euríbor',
+          name: 'Cuánto sube tu hipoteca si sube el Euríbor',
           description:
-            'Simula la cuota proyectada de tu hipoteca variable en 5 escenarios de subida del Euríbor.',
+            'Calcula cuánto subiría la cuota de una hipoteca variable si el Euríbor sube 0,5, 1, 1,5 o 2 puntos en la próxima revisión.',
           cssSelectors: ['h1', '.speakable-summary', 'summary'],
         })}
       />
@@ -345,7 +340,7 @@ export default function CalculadoraStressTestEuriborPage() {
       </Section>
 
       {/* FAQ */}
-      <Section tone="paper" padding="md" title="Preguntas frecuentes sobre stress test Euríbor">
+      <Section tone="paper" padding="md" title="Preguntas frecuentes sobre la subida del Euríbor">
         <Container size="md">
           <Faq items={[...FAQ]} />
         </Container>

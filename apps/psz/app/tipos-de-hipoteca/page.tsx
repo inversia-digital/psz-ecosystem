@@ -341,7 +341,7 @@ export default function TiposHipotecaPage() {
             </a>
             <a href="/calculadora-stress-test-euribor" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Herramienta</p>
-              <h3 className="text-lg font-semibold text-navy-800 mb-2">Stress test Euríbor</h3>
+              <h3 className="text-lg font-semibold text-navy-800 mb-2">Cuánto sube tu hipoteca si sube el Euríbor</h3>
               <p className="text-sm text-ink-soft">Si optas por variable o mixta, verifica el impacto si sube el Euríbor.</p>
             </a>
             <a href="/calculadora-hipoteca" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">

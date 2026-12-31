@@ -118,7 +118,7 @@ function buildFaq(e: EuriborSnapshot) {
     {
       question: 'Si el euríbor sube, ¿me interesa pasar la hipoteca a tipo fijo?',
       answer:
-        'Depende de tres factores: cuántos años te quedan (más años, más impacto acumulado), qué tipo fijo te ofrece hoy el mercado frente a tu variable, y lo que cuesta el cambio. Pasar de variable a fijo, por novación o subrogación, tiene la compensación limitada por la Ley 5/2019 (art. 23.6) al 0,05% del capital pendiente durante los tres primeros años del préstamo y a nada después. Usa el stress test del euríbor para cuantificar el impacto y decide con números.',
+        'Depende de tres factores: cuántos años te quedan, qué tipo fijo te ofrecen hoy y lo que cuesta el cambio. En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Usa la calculadora de subida del Euríbor para ver tu cuota y decide con números.',
     },
     {
       question: '¿Dónde verifico el euríbor oficial?',
@@ -355,12 +355,12 @@ export default async function EuriborActualPage() {
 
           <div className="mt-6 bg-gold-50 border border-gold-300 rounded-lg p-5">
             <p className="text-sm text-navy-800 leading-relaxed">
-              <strong>Para cuantificar el impacto exacto en tu cuota:</strong> usa el{' '}
+              <strong>Para cuantificar el impacto exacto en tu cuota:</strong> usa la{' '}
               <a
                 href="/calculadora-stress-test-euribor"
                 className="text-navy-700 hover:text-navy-900 underline font-semibold"
               >
-                stress test del euríbor
+                calculadora de subida del Euríbor
               </a>{' '}
               con tu capital pendiente, plazo restante y diferencial pactado. Te devuelve la
               cuota proyectada en 5 escenarios de movimiento del euríbor.
@@ -386,8 +386,8 @@ export default async function EuriborActualPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
             <a href="/calculadora-stress-test-euribor" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Herramienta clave</p>
-              <h3 className="text-lg font-semibold text-navy-800 mb-2">Stress test euríbor</h3>
-              <p className="text-sm text-ink-soft">¿Cuánto subirá tu cuota si el euríbor sube X puntos? 5 escenarios.</p>
+              <h3 className="text-lg font-semibold text-navy-800 mb-2">Cuánto sube tu hipoteca si sube el Euríbor</h3>
+              <p className="text-sm text-ink-soft">Mira tu cuota con 0,5, 1, 1,5 o 2 puntos más.</p>
             </a>
             <a href="/comparador-hipoteca-fija-variable-mixta" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Herramienta</p>
@@ -429,7 +429,7 @@ export default async function EuriborActualPage() {
               Solicitar análisis con {TONO.shortName} →
             </Button>
             <Button href="/calculadora-stress-test-euribor" variant="primary" size="lg">
-              Hacer el stress test
+              Calcular cuánto sube mi cuota
             </Button>
           </div>
         </Container>

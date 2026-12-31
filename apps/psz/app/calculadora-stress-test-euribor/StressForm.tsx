@@ -131,8 +131,8 @@ export default function StressForm() {
                 ¿Y si el Euríbor sube?
               </p>
               <p className="text-sm max-w-md">
-                Introduce los datos de tu hipoteca variable. Te devolvemos 5 escenarios paralelos
-                con la cuota proyectada si el Euríbor sube 0, 0,5, 1, 1,5 o 2 puntos porcentuales.
+                Pon los datos de tu hipoteca variable y verás tu cuota si el Euríbor sube 0,5, 1,
+                1,5 o 2 puntos.
               </p>
             </div>
           )}
