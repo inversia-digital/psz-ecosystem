@@ -168,10 +168,9 @@ export async function calculateStressTest(
         severity: 'amber',
         title: `Cuota proyectada al ${ratioPlus2.toFixed(0)}% de ingresos en escenario adverso`,
         detail:
-          'Por encima del 40% empieza a haber estrés financiero relevante. La banca minorista ' +
-          'rechaza operaciones nuevas a partir de ese ratio. Conviene tener plan B preparado ' +
-          '(reserva de liquidez para las primeras subidas, conversación con el banco sobre cambio ' +
-          'de modalidad).',
+          'Tu hipoteca se llevaría más del 40 % de tus ingresos. El Banco de España explica que, ' +
+          'en general, las entidades sitúan el límite entre el 30 % y el 35 %. Conviene tener ' +
+          'ahorro para la subida y hablar con tu banco antes de la revisión.',
       })
     } else if (ratioPlus2 < 30) {
       warnings.push({

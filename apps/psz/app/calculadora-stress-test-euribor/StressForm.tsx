@@ -178,7 +178,7 @@ function SubmitButton() {
       disabled={pending}
       className="w-full bg-navy-800 text-paper font-semibold py-3 rounded-lg hover:bg-navy-700 disabled:opacity-50 transition-colors"
     >
-      {pending ? 'Calculando…' : 'Ejecutar stress test →'}
+      {pending ? 'Calculando…' : 'Calcular mi cuota'}
     </button>
   )
 }
@@ -261,12 +261,11 @@ function ResultPanel({
       </div>
 
       <div className="bg-paper-card border border-navy-100 rounded-lg p-4 text-xs text-ink-soft">
-        <p className="font-semibold text-navy-800 mb-1">Cómo se lee este stress test</p>
+        <p className="font-semibold text-navy-800 mb-1">Cómo leer el resultado</p>
         <p className="leading-relaxed">
-          Los 5 escenarios proyectan tu cuota mensual si en la próxima revisión el Euríbor
-          subiera 0 / 0,5 / 1 / 1,5 / 2 puntos porcentuales. El TIN cambia, el diferencial
-          permanece igual. La banca utiliza este tipo de simulación internamente para estudiar
-          viabilidad de operaciones nuevas — aquí lo aplicamos a la tuya actual.
+          Verás tu cuota si, en la próxima revisión, el Euríbor fuera 0,5, 1, 1,5 o 2 puntos más
+          alto. El diferencial no se mueve. No es una previsión: sirve para saber si podrías
+          pagarla.
         </p>
       </div>
 
@@ -311,7 +310,7 @@ function ScenariosTable({
   return (
     <div className="bg-paper-card border border-navy-100 rounded-xl overflow-hidden">
       <p className="px-6 py-3 bg-navy-50 border-b border-navy-100 text-sm font-bold text-navy-800">
-        Los 5 escenarios paralelos del stress test
+        Tu cuota si sube el Euríbor
       </p>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">

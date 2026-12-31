@@ -13,6 +13,7 @@ import { AnswerCard } from '../_components/AnswerCard'
 import { LegalDisclaimer } from '../_components/LegalDisclaimer'
 import { SelloPalacios } from '../_components/SelloPalacios'
 import StressForm from './StressForm'
+import { BDE_PAGE_URL } from '../euribor-actual/euribor-data'
 
 const URL = `${SITE_URLS.psz}/calculadora-stress-test-euribor`
 
@@ -46,13 +47,13 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Stress test Euríbor · ¿Cuánto subirá tu hipoteca? · Toño Palacios',
+    title: 'Cuánto sube tu hipoteca si sube el Euríbor: calculadora',
     description:
       '5 escenarios paralelos: cuota proyectada si el Euríbor sube 0, 0,5, 1, 1,5 o 2 puntos. Server-side, sin registro.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Stress test Euríbor · psz.es',
+    title: 'Cuánto sube tu hipoteca si sube el Euríbor: calculadora',
     description: '5 escenarios paralelos para anticipar cuánto subirá tu hipoteca. Por Toño Palacios broker E242.',
   },
 }
@@ -63,56 +64,118 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    question: '¿Qué es un stress test Euríbor en una hipoteca?',
+    question: '¿Cuánto sube la hipoteca si el Euríbor sube un punto?',
     answer:
-      'Un stress test del Euríbor es la simulación de cuánto subiría tu cuota mensual si el Euríbor 12 meses (al que se referencian la mayoría de hipotecas variables españolas) subiera una determinada cantidad de puntos porcentuales en la próxima revisión. La banca lo aplica internamente al estudiar operaciones nuevas; este simulador lo aplica a tu hipoteca actual.',
+      'Si te quedan 150.000 € y 20 años y hoy pagas un 4 % de interés, un punto más sube la cuota 81 € al mes: de 909 € a 990 €. Son 972 € al año. Con dos puntos, la subida es de 166 € al mes. El cambio no llega cuando sube el Euríbor, sino en la siguiente revisión de tu hipoteca, según lo que diga tu escritura.',
   },
   {
-    question: '¿Por qué la calculadora muestra 5 escenarios y no solo uno?',
+    question: '¿Cuándo notaré la subida?',
     answer:
-      'Porque el Euríbor no se mueve de forma predecible y conviene tener un rango realista. +0 es tu situación actual (referencia); +0,5 y +1 son movimientos plausibles en un horizonte de 12-18 meses; +1,5 y +2 son escenarios adversos. Mirar los 5 a la vez ayuda a entender la sensibilidad real de tu cuota frente al Euríbor.',
+      'En la siguiente revisión. La escritura dice cada cuánto se revisa, normalmente cada 6 o 12 meses, y de qué mes es el Euríbor que se aplica.',
   },
   {
-    question: '¿Qué hago si la calculadora me dice que mi cuota se dispararía?',
+    question: '¿Cómo calculo mi interés?',
     answer:
-      'Tres palancas operativas en orden de menor a mayor impacto: (1) amortización anticipada parcial para reducir el principal expuesto al Euríbor; (2) novación con tu banco actual para cambiar de variable a fija o mixta; (3) subrogación a otra entidad con mejor oferta fija. El broker hipotecario te ayuda a elegir cuál encaja con tu caso.',
+      'Suma el Euríbor de tu última revisión y tu diferencial. Si el Euríbor es el 3,3 % y tu diferencial el 0,70, pagas un 4 %. El diferencial está en la escritura y puede cambiar si pierdes una bonificación, por ejemplo por quitar un seguro o la nómina.',
   },
   {
-    question: '¿Cuánto cuesta cambiar de hipoteca variable a fija?',
+    question: '¿Por qué la cuota actual no coincide con la mía?',
+    answer:
+      'Suele ser por un dato: el capital pendiente, los años que quedan, el Euríbor de tu última revisión o el diferencial. Cópialos del último recibo o de la app de tu banco.',
+  },
+  {
+    question: '¿Puede subir dos puntos en poco tiempo?',
+    answer:
+      'Ya ha pasado. Según el Banco de España, el Euríbor fue del −0,502 % en diciembre de 2021 y del 4,007 % en junio de 2023: 4,5 puntos en 18 meses. No significa que vaya a repetirse.',
+  },
+  {
+    question: '¿Cuánto cuesta pasar de variable a fijo?',
     answer:
       'En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Suma además gastos de tasación nueva si la subrogación lo requiere.',
   },
   {
-    question: '¿De dónde sacas el Euríbor a aplicar en mi hipoteca actual?',
+    question: 'Tengo una hipoteca mixta, ¿me afecta?',
     answer:
-      'El Euríbor que aparece en tu última revisión es el Euríbor 12 meses (mensual) publicado por el Banco de España el mes que tocaba revisión. Lo encuentras en tu última carta de revisión o en la app de tu banco en la sección "datos de la hipoteca". El diferencial está en tu escritura de hipoteca y no cambia.',
+      'Mientras dure el tramo fijo, no. Cuando empiece el variable, sí. Apunta la fecha y haz la cuenta unos meses antes.',
   },
   {
-    question: '¿Por qué la columna +0 tiene que coincidir con mi cuota real?',
+    question: '¿Me conviene amortizar si sube el Euríbor?',
     answer:
-      'Porque el escenario +0 reproduce tu situación actual: aplica Euríbor + diferencial = TIN actual y calcula la cuota con el capital y plazo restantes que has introducido. Si la cuota +0 no cuadra con la que paga tu banco, es probable que alguno de los inputs esté mal (capital pendiente, plazo restante, Euríbor aplicado o diferencial).',
+      'Depende de lo que te rinda ese dinero en otro sitio y del ahorro que necesites tener a mano. Si tu hipoteca te cuesta un 4 % y tu dinero rinde menos después de impuestos, amortizar te ahorra más. No te quedes sin colchón.',
   },
   {
-    question: '¿Es realista que el Euríbor suba 2 puntos en un año?',
+    question: 'Si pido una hipoteca variable nueva, ¿el banco tiene que enseñarme estas cuentas?',
     answer:
-      'En la subida de 2022-2023 el Euríbor pasó de -0,5% a +4% en menos de 18 meses (movimiento de 4,5 puntos). El escenario +2pp aquí es un stress moderado, no un caso extremo. Conviene tener esa cifra como referencia conservadora en cualquier decisión de hipoteca variable a largo plazo.',
+      'Sí. La ley le obliga a darte, al menos diez días naturales antes de la firma, un documento aparte con las cuotas que pagarías en distintos escenarios de tipos de interés.',
   },
   {
-    question: '¿Qué pasa si tengo hipoteca mixta en el tramo fijo todavía?',
+    question: '¿Esta calculadora sustituye a un broker?',
     answer:
-      'Si tu hipoteca mixta sigue en el tramo fijo, este simulador no aplica todavía — tu cuota está blindada hasta que pase al tramo variable. Anota la fecha exacta de transición y vuelve a usarlo cuando se acerque; en muchos casos conviene novar a fija antes de que se haga la conversión automática a variable.',
-  },
-  {
-    question: '¿Conviene amortizar anticipadamente si subiera el Euríbor?',
-    answer:
-      'Depende del coste de oportunidad de tu dinero. Si tu hipoteca está al 4% TIN y puedes obtener una rentabilidad libre de riesgo superior (bono del estado, depósito a plazo), no compensa amortizar. Si la rentabilidad alternativa es menor, sí compensa porque reduces el capital expuesto al riesgo Euríbor. Calcula caso a caso.',
-  },
-  {
-    question: '¿Esta calculadora reemplaza a un broker?',
-    answer:
-      'No. Te da la foto cuantitativa del impacto en tu cuota, pero la decisión (mantener variable, novar a fija, subrogar, amortizar) depende de tu situación completa: liquidez, otras deudas, horizonte de permanencia en la vivienda, mejor oferta de mercado disponible. El broker hipotecario integra todo eso y negocia con varios bancos en tu nombre.',
+      'No. Te dice cuánto subiría la cuota. Un broker compara contigo qué opciones tienes y cuánto cuesta cada una. La decisión sobre una hipoteca nueva es siempre del banco.',
   },
 ] as const
+
+const RESPUESTA_CORTA = 'Si te quedan 150.000 € y 20 años y hoy pagas un 4 % de interés, un punto más sube la cuota 81 € al mes: de 909 € a 990 €. Son 972 € al año. Con dos puntos, la subida es de 166 € al mes. El cambio no llega cuando sube el Euríbor, sino en la siguiente revisión de tu hipoteca, según lo que diga tu escritura.'
+
+// Cuotas con sistema francés, interés actual del 4 % (PZ-10, 30-12-2026).
+const CABECERA = ['Cuota hoy', '+0,5 puntos', '+1 punto', '+1,5 puntos', '+2 puntos'] as const
+
+const POR_CAPITAL = [
+  ['100.000 €', '606 €', '+27 €', '+54 €', '+82 €', '+110 €'],
+  ['150.000 €', '909 €', '+40 €', '+81 €', '+123 €', '+166 €'],
+  ['200.000 €', '1.212 €', '+53 €', '+108 €', '+164 €', '+221 €'],
+  ['250.000 €', '1.515 €', '+67 €', '+135 €', '+205 €', '+276 €'],
+] as const
+
+const POR_ANOS = [
+  ['15 años', '1.110 €', '+38 €', '+77 €', '+116 €', '+156 €'],
+  ['20 años', '909 €', '+40 €', '+81 €', '+123 €', '+166 €'],
+  ['25 años', '792 €', '+42 €', '+85 €', '+129 €', '+175 €'],
+] as const
+
+function TablaCuotas({
+  titulo,
+  nota,
+  primera,
+  filas,
+}: {
+  titulo: string
+  nota: string
+  primera: string
+  filas: readonly (readonly string[])[]
+}) {
+  return (
+    <div className="mt-8">
+      <h3 className="text-xl font-bold text-navy-800 mb-2">{titulo}</h3>
+      <p className="text-ink-soft mb-4">{nota}</p>
+      <div className="overflow-x-auto bg-paper-card border border-navy-100 rounded-xl">
+        <table className="w-full text-sm text-left text-ink-soft">
+          <thead className="bg-navy-50 text-navy-800">
+            <tr>
+              <th scope="col" className="px-4 py-3 font-semibold">{primera}</th>
+              {CABECERA.map((h) => (
+                <th key={h} scope="col" className="px-4 py-3 font-semibold text-right">{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {filas.map((row) => (
+              <tr key={row[0]} className="border-t border-navy-100">
+                {row.map((cell, i) =>
+                  i === 0 ? (
+                    <th key={i} scope="row" className="px-4 py-3 font-semibold text-navy-800">{cell}</th>
+                  ) : (
+                    <td key={i} className="px-4 py-3 text-right tabular-nums">{cell}</td>
+                  ),
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
+}
 
 // ─────────────────────────────────────────────────────────────────────────
 // Página
@@ -125,7 +188,7 @@ export default function CalculadoraStressTestEuriborPage() {
         data={breadcrumbSchema([
           { name: 'Inicio', url: SITE_URLS.psz },
           { name: 'Herramientas', url: `${SITE_URLS.psz}/herramientas` },
-          { name: 'Stress test Euríbor', url: URL },
+          { name: 'Subida del Euríbor', url: URL },
         ])}
       />
       <JsonLd
@@ -176,20 +239,19 @@ export default function CalculadoraStressTestEuriborPage() {
               Herramientas
             </a>
             <span className="text-paper/30 mx-2" aria-hidden>›</span>
-            <span className="text-sm text-paper/85">Stress test Euríbor</span>
+            <span className="text-sm text-paper/85">Subida del Euríbor</span>
           </nav>
 
           <p className="text-gold-300 text-sm uppercase tracking-wider mb-3">
-            Herramienta propietaria con El Sello Palacios · 5 escenarios paralelos
+            Calculadora con El Sello Palacios
           </p>
           <h1 className="text-4xl md:text-5xl font-bold text-paper leading-tight mb-4">
-            Stress test Euríbor
+            ¿Cuánto sube tu hipoteca si sube el Euríbor?
           </h1>
           <p className="speakable-summary text-lg text-paper/85 max-w-3xl">
-            Si el Euríbor sube X puntos, ¿cuánto subirá tu cuota mensual? Simulamos 5 escenarios
-            paralelos (+0, +0,5, +1, +1,5, +2 pp) sobre tu hipoteca variable actual y proyectamos
-            el ratio de esfuerzo. La banca aplica este tipo de simulación internamente al estudiar
-            viabilidad de operaciones — aquí lo aplicas a la tuya.
+            Pon lo que te queda por pagar, los años y tu diferencial. Verás tu cuota de hoy y la
+            que pagarías si el Euríbor sube 0,5, 1, 1,5 o 2 puntos. Si añades tus ingresos,
+            también verás qué parte se lleva la hipoteca.
           </p>
         </Container>
       </Section>
@@ -208,47 +270,75 @@ export default function CalculadoraStressTestEuriborPage() {
         </Container>
       </Section>
 
-      {/* CÓMO LEE UN BROKER */}
-      <Section tone="soft" padding="md" title="Cómo lee un broker estos números">
+      {/* RESPUESTA CORTA Y TABLAS */}
+      <Section tone="soft" padding="md">
         <Container size="md">
-          <AnswerCard question="¿Cuánto subirá mi cuota si sube el Euríbor?">
-            La subida del Euríbor se traslada a tu cuota cada 6 o 12 meses, según contrato. Una
-            subida de 1 punto porcentual sobre una hipoteca variable de 150.000 € a 20 años
-            restantes incrementa la cuota mensual aproximadamente 70-90 € (840-1.080 € al año).
-            Con 2 puntos, ese aumento es algo más del doble. Tres palancas para reaccionar:
-            amortización parcial anticipada, novación a fija con el mismo banco o subrogación a
-            otra entidad con mejor TIN fijo.
+          <AnswerCard question="¿Cuánto sube la hipoteca si el Euríbor sube un punto?">
+            {RESPUESTA_CORTA}
           </AnswerCard>
+          <TablaCuotas
+            titulo="Cuánto sube la cuota al mes, según lo que te queda por pagar"
+            nota="Con 20 años por delante y un interés actual del 4 % (Euríbor más diferencial)."
+            primera="Te quedan por pagar"
+            filas={POR_CAPITAL}
+          />
+          <TablaCuotas
+            titulo="Y según los años que te quedan"
+            nota="Con 150.000 € pendientes y un interés actual del 4 %."
+            primera="Te quedan"
+            filas={POR_ANOS}
+          />
+        </Container>
+      </Section>
+
+      {/* EJEMPLO REAL */}
+      <Section tone="paper" padding="md" title="Un ejemplo con el Euríbor de este año">
+        <Container size="md">
           <div className="prose-psz">
             <p>
-              Los 5 escenarios paralelos te dan el rango realista. El escenario <strong>+1pp</strong>{' '}
-              es probablemente el más útil porque refleja el típico movimiento que vimos en
-              2022-2023 (cuando el Euríbor pasó de negativo a +4% en 18 meses).
+              En noviembre de 2025 el Euríbor fue del 2,217 %. En noviembre de 2026, del 3,314 %:
+              1,097 puntos más. Con 150.000 € pendientes, 20 años y un diferencial de 0,70, la cuota
+              pasa de 826 € a 910 €. Son unos 84 € más al mes. Es una cuenta orientativa, hecha con
+              el mismo capital y los mismos años en las dos fechas.
             </p>
-            <p>
-              Si el escenario <strong>+2pp</strong> compromete tu liquidez familiar (ratio de
-              esfuerzo &gt; 40%), la decisión racional es actuar AHORA, no cuando la cuota ya haya
-              subido. Cambiar de variable a fija no es una decisión binaria — depende de:
+            <p className="text-sm">
+              Fuente:{' '}
+              <a href={BDE_PAGE_URL} target="_blank" rel="noopener noreferrer">
+                tipos de referencia del Banco de España
+              </a>
+              .
             </p>
+          </div>
+        </Container>
+      </Section>
+
+      {/* QUÉ PUEDES HACER */}
+      <Section tone="soft" padding="md" title="Qué puedes hacer si no te llega">
+        <Container size="md">
+          <div className="prose-psz">
+            <p>Míralo antes de la revisión, con tiempo para comparar. Tienes tres caminos:</p>
             <ul>
               <li>
-                <strong>TIN fijo de mercado vs tu TIN variable actual.</strong> Si tu variable está
-                en 4% y la fija de mercado en 3,2%, cambiar tiene sentido. Si tu variable está en
-                2% y la fija en 3,2%, no compensa salvo que prevés subidas masivas.
+                <strong>Amortizar una parte.</strong> Si baja lo que debes, baja la cuota o el plazo,
+                según elijas.
               </li>
               <li>
-                <strong>Comisión de subrogación / novación.</strong> En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Hay que sumar
-                tasación nueva si la subrogación lo requiere (~300-500 €).
+                <strong>Pactar un tipo fijo o mixto con tu banco (novación).</strong> Tu banco puede
+                aceptar o no.
               </li>
               <li>
-                <strong>Horizonte de permanencia en la vivienda.</strong> Si vas a vender o
-                subrogar en menos de 5 años, el cambio probablemente no se amortiza.
+                <strong>Llevarte la hipoteca a otro banco (subrogación).</strong> Tu banco no puede
+                impedirlo, aunque sí hacerte una contraoferta.
               </li>
             </ul>
             <p>
-              El broker hipotecario integra estas tres variables y, sobre todo, sabe qué entidades
-              están ofreciendo qué condiciones de fijo a fecha de hoy. La calculadora te dice si
-              hay un problema; el broker lo resuelve.
+              Para decidir, compara la cuota y los gastos del cambio, no solo el interés. Puedes hacer
+              la cuenta en la{' '}
+              <a href="/calculadora-subrogacion-hipoteca">calculadora de subrogación</a>.
+            </p>
+            <p>
+              <strong>Comisión de subrogación / novación.</strong> En las hipotecas firmadas con la Ley 5/2019, si pasas de variable a fijo (para el resto del préstamo o al menos tres años) y no amortizas capital, el banco no puede cobrarte comisión por amortización anticipada. Si lo amortizas, durante los tres primeros años el máximo es el 0,05 % de lo amortizado, sin superar la pérdida del banco. Después, no puede cobrarla. Hay que sumar tasación nueva si
+              la subrogación lo requiere.
             </p>
           </div>
         </Container>
@@ -315,7 +405,7 @@ export default function CalculadoraStressTestEuriborPage() {
               </p>
               <h3 className="text-lg font-semibold text-navy-800 mb-2">Broker hipotecario</h3>
               <p className="text-sm text-ink-soft">
-                Si el stress test te dispara avisos, negociamos novación o subrogación.
+                Si la subida te aprieta, estudiamos cambiar las condiciones o el banco.
               </p>
             </a>
           </div>
@@ -333,10 +423,8 @@ export default function CalculadoraStressTestEuriborPage() {
               Diseñada por Antonio Palacios (Toño Palacios)
             </h2>
             <p className="text-navy-700 leading-relaxed mb-3">
-              Este stress test lo he programado yo, no es un script genérico. La diferencia
-              operativa está en los avisos: no me limito a calcular la cuota proyectada, te digo
-              qué hacer con ella en función del ratio de esfuerzo resultante y de cómo está tu TIN
-              actual frente a la mediana de mercado.
+              He programado esta calculadora yo. No se queda en la cuota: también te avisa si la
+              hipoteca se llevaría una parte demasiado grande de tus ingresos.
             </p>
             <p className="text-navy-700 leading-relaxed mb-0">
               Si el resultado te dispara avisos críticos, podemos hablar de novación o
@@ -357,12 +445,11 @@ export default function CalculadoraStressTestEuriborPage() {
       <Section tone="navy" padding="md">
         <Container size="md" className="text-center">
           <h2 className="text-3xl font-bold text-paper mb-4">
-            ¿El escenario adverso te quita el sueño?
+            ¿Te preocupa la próxima revisión?
           </h2>
           <p className="text-paper/85 text-lg mb-8 max-w-prose mx-auto">
-            Si la calculadora te pone en zona roja, hablemos antes de que la próxima revisión
-            llegue. Tres palancas posibles: amortización anticipada, novación, subrogación. La
-            decisión correcta depende de tu caso completo.
+            Hablemos antes de que llegue. Miro tu hipoteca y te digo si te conviene amortizar,
+            pactar con tu banco o cambiar. La decisión depende de tu caso.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Button href={`${MORTGAGE_FORM_URL}?origen=stress-test-euribor`} variant="gold" size="lg" target="_blank" rel="noopener noreferrer">
