@@ -1,0 +1,26 @@
+OpenTimestamps proof of authorship
+===================================
+
+Repository: psz-ecosystem
+Commit (full):   40292252652e10f4e7ac15aba498df98b68f53cc
+Commit (short):  40292252652e
+Anchored (UTC):  20270101-153443Z
+SHA-256 (tar.gz of HEAD): 43a8d3d898ceb1293312b5728814449bc8db033e7437f3a07c5397a3cc8d3270
+
+Proof file: 20270101-153443Z-40292252652e.tar.gz.ots
+
+Verification:
+  1. Checkout exactly this commit:  git checkout 40292252652e10f4e7ac15aba498df98b68f53cc
+  2. Regenerate the same tarball:   git archive --format=tar HEAD | gzip -n > repo.tar.gz
+  3. Verify the SHA-256 matches the one above.
+  4. Run: ots verify 20270101-153443Z-40292252652e.tar.gz.ots repo.tar.gz
+
+If the OTS proof is anchored in a Bitcoin block (typically after
+1-24 hours), `ots verify` confirms the cryptographic timestamp.
+Before that, the proof is 'pending' but still cryptographically
+committed at the calendar servers.
+
+Legal value: eIDAS-compatible (Reg. UE 910/2014) evidence of
+authorship date. Bitcoin's chain cannot be retroactively modified
+without rewriting thousands of subsequent blocks (computationally
+infeasible).
