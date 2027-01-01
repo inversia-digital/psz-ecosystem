@@ -21,15 +21,19 @@ import { LegalDisclaimer } from '../_components/LegalDisclaimer'
 import { PILLAR_HIPOTECA_INVERSOR } from './content'
 
 const URL = `${SITE_URLS.psz}/hipoteca-inversor`
+const TITULO = 'Hipoteca para inversión inmobiliaria: requisitos'
+const DESCRIPCION =
+  'Cuánto financia el banco para comprar un piso de inversión, qué dinero necesitas, qué te pide y cuándo estudiar una sociedad. Guía de Toño Palacios, broker.'
+const PREGUNTA_REDUCCION = '¿Existe reducción del 60% en IRPF por alquilar a vivienda habitual?'
+const ENLACE_REDUCCION = 'Depende de la fecha del contrato'
 
 // ─────────────────────────────────────────────────────────────────────────
 // METADATA
 // ─────────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title: 'Hipoteca inversor 2026 · LTV, plazos y fiscalidad real · Toño Palacios broker E242',
-  description:
-    'Guía operativa de hipoteca para inversor inmobiliario en España 2026: LTV reales para inversión (60-70%, no 80%), por qué los plazos se acortan a 25 años, cash necesario por operación (38-48% del precio), criterios reales de scoring para inversor recurrente, qué inmuebles financia la banca y cuáles no, hipoteca personal vs sociedad (SL patrimonial, SOCIMI), errores típicos. Por Toño Palacios, broker hipotecario nº E242 (Banco de España) y presidente de ANICI.',
+  title: 'Hipoteca para inversión inmobiliaria: requisitos',
+  description: DESCRIPCION,
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   authors: [{ name: TONO.fullName, url: `${SITE_URLS.psz}/sobre-mi` }],
@@ -41,9 +45,7 @@ export const metadata: Metadata = {
     'hipoteca segunda vivienda',
     'LTV inversion inmobiliaria',
     'hipoteca alquiler',
-    'hipoteca SL patrimonial',
     'hipoteca sociedad inversion',
-    'SOCIMI hipoteca',
     'fiscalidad alquiler IRPF',
     'cash-on-cash inmobiliario',
     'rentabilidad real vs cash on cash',
@@ -54,19 +56,44 @@ export const metadata: Metadata = {
     url: URL,
     siteName: 'psz.es',
     locale: 'es_ES',
-    title: 'Hipoteca inversor — Guía operativa por Toño Palacios broker E242',
-    description:
-      'LTV reales, plazos, fiscalidad, hipoteca personal vs sociedad, errores del inversor. Por Toño Palacios broker hipotecario E242.',
+    title: TITULO,
+    description: DESCRIPCION,
     authors: [TONO.fullName],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Hipoteca inversor · psz.es',
-    description: 'LTV reales, plazos, fiscalidad, hipoteca personal vs sociedad. Por Toño Palacios broker E242.',
+    title: TITULO,
+    description: DESCRIPCION,
   },
 }
 
 const P = PILLAR_HIPOTECA_INVERSOR
+
+// Preguntas del apartado «por dónde empiezo», también en FAQPage con el mismo texto.
+const FAQ_EMPEZAR = P.porDondeEmpiezo.items.map((it) => ({
+  question: it.question,
+  answer: it.answer ?? (it.pasos ?? []).map((p, i) => `${i + 1}. ${p}`).join(' '),
+}))
+
+// FAQ visible: la respuesta sobre la reducción enlaza al artículo del blog.
+const FAQ_VISIBLE = P.faq.map((f) =>
+  f.question === PREGUNTA_REDUCCION && f.answer.startsWith(ENLACE_REDUCCION)
+    ? {
+        ...f,
+        answerNode: (
+          <>
+            <a
+              href="/blog/fiscalidad-alquiler-reduccion-irpf"
+              className="text-navy-700 hover:text-navy-900 underline font-semibold"
+            >
+              {ENLACE_REDUCCION}
+            </a>
+            {f.answer.slice(ENLACE_REDUCCION.length)}
+          </>
+        ),
+      }
+    : f,
+)
 
 // ─────────────────────────────────────────────────────────────────────────
 // Página
@@ -88,10 +115,10 @@ export default function HipotecaInversorPage() {
             'Guía operativa de hipoteca para inversor inmobiliario en España: LTV reales, plazos, fiscalidad, hipoteca personal vs sociedad, qué inmuebles financia la banca y errores típicos del inversor.',
           url: URL,
           datePublished: '2026-05-14',
-          dateModified: '2026-05-14',
+          dateModified: '2027-01-01',
         })}
       />
-      <JsonLd data={faqPageSchema([...P.faq])} />
+      <JsonLd data={faqPageSchema([...P.faq, ...FAQ_EMPEZAR])} />
       <JsonLd
         data={speakableWebPageSchema({
           url: URL,
@@ -185,10 +212,31 @@ export default function HipotecaInversorPage() {
             60-70%</strong> (no 80% como en primera vivienda habitual), plazo máximo de{' '}
             <strong>25 años</strong>, TIN con sobrecoste de +0,3-0,8 puntos sobre la mediana de
             primera vivienda y vinculaciones más duras (seguros específicos para alquiler, mayor
-            saldo en cuenta). El cash necesario por operación está entre el 38% y el 48% del
+            saldo en cuenta). El cash necesario por operación está entre el 42 % y el 54 % del
             precio. Toño Palacios, broker hipotecario nº E242 y presidente de ANICI, integra el
             análisis financiero y la elección de banco correcto para inversor.
           </AnswerCard>
+        </Container>
+      </Section>
+
+      {/* POR DÓNDE EMPIEZO */}
+      <Section id="empezar" tone="paper" padding="md" title={P.porDondeEmpiezo.title}>
+        <Container size="md">
+          <div className="prose-psz">
+            {P.porDondeEmpiezo.items.map((it, i) => (
+              <div key={i}>
+                <h3>{it.question}</h3>
+                {it.answer && <p>{it.answer}</p>}
+                {it.pasos && (
+                  <ol>
+                    {it.pasos.map((p, j) => (
+                      <li key={j}>{p}</li>
+                    ))}
+                  </ol>
+                )}
+              </div>
+            ))}
+          </div>
         </Container>
       </Section>
 
@@ -391,7 +439,7 @@ export default function HipotecaInversorPage() {
       {/* FAQ */}
       <Section id="faq" tone="paper" padding="md" title="Preguntas frecuentes sobre hipoteca de inversión">
         <Container size="md">
-          <Faq items={[...P.faq]} />
+          <Faq items={FAQ_VISIBLE} />
         </Container>
       </Section>
 
@@ -440,7 +488,7 @@ export default function HipotecaInversorPage() {
                 Estructuras societarias
               </h3>
               <p className="text-sm text-ink-soft">
-                SL patrimonial, SOCIMI y holdings cuando la operación lo justifica.
+                SL patrimonial y holdings cuando la operación lo justifica.
               </p>
             </a>
 
