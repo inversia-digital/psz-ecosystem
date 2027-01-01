@@ -73,8 +73,9 @@ export const PILLAR_PRIMERA_VIVIENDA = {
       rows: [
         ['País Vasco', '4%', '~56.000 € (28%)'],
         ['Madrid', '6%', '~60.000 € (30%)'],
+        ['Andalucía (vivienda habitual)', '6%', '~60.000 € (30%)'],
         ['Canarias', '6,5%', '~61.000 € (30,5%)'],
-        ['Andalucía / La Rioja', '7%', '~62.000 € (31%)'],
+        ['La Rioja', '7%', '~62.000 € (31%)'],
         ['Cantabria (vivienda habitual)', '7%', '~62.000 € (31%)'],
         ['Murcia', '7,75%', '~63.500 € (31,75%)'],
         ['Galicia', '8%', '~64.000 € (32%)'],
@@ -103,7 +104,7 @@ export const PILLAR_PRIMERA_VIVIENDA = {
       {
         title: 'Bonificaciones autonómicas (variables por CCAA)',
         body:
-          'Madrid, Andalucía, Galicia, Murcia y varias autonomías tienen tipos reducidos de ITP para menores de 35 o 40 años, familias numerosas o personas con discapacidad. Reducciones típicas de 1-3 puntos sobre el ITP general (ej.: Madrid baja del 6% al 4% en perfiles que cumplen). Consulta el Decreto autonómico vigente.',
+          'Madrid, Andalucía, Galicia, Murcia y varias autonomías tienen tipos reducidos de ITP para menores de 35 o 40 años, familias numerosas o personas con discapacidad. Reducciones típicas de 1-3 puntos sobre el ITP general (ej.: desde el 1 de enero de 2027, Madrid baja del 6% al 4% para menores de 40 años que compran su vivienda habitual por un máximo de 450.000 €, con requisitos). Consulta el Decreto autonómico vigente.',
       },
       {
         title: 'Hipoteca verde (eficiencia energética A o B)',

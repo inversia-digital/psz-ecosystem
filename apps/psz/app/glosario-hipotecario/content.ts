@@ -188,7 +188,7 @@ export const GLOSARIO_TERMS: GlosarioTerm[] = [
     slug: 'itp',
     name: 'ITP (Impuesto de Transmisiones Patrimoniales)',
     description:
-      'Impuesto autonómico que grava la compra de vivienda usada (segunda mano y posteriores transmisiones). Tipo variable por comunidad autónoma: del 4% en País Vasco al 13% en tramos altos de Cataluña. Madrid 6%, Andalucía 7%, Canarias 6,5%, C. Valenciana 10% hasta junio 2026 y 9% desde el 1 de junio de 2026, Cataluña progresivo 10-13%. En vivienda nueva no se paga ITP sino IVA + AJD.',
+      'Impuesto autonómico que grava la compra de vivienda usada (segunda mano y posteriores transmisiones). Tipo variable por comunidad autónoma: del 4% en País Vasco al 13% en tramos altos de Cataluña. Madrid 6%, Andalucía 6,75%, Canarias 6,5%, C. Valenciana 10% hasta junio 2026 y 9% desde el 1 de junio de 2026, Cataluña progresivo 10-13%. En vivienda nueva no se paga ITP sino IVA + AJD.',
     categoria: 'fiscal',
     relatedSlugs: ['ajd', 'iva-compraventa', 'gastos-cierre'],
     relatedPages: [
