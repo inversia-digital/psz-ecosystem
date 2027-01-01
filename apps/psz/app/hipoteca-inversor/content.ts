@@ -22,6 +22,39 @@ export const PILLAR_HIPOTECA_INVERSOR = {
   },
 
   // ─────────────────────────────────────────────────────────────────────
+  // Soy inversor y quiero comprar para alquilar (PZ-11)
+  // ─────────────────────────────────────────────────────────────────────
+  porDondeEmpiezo: {
+    title: 'Soy inversor y quiero comprar para alquilar: por dónde empiezo',
+    items: [
+      {
+        question: '¿Qué banco me conviene más?',
+        answer:
+          'No hay un banco mejor para todos los inversores. Te conviene el que acepte tu caso con el menor coste total. Cada entidad decide si cuenta la renta del alquiler, cuántas hipotecas admite por persona y qué parte del precio financia. Por eso conviene presentar la misma operación, con los mismos datos, a varios bancos y comparar las respuestas por escrito.',
+      },
+      {
+        question: '¿Por dónde empiezo?',
+        pasos: [
+          'Calcula cuánto dinero puedes poner sin quedarte sin colchón.',
+          'Suma las cuotas de todas tus deudas y mira qué margen te queda.',
+          'Estima la renta con alquileres reales de la zona, no con el anuncio más caro.',
+          'Consulta la financiación antes de firmar arras.',
+        ],
+      },
+      {
+        question: '¿Qué condiciones debería pedir al banco?',
+        answer:
+          'Pregunta qué parte del precio financia, el plazo, la TAE y el coste de los seguros y productos vinculados. Pide también la comisión por devolver dinero antes de tiempo y si cuentan la renta del alquiler como ingreso. Compara siempre la oferta con productos y sin ellos.',
+      },
+      {
+        question: '¿Fija, variable o mixta para un piso de alquiler?',
+        answer:
+          'Con la fija sabes la cuota desde el primer día y es más fácil calcular lo que te queda cada mes. La variable puede abaratarse o encarecerse: solo encaja si la renta cubre la cuota también cuando sube el euríbor. La mixta puede servir si prevés vender o devolver parte del préstamo durante el tramo fijo. Mira antes la comisión.',
+      },
+    ] as ReadonlyArray<{ question: string; answer?: string; pasos?: ReadonlyArray<string> }>,
+  },
+
+  // ─────────────────────────────────────────────────────────────────────
   // En qué se diferencia hipoteca primera vivienda vs inversión
   // ─────────────────────────────────────────────────────────────────────
   diferencias: {
@@ -73,10 +106,10 @@ export const PILLAR_HIPOTECA_INVERSOR = {
   cashNeeded: {
     title: 'Cuánto cash necesita un inversor realmente',
     intro:
-      'La regla del 28-32% del primerizo no aplica al inversor. Como el LTV cae al 60-70%, la entrada sube al 30-40% del precio. Sumando gastos de cierre e ITP por CCAA, el cash necesario para una operación de inversión en España suele estar entre el 38% y el 48% del precio de compra.',
+      'La regla del 28-32% del primerizo no aplica al inversor. Como el LTV cae al 60-70%, la entrada sube al 30-40% del precio. Sumando gastos de cierre e ITP por CCAA, el cash necesario para una operación de inversión en España suele estar entre el 42 % y el 54 % del precio de compra.',
     paragraphs: [
       'Tomando un piso de inversión de 150.000 €: con LTV 70% el banco te financia 105.000 €, lo que te obliga a poner 45.000 € de entrada (30%). Sumando ITP típico del 8-10% (12.000-15.000 €), gastos de cierre (~3.000 €) y un colchón de imprevistos (3.000 €), el cash necesario son aproximadamente 63.000-66.000 € — el 42-44% del precio de compra.',
-      'Si el banco baja el LTV al 60% (operaciones más complejas o segunda propiedad), el cash sube al 48-52% del precio. Conviene tenerlo claro antes de buscar inmueble: no es lo mismo "puedo comprar pisos de hasta 200.000 €" basado en LTV 80% que en LTV 65%.',
+      'Si el banco baja el LTV al 60% (operaciones más complejas o segunda propiedad), el dinero necesario sube al 52-54 % del precio. Conviene tenerlo claro antes de buscar inmueble: no es lo mismo "puedo comprar pisos de hasta 200.000 €" basado en LTV 80% que en LTV 65%.',
       'Para el cálculo concreto de tu caso, usa la calculadora de capacidad de endeudamiento con el aporte propio que tengas y ajusta el LTV mentalmente al 65-70% en lugar del 80% que asume por defecto en primera vivienda.',
     ],
   },
@@ -113,7 +146,7 @@ export const PILLAR_HIPOTECA_INVERSOR = {
         name: 'Diversificación del patrimonio',
         value: 'No más de 3-4 propiedades por titular individual',
         detail:
-          'A partir de la 4ª-5ª hipoteca personal, muchos bancos retiran a operar contigo a título personal y te piden estructura societaria (SL patrimonial o SOCIMI si encajas). No es regulación: es política interna por concentración de riesgo.',
+          'A partir de la 4ª-5ª hipoteca personal, muchos bancos retiran a operar contigo a título personal y te piden estructura societaria (una SL, por ejemplo). No es regulación: es política interna por concentración de riesgo.',
       },
       {
         name: 'Tasación con perfil de inversión',
@@ -143,10 +176,9 @@ export const PILLAR_HIPOTECA_INVERSOR = {
           'Decisión rápida del banco (perfil estándar minorista)',
         ],
         cons: [
-          'Tributación de la renta en IRPF (rendimientos del capital inmobiliario, marginal hasta 47%)',
+          'Tributación de la renta en IRPF (rendimientos del capital inmobiliario, a tu tipo marginal)',
           'Responsabilidad ilimitada con tu patrimonio personal',
           'A partir de 3-4 propiedades, los bancos te empiezan a empujar a sociedad',
-          'No te beneficias del régimen ETVE ni de SOCIMI',
         ],
       },
       {
@@ -154,11 +186,9 @@ export const PILLAR_HIPOTECA_INVERSOR = {
         whenItFits:
           '4+ propiedades, ingresos del alquiler significativos, planificación sucesoria, separación operativa-patrimonio.',
         pros: [
-          'Tributación en Impuesto de Sociedades (tipo general 25%, primer tramo 15% durante 2 años en sociedades de nueva creación)',
+          'Tributa en el Impuesto sobre Sociedades. Si es patrimonial, al 25 %, sin los tipos reducidos',
           'Limitación de responsabilidad al capital social',
           'Facilita la transmisión patrimonial (compra-venta de participaciones)',
-          'Permite acumular en holding sin tributar dividendos (régimen ETVE)',
-          'Apta para estructurar SOCIMI si llegas a ≥5 propiedades',
         ],
         cons: [
           'TIN más alto que personal (+0,5 a +1 pp típico)',
@@ -280,12 +310,12 @@ export const PILLAR_HIPOTECA_INVERSOR = {
     {
       question: '¿Cuándo conviene hipoteca a título personal vs en sociedad?',
       answer:
-        'Personal hasta 2-3 propiedades. Sociedad a partir de 4+ propiedades, o cuando el tipo marginal de IRPF te pega un 37-47% sobre rendimientos del capital inmobiliario. La sociedad limita responsabilidad y tributa en IS al 25% (15% primeros 2 años en nuevas), pero tiene costes de mantenimiento ~1.000 €/año.',
+        'Como orientación, a título personal hasta 2 o 3 propiedades. La sociedad se empieza a estudiar a partir de 4, o cuando tu tipo marginal de IRPF es alto. Limita la responsabilidad, aunque el banco suele pedir aval personal a los socios. Una sociedad patrimonial tributa al 25 % en el Impuesto sobre Sociedades, sin los tipos reducidos de las empresas pequeñas o nuevas. Además tiene costes de mantenimiento, de unos 1.000 € al año. Haz los números con tu asesor fiscal antes de decidir.',
     },
     {
       question: '¿Qué es una SOCIMI y cuándo encaja en una operación de inversión?',
       answer:
-        'SOCIMI = Sociedad Cotizada de Inversión en el Mercado Inmobiliario. Régimen fiscal especial al 0% en IS si cumple requisitos (≥5 inmuebles destinados a alquiler, mantenimiento mínimo 3 años, distribución obligatoria de 80% beneficios). Es estructura para portafolios grandes (≥10 propiedades), no aplica a inversores con 2-3 pisos.',
+        'Es una sociedad cotizada que invierte en inmuebles para alquilar. La ley le exige un capital social mínimo de 5 millones de euros, que sus acciones se negocien en un mercado y que al menos el 80 % de su activo esté en inmuebles urbanos destinados al alquiler, suelo para promoverlos o participaciones en entidades similares. Los inmuebles deben estar arrendados al menos tres años. A cambio tributa al 0 % en el Impuesto sobre Sociedades, con excepciones, y debe repartir la mayor parte de sus beneficios. No es una opción para un particular con unos pocos pisos.',
     },
     {
       question: '¿Puedo amortizar el préstamo con las rentas del alquiler en IRPF?',
@@ -295,7 +325,7 @@ export const PILLAR_HIPOTECA_INVERSOR = {
     {
       question: '¿Existe reducción del 60% en IRPF por alquilar a vivienda habitual?',
       answer:
-        'Sí, conforme al artículo 23.2 LIRPF, el rendimiento neto positivo del alquiler de vivienda habitual del inquilino tiene una reducción del 50-90% según condiciones (zona tensionada, alquiler reducido, inquilino joven, etc.). Las reducciones se aplicaron con modificaciones tras la Ley 12/2023 — consulta los porcentajes vigentes con tu asesor fiscal.',
+        'Depende de la fecha del contrato. En los firmados antes del 26 de mayo de 2023 la reducción es del 60 % del rendimiento neto positivo. En los firmados desde ese día hasta el 1 de diciembre de 2026 va del 50 % al 90 %. En los firmados desde el 2 de diciembre de 2026 va del 15 % al 100 %, según la renta, la zona, la edad del inquilino y si eres gran tenedor. Consulta tu caso con un asesor fiscal.',
     },
     {
       question: '¿Cuál es la rentabilidad mínima razonable para invertir en alquiler?',

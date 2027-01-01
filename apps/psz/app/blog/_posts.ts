@@ -214,9 +214,9 @@ export const POSTS: PostMeta[] = [
   },
   {
     slug: 'fiscalidad-alquiler-reduccion-irpf',
-    title: 'Fiscalidad del alquiler: la reducción del IRPF (50/60/90%) explicada',
+    title: 'Fiscalidad del alquiler: la reducción del IRPF según la fecha del contrato',
     description:
-      'Cómo tributa el alquiler de vivienda en el IRPF, qué gastos puedes deducir y cómo funciona la reducción del rendimiento neto (del 50% al 90%) tras la Ley de Vivienda. Con ejemplos.',
+      'La reducción del IRPF por alquilar vivienda depende de cuándo se firmó el contrato: 60 %, del 50 al 90 % o, desde el 2-12-2026, del 15 al 100 %.',
     category: 'Inversión inmobiliaria',
     datePublished: '2026-08-02',
     readingTime: '8 min',

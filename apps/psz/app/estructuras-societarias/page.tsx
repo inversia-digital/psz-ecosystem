@@ -89,8 +89,8 @@ export default function Page() {
         <Container size="md">
           <AnswerCard question="¿Qué es una estructura societaria patrimonial y para qué sirve?">
             Una estructura societaria patrimonial es un esquema de sociedades (holding + filiales)
-            que un inversor utiliza para separar operativa de patrimonio, optimizar fiscalidad
-            (régimen ETVE, SOCIMI) y facilitar la sucesión. Toño Palacios asesora el diseño y
+            que un inversor utiliza para separar operativa de patrimonio, ordenar la
+            fiscalidad y facilitar la sucesión. Toño Palacios asesora el diseño y
             coordina con abogados locales autorizados que constituyen las sociedades.
           </AnswerCard>
           <div className="prose-psz">

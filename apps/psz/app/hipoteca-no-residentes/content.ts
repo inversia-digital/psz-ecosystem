@@ -33,7 +33,7 @@ export const PILLAR_NO_RESIDENTES = {
       {
         criterio: 'LTV máximo',
         residente: 'Hasta 80% en primera vivienda',
-        noResidente: '40% UE / 50-65% no UE según país',
+        noResidente: 'Del 40 % al 70 % según el país',
       },
       {
         criterio: 'Cash necesario aprox.',

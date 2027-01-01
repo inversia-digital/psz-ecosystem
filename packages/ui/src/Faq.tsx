@@ -6,6 +6,11 @@ export interface FaqEntry {
   answer: string
   /** Nodo opcional que se renderiza al final del último párrafo de la respuesta (inline). */
   extra?: ReactNode
+  /**
+   * Versión visible de la respuesta (por ejemplo, con enlaces). Si existe, se pinta en lugar
+   * de `answer`; `answer` sigue siendo el texto de los datos FAQPage y debe decir lo mismo.
+   */
+  answerNode?: ReactNode
 }
 
 interface FaqProps {
@@ -42,7 +47,9 @@ export function Faq({ items, className }: FaqProps) {
               </span>
             </summary>
             <div className="mt-4 text-ink-soft leading-relaxed prose-psz">
-              {paragraphs.map((para, j) => {
+              {item.answerNode ? (
+                <p className="mb-3 last:mb-0">{item.answerNode}</p>
+              ) : paragraphs.map((para, j) => {
                 const isLast = j === paragraphs.length - 1
                 return (
                   <p key={j} className="mb-3 last:mb-0">

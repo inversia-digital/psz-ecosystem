@@ -241,7 +241,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es un holding patrimonial?',
         answer:
-          'Un holding patrimonial es una sociedad matriz que posee las participaciones de otras sociedades operativas o inversiones. Permite separar operativa de patrimonio, diferir tributación de dividendos (régimen ETVE) y facilitar la sucesión empresarial.',
+          'Un holding patrimonial es una sociedad matriz que posee las participaciones de otras sociedades operativas o inversiones. Permite separar operativa de patrimonio y facilitar la sucesión empresarial.',
         deeperUrl: '/estructuras-societarias',
       },
       {

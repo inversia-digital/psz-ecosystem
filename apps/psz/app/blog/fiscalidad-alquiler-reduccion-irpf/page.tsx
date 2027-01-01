@@ -13,11 +13,11 @@ import { getPostBySlug } from '../_posts'
 const SLUG = 'fiscalidad-alquiler-reduccion-irpf'
 const URL = `${SITE_URLS.psz}/blog/${SLUG}`
 const post = getPostBySlug(SLUG)!
+const DATE_MODIFIED = '2027-01-01'
 
 export const metadata: Metadata = {
-  title: 'Fiscalidad del alquiler: la reducción del IRPF explicada',
-  description:
-    'Cómo tributa el alquiler de vivienda en el IRPF, qué gastos puedes deducir y cómo funciona la reducción del rendimiento neto del 50 al 90% tras la Ley 12/2023.',
+  title: 'Reducción del IRPF por alquiler según tu contrato',
+  description: post.description,
   alternates: { canonical: URL },
   openGraph: {
     url: URL,
@@ -39,7 +39,7 @@ const FAQ_ITEMS = [
   {
     question: '¿Cuánto es la reducción del rendimiento neto del alquiler de vivienda?',
     answer:
-      'Con carácter general la reducción es del 50% del rendimiento neto positivo para contratos firmados a partir del 1 de enero de 2024, según la Ley 12/2023. Sube al 60% si se ha rehabilitado la vivienda en los dos años previos, al 70% en zonas de mercado residencial tensionado con inquilinos jóvenes o vivienda de alquiler asequible, y al 90% si en una zona tensionada se baja la renta al menos un 5% respecto al contrato anterior. Los contratos anteriores a 2024 mantienen la reducción del 60%. Verifica siempre la redacción vigente porcentaje por porcentaje.',
+      'Depende de la fecha del contrato. Es del 60 % si se firmó antes del 26 de mayo de 2023. Va del 50 % al 90 % si se firmó entre ese día y el 1 de diciembre de 2026. Y va del 15 % al 100 % si se firmó desde el 2 de diciembre de 2026, según la renta, la zona, la edad del inquilino y si eres gran tenedor. Solo se aplica sobre rendimientos positivos y declarados.',
   },
   {
     question: '¿La reducción se aplica al alquiler turístico o por habitaciones?',
@@ -74,6 +74,7 @@ export default function ArticlePage() {
           description: post.description,
           url: URL,
           datePublished: post.datePublished,
+          dateModified: DATE_MODIFIED,
         })}
       />
       <JsonLd data={faqPageSchema(FAQ_ITEMS)} />
@@ -101,6 +102,8 @@ export default function ArticlePage() {
                 year: 'numeric',
               })}
             </time>
+            {' · Actualizado el '}
+            <time dateTime={DATE_MODIFIED}>1 de enero de 2027</time>
           </p>
         </Container>
       </Section>
@@ -149,8 +152,8 @@ export default function ArticlePage() {
                 <strong>= Rendimiento neto.</strong>
               </li>
               <li>
-                <strong>(–) Reducción del rendimiento neto:</strong> del 50% al 90% si es vivienda
-                habitual del inquilino.
+                <strong>(–) Reducción del rendimiento neto:</strong> según la fecha y las
+                condiciones del contrato.
               </li>
               <li>
                 <strong>= Rendimiento neto reducido</strong>, que es lo que de verdad suma a tu base.
@@ -220,45 +223,123 @@ export default function ArticlePage() {
               porque cambia con las reformas.
             </p>
 
-            <h2 id="reduccion">La reducción del rendimiento neto: del 50% al 90%</h2>
+            <h2 id="reduccion">La reducción del rendimiento neto depende de la fecha del contrato</h2>
             <p>
-              Aquí está el gran incentivo fiscal del alquiler de vivienda. Tras la{' '}
-              <a
-                href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-11049"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Ley 12/2023, de 24 de mayo, por el derecho a la vivienda
-              </a>
-              , la reducción del rendimiento neto positivo funciona por tramos para los contratos
-              firmados a partir del 1 de enero de 2024:
+              Aquí está el gran incentivo fiscal del alquiler de vivienda. El Real Decreto-ley
+              29/2026 cambió los porcentajes, pero no para todos. Busca primero la fecha de tu
+              contrato.
+            </p>
+
+            <h3>Contratos firmados antes del 26 de mayo de 2023</h3>
+            <p>La reducción es del 60 %.</p>
+
+            <h3>Contratos firmados entre el 26 de mayo de 2023 y el 1 de diciembre de 2026</h3>
+            <ul>
+              <li>
+                <strong>90 %</strong> en zona tensionada, si firmas un contrato nuevo y bajas la
+                renta más de un 5 % respecto al anterior.
+              </li>
+              <li>
+                <strong>70 %</strong> si alquilas por primera vez en zona tensionada a una persona
+                de entre 18 y 35 años. También en algunos alquileres sociales o con renta limitada
+                por un programa público.
+              </li>
+              <li>
+                <strong>60 %</strong> si la vivienda se rehabilitó en los dos años anteriores a la
+                firma.
+              </li>
+              <li>
+                <strong>50 %</strong> en los demás casos.
+              </li>
+            </ul>
+
+            <h3>Contratos firmados desde el 2 de diciembre de 2026</h3>
+            <p>
+              Si no eres gran tenedor y alquilas la vivienda <strong>por primera vez</strong>:
             </p>
             <ul>
               <li>
-                <strong>50% con carácter general.</strong> Es el punto de partida para cualquier
-                alquiler de vivienda habitual del inquilino.
+                <strong>100 %</strong> si la renta está por debajo del límite del índice estatal de
+                precios de referencia.
               </li>
               <li>
-                <strong>60% si has rehabilitado</strong> la vivienda en los dos años anteriores a la
-                firma del contrato.
+                <strong>95 %</strong> si está en zona tensionada y el inquilino tiene entre 18 y 35
+                años.
               </li>
               <li>
-                <strong>70%</strong> en zonas de mercado residencial tensionado cuando alquilas por
-                primera vez a jóvenes de entre 18 y 35 años, o en supuestos de vivienda asequible o a
-                administraciones y entidades sin ánimo de lucro.
+                <strong>90 %</strong> si está en zona tensionada.
               </li>
               <li>
-                <strong>90%</strong> en zonas tensionadas si formalizas un contrato bajando la renta
-                al menos un 5% respecto al contrato anterior.
+                <strong>85 %</strong> si el inquilino tiene entre 18 y 35 años.
+              </li>
+              <li>
+                <strong>50 %</strong> si la renta iguala o supera el límite del índice y no se
+                cumple nada de lo anterior.
               </li>
             </ul>
             <p>
-              Los contratos anteriores a 2024 conservan la reducción del 60% con las reglas antiguas.
-              Dos cautelas que repito siempre: la reducción solo se aplica sobre rendimientos{' '}
-              <strong>positivos</strong> y <strong>declarados</strong> (si no declaras, la pierdes), y
-              la definición de "zona tensionada" depende de que la comunidad autónoma la haya
-              aprobado. Verifica la normativa vigente y el listado de zonas antes de contar con el 70%
-              o el 90%: no están disponibles en todas partes.
+              Si no eres gran tenedor y <strong>ya la tenías alquilada</strong>, cuenta lo que hagas
+              con la renta, comparada con la última del contrato anterior ya actualizada:
+            </p>
+            <table>
+              <thead>
+                <tr>
+                  <th>Qué haces con la renta</th>
+                  <th>Reducción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>La bajas más de un 5 %</td>
+                  <td>
+                    70 %, y hasta el 100 % según la zona, la edad del inquilino, el índice o si
+                    renuevas con el mismo inquilino al acabar las prórrogas
+                  </td>
+                </tr>
+                <tr>
+                  <td>La mantienes o la bajas menos</td>
+                  <td>50 %</td>
+                </tr>
+                <tr>
+                  <td>La subes hasta un 5 %</td>
+                  <td>40 %</td>
+                </tr>
+                <tr>
+                  <td>La subes más de un 5 % y hasta un 10 %</td>
+                  <td>30 %</td>
+                </tr>
+                <tr>
+                  <td>La subes más de un 10 % y hasta un 15 %</td>
+                  <td>25 %</td>
+                </tr>
+                <tr>
+                  <td>La subes más de un 15 % y hasta un 20 %</td>
+                  <td>20 %</td>
+                </tr>
+                <tr>
+                  <td>La subes más de un 20 %</td>
+                  <td>15 %</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>
+              Además, hay un 70 % para algunos alquileres sociales o con renta limitada, y un 60 %
+              si la vivienda se rehabilitó en los dos años anteriores. Estos dos no dependen de si
+              eres gran tenedor; los porcentajes anteriores, sí. Si encajas en varias, se aplica la
+              mayor.
+            </p>
+
+            <h3>Si el contrato se prorroga solo</h3>
+            <p>
+              Hay una reducción del 80 % durante la prórroga tácita, aunque el contrato sea antiguo.
+              Se exige que los cinco años de plazo mínimo acaben después del 1 de diciembre de 2026,
+              que la renta no pase del límite del índice y que no seas gran tenedor.
+            </p>
+            <p>
+              Dos cautelas que repito siempre. La reducción solo se aplica sobre rendimientos{' '}
+              <strong>positivos</strong> y <strong>declarados</strong>: si no declaras, la pierdes.
+              Y las condiciones se miran el día en que firmas. Antes de contar con un porcentaje,
+              comprueba la zona y el índice, y consulta a tu asesor fiscal.
             </p>
 
             <h2 id="ejemplo">Un ejemplo con números</h2>
@@ -271,9 +352,9 @@ export default function ArticlePage() {
             <p>
               Supongamos gastos deducibles anuales de unos 2.400 € entre IBI, comunidad, seguro y,
               sobre todo, la amortización del 3%. El rendimiento neto sería de 6.600 €. Si es vivienda
-              habitual del inquilino y aplica la reducción general del 50%, el rendimiento neto
+              habitual del inquilino y le corresponde una reducción del 50 %, el rendimiento neto
               reducido baja a 3.300 €. A un tipo marginal del 37%, el IRPF de esa operación ronda los
-              1.221 € al año, no los 3.330 € que pagarías sobre el neto sin reducción. Esa diferencia
+              1.221 € al año, no los 2.442 € que pagarías sobre el neto sin reducción. Esa diferencia
               es exactamente la que separa una rentabilidad neta real atractiva de una decepción.
             </p>
             <p>
