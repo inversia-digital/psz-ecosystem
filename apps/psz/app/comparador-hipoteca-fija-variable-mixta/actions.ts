@@ -335,7 +335,7 @@ export async function calculateComparador(
       severity: 'amber',
       title: `Plazo largo (${Math.round(plazoAnios)} años) — la variable amplifica el riesgo`,
       detail:
-        'En plazos >25 años la exposición acumulada al Euríbor es muy alta. La fija o la mixta con tramo fijo largo dan margen de seguridad importante. Hacer stress test con la otra calculadora ayuda a visualizarlo.',
+        'En plazos >25 años la exposición acumulada al Euríbor es muy alta. La fija o la mixta con tramo fijo largo dan margen de seguridad importante. Mira en la calculadora de subida del Euríbor cuánto subiría tu cuota.',
     })
   }
 

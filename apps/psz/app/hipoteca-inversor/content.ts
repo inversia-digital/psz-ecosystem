@@ -305,7 +305,7 @@ export const PILLAR_HIPOTECA_INVERSOR = {
     {
       question: '¿Conviene apalancarse al máximo en operaciones de inversión?',
       answer:
-        'No siempre. El máximo apalancamiento (70% LTV) infla el cash-on-cash mientras los tipos están bajos, pero cuando suben (escenario stress test Euríbor), el flujo neto puede volverse negativo. Apalancamiento óptimo: el que mantiene flujo neto mensual positivo incluso si el Euríbor sube 1-2 puntos. Verifica con el stress test antes de firmar.',
+        'No siempre. El máximo apalancamiento (70% LTV) infla el cash-on-cash mientras los tipos están bajos, pero cuando suben, el flujo neto puede volverse negativo. Apalancamiento óptimo: el que mantiene flujo neto mensual positivo incluso si el Euríbor sube 1-2 puntos. Verifica con la calculadora de subida del Euríbor antes de firmar.',
     },
     {
       question: '¿Qué pasa si tengo varias hipotecas y quiero pedir una nueva?',

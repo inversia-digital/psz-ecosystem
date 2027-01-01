@@ -245,7 +245,7 @@ export default function CalculadoraSubrogacionPage() {
               <a href="/blog/subrogacion-de-hipoteca-cuando-compensa">
                 subrogación de hipoteca: cuándo compensa
               </a>{' '}
-              y el <a href="/calculadora-stress-test-euribor">stress test del Euríbor</a>.
+              y la <a href="/calculadora-stress-test-euribor">calculadora de subida del Euríbor</a>.
             </p>
           </div>
         </Container>
@@ -312,7 +312,7 @@ export default function CalculadoraSubrogacionPage() {
           <div className="grid md:grid-cols-3 gap-4">
             <a href="/calculadora-stress-test-euribor" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">Otra herramienta</p>
-              <h3 className="text-lg font-semibold text-navy-800 mb-2">Stress test Euríbor</h3>
+              <h3 className="text-lg font-semibold text-navy-800 mb-2">Cuánto sube tu hipoteca si sube el Euríbor</h3>
               <p className="text-sm text-ink-soft">Si tu hipoteca es variable, mira cuánto subiría tu cuota si el Euríbor sube.</p>
             </a>
             <a href="/comparador-hipoteca-fija-variable-mixta" className="block bg-paper-card border border-navy-100 rounded-xl p-6 hover:border-gold-400 hover:shadow-card transition-all no-underline">

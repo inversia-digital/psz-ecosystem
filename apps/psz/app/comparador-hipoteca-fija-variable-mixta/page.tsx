@@ -247,8 +247,8 @@ export default function ComparadorPage() {
             <p>
               Si el comparador muestra que la misma modalidad gana en los 3 escenarios, tu
               decisión es robusta. Si el ganador cambia según el escenario, tu decisión depende
-              de lo que creas que pasará con el Euríbor — y entonces conviene también revisar el{' '}
-              <a href="/calculadora-stress-test-euribor">stress test</a> para ver el impacto en
+              de lo que creas que pasará con el Euríbor — y entonces conviene también revisar la{' '}
+              <a href="/calculadora-stress-test-euribor">calculadora de subida del Euríbor</a> para ver el impacto en
               tu cuota mensual si te equivocas.
             </p>
           </div>
@@ -273,7 +273,7 @@ export default function ComparadorPage() {
               <p className="text-xs uppercase tracking-wider text-gold-600 font-semibold mb-2">
                 Herramienta
               </p>
-              <h3 className="text-lg font-semibold text-navy-800 mb-2">Stress test Euríbor</h3>
+              <h3 className="text-lg font-semibold text-navy-800 mb-2">Cuánto sube tu hipoteca si sube el Euríbor</h3>
               <p className="text-sm text-ink-soft">
                 Si te has decantado por variable o mixta, verifica el impacto en tu cuota si el
                 Euríbor sube.

@@ -40,7 +40,6 @@ export const metadata: Metadata = {
     'calculadoras Toño Palacios',
     'simulador rentabilidad inmobiliaria',
     'calculadora capacidad endeudamiento',
-    'stress test euribor',
   ],
   openGraph: {
     type: 'website',

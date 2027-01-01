@@ -166,12 +166,11 @@ export async function calculateStressTest(
     } else if (ratioPlus2 >= 40) {
       warnings.push({
         severity: 'amber',
-        title: `Cuota proyectada al ${ratioPlus2.toFixed(0)}% de ingresos en escenario adverso`,
+        title: `Si el Euríbor sube 2 puntos, la cuota sería el ${ratioPlus2.toFixed(0)} % de tus ingresos`,
         detail:
-          'Por encima del 40% empieza a haber estrés financiero relevante. La banca minorista ' +
-          'rechaza operaciones nuevas a partir de ese ratio. Conviene tener plan B preparado ' +
-          '(reserva de liquidez para las primeras subidas, conversación con el banco sobre cambio ' +
-          'de modalidad).',
+          'Tu hipoteca se llevaría más del 40 % de tus ingresos. El Banco de España explica que, ' +
+          'en general, las entidades sitúan el límite entre el 30 % y el 35 %. Conviene tener ' +
+          'ahorro para la subida y hablar con tu banco antes de la revisión.',
       })
     } else if (ratioPlus2 < 30) {
       warnings.push({
@@ -193,7 +192,7 @@ export async function calculateStressTest(
       detail:
         `Eso es ${escenarioPlus1.cuotaIncrementoAnual} € adicionales al año. Si esta cantidad ` +
         'compromete tu liquidez familiar, conviene plantear conversión a fija o mixta antes de ' +
-        'la próxima revisión. La mayoría de bancos ofrece novación gratuita o con coste limitado.',
+        'la próxima revisión. Pregunta a tu banco qué condiciones y qué gastos tendría el cambio.',
     })
   }
 
@@ -201,11 +200,10 @@ export async function calculateStressTest(
   if (tinBasePct < 1.5) {
     warnings.push({
       severity: 'green',
-      title: `TIN actual muy competitivo (${tinBasePct.toFixed(2)}%)`,
+      title: `Pagas un interés bajo (${tinBasePct.toFixed(2).replace('.', ',')} %)`,
       detail:
-        'Tu hipoteca tiene un TIN por debajo del actual mercado. Subrogar a fija probablemente NO te ' +
-        'compense porque el TIN fijo de mercado está por encima de tu variable actual. La mejor ' +
-        'estrategia suele ser mantener y amortizar anticipadamente si el Euríbor sube fuerte.',
+        'Antes de pasar a fijo, compara. Si el fijo que te ofrecen es más alto que lo que pagas ' +
+        'hoy, tu cuota subiría desde el primer día.',
     })
   } else if (tinBasePct > 5) {
     warnings.push({
