@@ -1,5 +1,5 @@
 import type { Person, WithContext } from 'schema-dts'
-import { TONO, INVERSIA, ANICI, INARPA, SITE_URLS, ARCOSUR360, PRENSA } from '../profile'
+import { TONO, INVERSIA, ANICI, INARPA, SITE_URLS, ARCOSUR360, PRENSA, PRENSA_HIPOTECAS } from '../profile'
 
 /**
  * Schema Person para Toño Palacios.
@@ -140,7 +140,7 @@ export function personSchema(siteUrl: string = SITE_URLS.psz): WithContext<Perso
       { '@type': 'WebPage', url: `${SITE_URLS.psz}/broker-hipotecario`, name: 'Broker hipotecario en España' },
       { '@type': 'WebPage', url: ANICI.url, name: `${ANICI.shortName} — donde es presidente` },
       { '@type': 'WebPage', url: INARPA.url, name: `${INARPA.shortName} — donde es fundador` },
-      ...PRENSA.map((n) => ({
+      ...[...PRENSA_HIPOTECAS, ...PRENSA].map((n) => ({
         '@type': 'NewsArticle' as const,
         headline: n.titular,
         datePublished: n.fecha,

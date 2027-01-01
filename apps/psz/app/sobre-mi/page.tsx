@@ -6,6 +6,7 @@ import {
   TONO,
   ANICI,
   PRENSA,
+  PRENSA_HIPOTECAS,
   breadcrumbSchema,
   faqPageSchema,
   speakableWebPageSchema,
@@ -155,30 +156,38 @@ export default function SobreMiPage() {
           {/* EN LOS MEDIOS (MP-03, aprobado por Toño el 25-12-2026) */}
           <div id="en-los-medios" className="mt-10 bg-paper-card rounded-xl border border-navy-100 p-6 shadow-soft">
             <h3 className="text-lg font-semibold mb-4 text-navy-800">En los medios</h3>
-            <ul className="space-y-3">
-              {PRENSA.map((n) => (
-                <li key={n.url} className="text-sm text-ink-soft">
-                  <span className="font-medium text-ink">{n.medio}</span>
-                  {', '}
-                  <time dateTime={n.fecha}>
-                    {new Date(n.fecha).toLocaleDateString('es-ES', {
-                      day: 'numeric',
-                      month: 'long',
-                      year: 'numeric',
-                    })}
-                  </time>
-                  {': '}
-                  <a
-                    href={n.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-navy-700 hover:text-navy-900 underline"
-                  >
-                    {n.titular}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {[
+              { titulo: 'Hipotecas, como presidente de ANICI', noticias: PRENSA_HIPOTECAS },
+              { titulo: 'Arcosur', noticias: PRENSA },
+            ].map((grupo, g) => (
+              <div key={grupo.titulo} className={g > 0 ? 'mt-6' : undefined}>
+                <h4 className="text-base font-semibold mb-3 text-navy-800">{grupo.titulo}</h4>
+                <ul className="space-y-3">
+                  {grupo.noticias.map((n) => (
+                    <li key={n.url} className="text-sm text-ink-soft">
+                      <span className="font-medium text-ink">{n.medio}</span>
+                      {', '}
+                      <time dateTime={n.fecha}>
+                        {new Date(n.fecha).toLocaleDateString('es-ES', {
+                          day: 'numeric',
+                          month: 'long',
+                          year: 'numeric',
+                        })}
+                      </time>
+                      {': '}
+                      <a
+                        href={n.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-navy-700 hover:text-navy-900 underline"
+                      >
+                        {n.titular}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </Container>
       </Section>
