@@ -7,6 +7,7 @@ import {
   ANICI,
   PRENSA,
   PRENSA_HIPOTECAS,
+  MOSTRAR_PRENSA_HIPOTECAS,
   breadcrumbSchema,
   faqPageSchema,
   speakableWebPageSchema,
@@ -157,11 +158,15 @@ export default function SobreMiPage() {
           <div id="en-los-medios" className="mt-10 bg-paper-card rounded-xl border border-navy-100 p-6 shadow-soft">
             <h3 className="text-lg font-semibold mb-4 text-navy-800">En los medios</h3>
             {[
-              { titulo: 'Hipotecas, como presidente de ANICI', noticias: PRENSA_HIPOTECAS },
+              ...(MOSTRAR_PRENSA_HIPOTECAS
+                ? [{ titulo: 'Hipotecas, como presidente de ANICI', noticias: PRENSA_HIPOTECAS }]
+                : []),
               { titulo: 'Arcosur', noticias: PRENSA },
-            ].map((grupo, g) => (
+            ].map((grupo, g, grupos) => (
               <div key={grupo.titulo} className={g > 0 ? 'mt-6' : undefined}>
-                <h4 className="text-base font-semibold mb-3 text-navy-800">{grupo.titulo}</h4>
+                {grupos.length > 1 && (
+                  <h4 className="text-base font-semibold mb-3 text-navy-800">{grupo.titulo}</h4>
+                )}
                 <ul className="space-y-3">
                   {grupo.noticias.map((n) => (
                     <li key={n.url} className="text-sm text-ink-soft">
