@@ -83,7 +83,7 @@ export const LASTMOD: Record<string, string> = {
   '/politica-privacidad': '2026-12-22',
   '/preguntas-frecuentes': '2027-01-01',
   '/reclamaciones': '2026-12-25',
-  '/sobre-mi': '2026-12-25',
+  '/sobre-mi': '2027-01-01',
   '/solicitar-hipoteca': '2026-10-26',
   '/tarifas-y-comisiones': '2026-12-10',
   '/terminos': '2026-12-10',
