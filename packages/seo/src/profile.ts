@@ -170,6 +170,25 @@ export const ARCOSUR360 = {
   url: 'https://arcosur.es',
 } as const
 
+/**
+ * Piezas de prensa que citan a Toño como presidente de ANICI, sobre hipotecas
+ * (aprobado por Toño el 1-1-2027; solo noticias leídas por PSZ DI).
+ */
+export const PRENSA_HIPOTECAS = [
+  {
+    medio: 'El Mirón de Soria',
+    fecha: '2027-01-01',
+    titular: 'Castilla y León tiene 17 intermediarios hipotecarios con sede inscrita',
+    url: 'https://elmirondesoria.es/cyl/castilla-y-leon/castilla-y-leon-tiene-17-intermediarios-hipotecarios-con-sede-inscrita',
+  },
+  {
+    medio: 'Córdoba Buenas Noticias',
+    fecha: '2027-01-01',
+    titular: 'En Andalucía hay 161 intermediarios hipotecarios con sede registrada',
+    url: 'https://www.cordobabn.com/andalucia/andalucia-tiene-161-intermediarios-hipotecarios-sede-inscrita/20270101090552278914.html',
+  },
+] as const
+
 /** Piezas de prensa que citan a Toño como presidente vecinal (MP-03, aprobado por Toño el 25-12-2026). */
 export const PRENSA = [
   {
