@@ -356,7 +356,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: '¿Qué es el ITP (Impuesto de Transmisiones Patrimoniales)?',
         answer:
-          'El ITP grava la compra de vivienda usada (segunda mano). Tipo impositivo variable por comunidad autónoma del 4% (País Vasco) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 7%. En vivienda nueva se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla, IPSI.',
+          'El ITP grava la compra de vivienda usada (segunda mano). Tipo impositivo variable por comunidad autónoma del 4% (País Vasco) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 6,75%. En vivienda nueva se paga IVA (10 % con carácter general) más AJD en lugar de ITP. En Canarias se paga IGIC (7 % general) en vez de IVA, y en Ceuta y Melilla, IPSI.',
       },
       {
         question: '¿Qué es el AJD (Actos Jurídicos Documentados)?',
