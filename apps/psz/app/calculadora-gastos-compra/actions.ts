@@ -58,7 +58,7 @@ export type ActionState =
 // nueva, orientativo por CA. Varía ~0,5–1,5%. (En 2ª mano no hay AJD de
 // compra; y el AJD de la hipoteca lo paga el banco desde el RDL 17/2018.)
 const AJD_OBRA_NUEVA: Record<string, number> = {
-  MD: 0.75, PV: 0.0, NC: 0.5, CN: 1.0, AN: 1.2, AR: 1.5, AS: 1.2, IB: 1.5,
+  MD: 0.75, PV: 0.0, NC: 0.5, CN: 1.0, AN: 1.2, AR: 1.45, AS: 1.2, IB: 1.5,
   CB: 1.5, CM: 1.5, CL: 1.5, CT: 1.5, EX: 1.5, GA: 1.5, RI: 1.0, MC: 1.5,
   VC: 1.4, CE: 0.5, ME: 0.5,
 }
@@ -110,7 +110,8 @@ export async function calculateGastosCompra(
       nota: `Tipo orientativo ${ca.range || String(ca.rate).replace('.', ',') + '%'}. ${ca.notes || ''}`.trim(),
     })
   } else {
-    const ajdPct = AJD_OBRA_NUEVA[ca.code] ?? 1.2
+    // Galicia desde el 1-1-2027: 1,2% hasta 350.000 €; 1,5% por encima (Ley 8/2026, art. 6).
+    const ajdPct = ca.code === 'GA' ? (precio > 350_000 ? 1.5 : 1.2) : (AJD_OBRA_NUEVA[ca.code] ?? 1.2)
     const ajd = precio * (ajdPct / 100)
     if (ca.code === 'CN') {
       // Canarias: IGIC en vez de IVA (Ley 4/2012 de Canarias, art. 51.1.d; tipos reducidos, art. 58).
@@ -120,7 +121,7 @@ export async function calculateGastosCompra(
     } else {
       lineas.push({ concepto: 'IVA (10%)', importe: precio * 0.1, nota: 'Vivienda nueva: 10% de IVA (4% para VPO de régimen especial).' })
     }
-    lineas.push({ concepto: `AJD (${ajdPct.toFixed(2).replace('.', ',')}%)`, importe: ajd, nota: `Actos Jurídicos Documentados sobre la escritura de compra en ${ca.name}. Orientativo; varía por CA.` })
+    lineas.push({ concepto: `AJD (${ajdPct.toFixed(2).replace('.', ',')}%)`, importe: ajd, nota: `Actos Jurídicos Documentados sobre la escritura de compra en ${ca.name}. Orientativo; varía por CA.${ca.code === 'GA' ? ' 1,5% si ya tienes otra vivienda, con excepciones.' : ''}` })
   }
 
   // ── Gastos fijos ──

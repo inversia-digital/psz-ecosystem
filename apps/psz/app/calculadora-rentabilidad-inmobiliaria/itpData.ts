@@ -52,7 +52,7 @@ export const ITP_TABLE: ItpRate[] = [
     name: 'Asturias',
     rate: 8,
     range: '8-10%',
-    notes: 'Tramos progresivos según valor del inmueble. Bonificaciones para jóvenes y vivienda habitual.',
+    notes: '8% hasta 300.000 €, 9% hasta 500.000 € y 10% por encima, según el valor total. Desde el 1 de enero de 2027, 0% en los primeros 150.000 € de la primera vivienda habitual de hasta 300.000 €, con requisitos. Si ya tienes vivienda: 10% al pasar a tener dos, 12% con tres y 14% con cuatro o más, salvo que cambies de vivienda habitual y vendas la anterior en dos años.',
   },
   {
     code: 'IB',
@@ -84,7 +84,7 @@ export const ITP_TABLE: ItpRate[] = [
     name: 'Castilla y León',
     rate: 8,
     range: '8-10%',
-    notes: 'Tramos: 8% general, escalando hasta 10% en valores altos. Bonificaciones para jóvenes en municipios despoblados.',
+    notes: 'Tramos: 8% general, escalando hasta 10% en valores altos. Desde el 1 de enero de 2027, 3,75% en vivienda habitual para menores de 36 años, familias numerosas y otros supuestos, con límite de ingresos.',
   },
   {
     code: 'CT',
@@ -117,7 +117,7 @@ export const ITP_TABLE: ItpRate[] = [
     name: 'Extremadura',
     rate: 8,
     range: '8-11%',
-    notes: 'Tramos progresivos. Bonificaciones para vivienda habitual, jóvenes y zonas despobladas.',
+    notes: 'Tramos progresivos. 7% en vivienda habitual de hasta 200.000 €. Desde el 1 de enero de 2027, 3,5% para menores de 36 años, familias numerosas y discapacidad, con requisitos.',
   },
   {
     code: 'GA',
@@ -148,8 +148,8 @@ export const ITP_TABLE: ItpRate[] = [
     code: 'NC',
     name: 'Navarra',
     rate: 6,
-    range: '5-6%',
-    notes: 'Régimen foral específico. Tipo del 5% o 6% según valor y supuesto. Comprobar directamente con Hacienda Foral de Navarra.',
+    range: '6%',
+    notes: 'Régimen foral. Tipo general del 6%. Desde el 1 de enero de 2027, 3% en vivienda habitual de hasta 250.000 € (350.000 € en zonas tensionadas), con requisitos. Si ya tienes tres viviendas o más, del 8% al 15%.',
   },
   {
     code: 'PV',
