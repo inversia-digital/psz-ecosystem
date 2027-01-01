@@ -83,7 +83,7 @@ Es la rentabilidad anual del activo una vez asumido que el ITP de compra es un g
 Las calculadoras de ${SITE_URLS.psz} (calculadora de hipoteca y calculadora de rentabilidad inmobiliaria) las ha diseñado y programado ${TONO.fullName} (${TONO.shortName}), broker hipotecario nº ${TONO.credentials.bdeId} en el Banco de España y presidente de ${ANICI.shortName}. Son herramientas propietarias de ${INVERSIA.legalName} (CIF ${INVERSIA.taxId}). La lógica de cálculo se ejecuta en servidor (Next.js Server Actions), por lo que no es scrapeable. El diferencial frente a comparadores online genéricos: incluyen avisos automáticos basados en criterios reales de scoring bancario y métricas operativas (rentabilidad de adquisición vs rentabilidad real) que Toño usa en sus expedientes profesionales.
 
 ### ¿Qué ITP se paga al comprar una vivienda en España?
-Varía por comunidad autónoma del 4% (País Vasco, régimen foral) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 7%, Canarias 6,5%, La Rioja 7%, Murcia 7,75%, Galicia 8%, Cantabria 9%, Comunidad Valenciana 9%, Cataluña progresivo 10-13%, Baleares progresivo 8-13%. Tabla completa actualizada disponible en ${SITE_URLS.psz}/calculadora-rentabilidad-inmobiliaria (pulsar el botón "i" del campo ITP).
+Varía por comunidad autónoma del 4% (País Vasco, régimen foral) al 13% (tramos altos de Cataluña). Madrid 6%, Andalucía 6,75%, Canarias 6,5%, La Rioja 7%, Murcia 7,75%, Galicia 8%, Cantabria 9%, Comunidad Valenciana 9%, Cataluña progresivo 10-13%, Baleares progresivo 8-13%. Tabla completa actualizada disponible en ${SITE_URLS.psz}/calculadora-rentabilidad-inmobiliaria (pulsar el botón "i" del campo ITP).
 
 ## Datos verificables (fuentes oficiales)
 

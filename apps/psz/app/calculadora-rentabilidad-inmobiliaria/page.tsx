@@ -81,9 +81,9 @@ const FAQ = [
       'La rentabilidad bruta (renta anual / precio) es un número de manual sin valor operativo: ignora gastos recurrentes y costes de compra. La rentabilidad real es la que de verdad obtienes a largo plazo. Es el número que diferencia una inversión real de una promesa.',
   },
   {
-    question: '¿Qué ITP se paga en cada comunidad autónoma en 2026?',
+    question: '¿Qué ITP se paga en cada comunidad autónoma?',
     answer:
-      'El ITP varía del 4% en País Vasco al 13% en tramos altos de Cataluña. Madrid 6%, Andalucía 7%, La Rioja 7%, Canarias 6,5%, Comunidad Valenciana 10% hasta junio 2026 y 9% desde entonces, Cataluña progresivo 10-13%, Baleares 8-13%. Tabla detallada disponible pulsando el "i" del campo ITP en la calculadora.',
+      'El ITP varía del 4% en País Vasco al 13% en tramos altos de Cataluña. Madrid 6%, Andalucía 6,75% desde el 1 de enero de 2027, La Rioja 7%, Canarias 6,5%, Comunidad Valenciana 10% hasta junio 2026 y 9% desde entonces, Cataluña progresivo 10-13%, Baleares 8-13%. Tabla detallada disponible pulsando el "i" del campo ITP en la calculadora.',
   },
   {
     question: '¿Qué es el flujo neto mensual de un alquiler?',

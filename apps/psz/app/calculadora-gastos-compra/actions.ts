@@ -107,7 +107,7 @@ export async function calculateGastosCompra(
     lineas.push({
       concepto: `ITP (${ca.name})`,
       importe: itp,
-      nota: `Tipo orientativo ${ca.range || ca.rate + '%'}. ${ca.notes || ''}`.trim(),
+      nota: `Tipo orientativo ${ca.range || String(ca.rate).replace('.', ',') + '%'}. ${ca.notes || ''}`.trim(),
     })
   } else {
     const ajdPct = AJD_OBRA_NUEVA[ca.code] ?? 1.2

@@ -37,8 +37,8 @@ export const ITP_TABLE: ItpRate[] = [
   {
     code: 'AN',
     name: 'Andalucía',
-    rate: 7,
-    notes: 'Tarifa general unificada al 7% desde 2021. Bonificaciones específicas para vivienda habitual y compradores menores de 35 años en determinados supuestos.',
+    rate: 6.75,
+    notes: 'Tipo general 6,75% desde el 1 de enero de 2027. 6% en vivienda habitual de hasta 200.000 € y 3,5% para menores de 35 años en vivienda habitual de hasta 200.000 €, con requisitos.',
   },
   {
     code: 'AR',
@@ -103,7 +103,7 @@ export const ITP_TABLE: ItpRate[] = [
     code: 'MD',
     name: 'Comunidad de Madrid',
     rate: 6,
-    notes: 'Tarifa general 6% (la más baja de territorio común peninsular). Bonificaciones adicionales para vivienda habitual de familias numerosas y menores de 35 años.',
+    notes: 'Tarifa general 6% (la más baja de territorio común peninsular). Desde el 1 de enero de 2027, 4% para menores de 40 años en vivienda habitual de hasta 450.000 €, con requisitos. 4% también para familias numerosas.',
   },
   {
     code: 'VC',

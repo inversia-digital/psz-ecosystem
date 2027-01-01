@@ -104,7 +104,7 @@ export default function ItpInfoButton() {
                     </td>
                     <td className="py-2 px-2 text-right align-top">
                       <span className="font-bold text-navy-800 text-[11px] leading-snug">
-                        {c.range ?? `${c.rate}%`}
+                        {c.range ?? `${String(c.rate).replace('.', ',')}%`}
                       </span>
                     </td>
                     <td className="py-2 pl-2 text-xs text-ink-soft align-top leading-snug">

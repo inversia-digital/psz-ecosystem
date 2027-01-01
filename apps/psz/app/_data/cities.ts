@@ -366,7 +366,7 @@ export const CITIES: CityData[] = [
       {
         title: 'Impuestos y gastos de comprar vivienda en Andalucía',
         paragraphs: [
-          'Andalucía aplica un Impuesto sobre Transmisiones Patrimoniales del 7 % en vivienda de segunda mano, con tipos reducidos para menores de 35 años, familias numerosas y personas con discapacidad en vivienda habitual, con límites de precio; en obra nueva, IVA del 10 % más Actos Jurídicos Documentados. En el dossier calculo el coste total de compra e hipoteca antes de las arras.',
+          'Andalucía aplica un Impuesto sobre Transmisiones Patrimoniales del 6,75 % en vivienda de segunda mano desde el 1 de enero de 2027. Baja al 6 % si es tu vivienda habitual y vale hasta 200.000 €. Hay tipos más bajos para menores de 35 años, familias numerosas y personas con discapacidad, con límites de precio; en obra nueva, IVA del 10 % más Actos Jurídicos Documentados. En el dossier calculo el coste total de compra e hipoteca antes de las arras.',
         ],
       },
     ],
