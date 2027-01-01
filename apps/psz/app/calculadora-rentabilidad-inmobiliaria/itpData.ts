@@ -156,7 +156,7 @@ export const ITP_TABLE: ItpRate[] = [
     name: 'País Vasco',
     rate: 4,
     range: '4% (foral)',
-    notes: 'Régimen foral en cada uno de los tres territorios históricos (Álava, Bizkaia, Gipuzkoa). Tipo general del 4% — el más bajo de España. Comprobar tarifa específica con la Diputación Foral correspondiente.',
+    notes: 'Régimen foral en cada uno de los tres territorios históricos (Álava, Bizkaia, Gipuzkoa). Tipo general del 4%, el más bajo de España. 2,5% en vivienda habitual de hasta 120 m² o familia numerosa, y 1,75% si además tienes menos de 36 años, con requisitos. Con tres viviendas o más, del 5% al 10% según el territorio.',
   },
 ]
 
