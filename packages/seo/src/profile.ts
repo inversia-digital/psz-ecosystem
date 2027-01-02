@@ -174,6 +174,11 @@ export const ARCOSUR360 = {
  * Piezas de prensa que citan a Toño como presidente de ANICI, sobre hipotecas
  * (aprobado por Toño el 1-1-2027; solo noticias leídas por PSZ DI).
  */
+// Noticias de hipotecas como presidente de ANICI. Ocultas en la web por decisión de Toño (1-1-2027):
+// «aún no saques los enlaces de los periódicos que me mencionan». Se muestran solo cuando él lo pida
+// (cambiar a true). Con false no salen ni en /sobre-mi ni en los datos estructurados.
+export const MOSTRAR_PRENSA_HIPOTECAS = false
+
 export const PRENSA_HIPOTECAS = [
   {
     medio: 'El Mirón de Soria',
