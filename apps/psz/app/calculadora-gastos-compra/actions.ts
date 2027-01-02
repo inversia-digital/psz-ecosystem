@@ -145,7 +145,7 @@ export async function calculateGastosCompra(
   const ltvPct = financia && importeHipoteca > 0 ? (importeHipoteca / precio) * 100 : 0
 
   const warnings = generarWarnings({
-    ca, tipoVivienda, financia, gastosPctSobrePrecio, ltvPct, ahorroNecesario, totalGastos,
+    ca, tipoVivienda, financia, gastosPctSobrePrecio, ltvPct, ahorroNecesario, totalGastos, precio,
   })
 
   const result: GastosResult = {
@@ -173,6 +173,7 @@ function generarWarnings(d: {
   ltvPct: number
   ahorroNecesario: number
   totalGastos: number
+  precio: number
 }): GastosWarning[] {
   const w: GastosWarning[] = []
 
@@ -210,6 +211,15 @@ function generarWarnings(d: {
         : d.ca.code === 'CN'
           ? 'En Canarias la obra nueva paga IGIC (7 % general) + AJD en lugar de ITP.'
           : 'En obra nueva paga IVA (10%) + AJD en lugar de ITP. La regla práctica es reservar un 11-13% del precio para gastos.',
+    })
+  }
+
+  // Galicia, obra nueva hasta 350.000 €: el AJD se calcula al 1,2 %, pero es el 1,5 % si ya tiene otra vivienda.
+  if (d.tipoVivienda === 'obra_nueva' && d.ca.code === 'GA' && d.precio <= 350_000) {
+    w.push({
+      severity: 'warning',
+      title: 'En Galicia, el AJD es del 1,5% si ya tienes otra vivienda, con excepciones.',
+      body: '',
     })
   }
 
